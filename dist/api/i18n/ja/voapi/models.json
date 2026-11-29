@@ -76465,6 +76465,43 @@
       "tags": []
     },
     {
+      "description": "Dense 14B Qwen3 model with switchable thinking for chat, reasoning, and tool use",
+      "firm": "concentrate",
+      "flags": {
+        "attachment": true,
+        "audio": false,
+        "image": false,
+        "open_weights": true,
+        "reasoning": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "icon": "",
+      "id": "qwen3-14b",
+      "knowledge": null,
+      "lastUpdated": "2025-04-28",
+      "maxCtxTokens": 40960,
+      "maxOutputTokens": 32768,
+      "modalities": {
+        "input": [
+          "text",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Qwen3 14B",
+      "price": {
+        "cacheRead": null,
+        "cacheWrite": null,
+        "input": 0.12,
+        "output": 0.24
+      },
+      "releaseDate": "2025-04-28",
+      "tags": []
+    },
+    {
       "description": "Updated large open Qwen3 MoE instruct model for multilingual chat, coding, and tool use",
       "firm": "concentrate",
       "flags": {
@@ -88978,6 +89015,42 @@
       "tags": []
     },
     {
+      "description": "Compact Microsoft model trained on synthetic data for reasoning, math, and coding in English",
+      "firm": "deepinfra",
+      "flags": {
+        "attachment": false,
+        "audio": false,
+        "image": false,
+        "open_weights": true,
+        "reasoning": false,
+        "temperature": true,
+        "tool_call": false
+      },
+      "icon": "lb:deepinfra",
+      "id": "microsoft/phi-4",
+      "knowledge": "2024-06",
+      "lastUpdated": "2024-12-12",
+      "maxCtxTokens": 16384,
+      "maxOutputTokens": 16384,
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Phi-4",
+      "price": {
+        "cacheRead": null,
+        "cacheWrite": null,
+        "input": 0.07,
+        "output": 0.14
+      },
+      "releaseDate": "2024-12-12",
+      "tags": []
+    },
+    {
       "description": "MiniMax multimodal model for long-context coding, perception, and agent planning",
       "firm": "deepinfra",
       "flags": {
@@ -89488,6 +89561,78 @@
         "output": 0.14
       },
       "releaseDate": "2025-08-05",
+      "tags": []
+    },
+    {
+      "description": "Large open Qwen2.5 instruction model for chat, coding, math, structured output, and tool use",
+      "firm": "deepinfra",
+      "flags": {
+        "attachment": false,
+        "audio": false,
+        "image": false,
+        "open_weights": true,
+        "reasoning": false,
+        "temperature": true,
+        "tool_call": true
+      },
+      "icon": "lb:deepinfra",
+      "id": "Qwen/Qwen2.5-72B-Instruct",
+      "knowledge": null,
+      "lastUpdated": "2024-09-19",
+      "maxCtxTokens": 32768,
+      "maxOutputTokens": 8192,
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Qwen2.5 72B Instruct",
+      "price": {
+        "cacheRead": null,
+        "cacheWrite": null,
+        "input": 0.36,
+        "output": 0.4
+      },
+      "releaseDate": "2024-09-19",
+      "tags": []
+    },
+    {
+      "description": "Dense 14B Qwen3 model with switchable thinking for chat, reasoning, and tool use",
+      "firm": "deepinfra",
+      "flags": {
+        "attachment": false,
+        "audio": false,
+        "image": false,
+        "open_weights": true,
+        "reasoning": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "icon": "lb:deepinfra",
+      "id": "Qwen/Qwen3-14B",
+      "knowledge": null,
+      "lastUpdated": "2025-04-28",
+      "maxCtxTokens": 40960,
+      "maxOutputTokens": 32768,
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Qwen3 14B",
+      "price": {
+        "cacheRead": null,
+        "cacheWrite": null,
+        "input": 0.12,
+        "output": 0.24
+      },
+      "releaseDate": "2025-04-28",
       "tags": []
     },
     {
@@ -131098,8 +131243,8 @@
       "price": {
         "cacheRead": null,
         "cacheWrite": null,
-        "input": 0.09,
-        "output": 0.18
+        "input": 0.07,
+        "output": 0.14
       },
       "releaseDate": "2026-04-24",
       "tags": []
@@ -131500,8 +131645,8 @@
       "price": {
         "cacheRead": null,
         "cacheWrite": null,
-        "input": 0.05,
-        "output": 0.1
+        "input": 0.04,
+        "output": 0.05
       },
       "releaseDate": "2025-03-12",
       "tags": []
@@ -131574,8 +131719,8 @@
       "price": {
         "cacheRead": null,
         "cacheWrite": null,
-        "input": 0.1,
-        "output": 0.34
+        "input": 0.154,
+        "output": 0.258
       },
       "releaseDate": "2026-04-02",
       "tags": []
@@ -131760,6 +131905,42 @@
         "output": 0.18
       },
       "releaseDate": "2026-11-19",
+      "tags": []
+    },
+    {
+      "description": "Efficient open Liquid MoE reasoning model for on-device agents and tool calling",
+      "firm": "huggingface",
+      "flags": {
+        "attachment": false,
+        "audio": false,
+        "image": false,
+        "open_weights": true,
+        "reasoning": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "icon": "lb:huggingface-color",
+      "id": "LiquidAI/LFM2.5-24B-A2B",
+      "knowledge": null,
+      "lastUpdated": "2026-10-13",
+      "maxCtxTokens": 128000,
+      "maxOutputTokens": 128000,
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "LFM2.5 24B A2B",
+      "price": {
+        "cacheRead": null,
+        "cacheWrite": null,
+        "input": 0.05,
+        "output": 0.7
+      },
+      "releaseDate": "2026-10-13",
       "tags": []
     },
     {
@@ -132707,8 +132888,8 @@
       "price": {
         "cacheRead": null,
         "cacheWrite": null,
-        "input": 0.07,
-        "output": 0.37
+        "input": 0.1,
+        "output": 0.4
       },
       "releaseDate": "2026-10-15",
       "tags": []
@@ -132928,6 +133109,42 @@
         "output": 1
       },
       "releaseDate": "2025-01-26",
+      "tags": []
+    },
+    {
+      "description": "Dense 14B Qwen3 model with switchable thinking for chat, reasoning, and tool use",
+      "firm": "huggingface",
+      "flags": {
+        "attachment": false,
+        "audio": false,
+        "image": false,
+        "open_weights": true,
+        "reasoning": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "icon": "lb:huggingface-color",
+      "id": "Qwen/Qwen3-14B",
+      "knowledge": null,
+      "lastUpdated": "2025-04-28",
+      "maxCtxTokens": 40960,
+      "maxOutputTokens": 32768,
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Qwen3 14B",
+      "price": {
+        "cacheRead": null,
+        "cacheWrite": null,
+        "input": 0.1,
+        "output": 0.22
+      },
+      "releaseDate": "2025-04-28",
       "tags": []
     },
     {
@@ -133617,8 +133834,8 @@
       "price": {
         "cacheRead": null,
         "cacheWrite": null,
-        "input": 0.1,
-        "output": 0.89
+        "input": 0.115,
+        "output": 0.861
       },
       "releaseDate": "2026-04-17",
       "tags": []
@@ -134098,6 +134315,42 @@
         "output": 1.2
       },
       "releaseDate": "2026-07-30",
+      "tags": []
+    },
+    {
+      "description": "Open TNG merge of DeepSeek R1-0528, R1 and V3-0324 that reasons with fewer output tokens",
+      "firm": "huggingface",
+      "flags": {
+        "attachment": false,
+        "audio": false,
+        "image": false,
+        "open_weights": true,
+        "reasoning": true,
+        "temperature": true,
+        "tool_call": false
+      },
+      "icon": "lb:huggingface-color",
+      "id": "tngtech/DeepSeek-TNG-R1T2-Chimera",
+      "knowledge": null,
+      "lastUpdated": "2025-07-02",
+      "maxCtxTokens": 131072,
+      "maxOutputTokens": 131072,
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "DeepSeek R1T2 Chimera",
+      "price": {
+        "cacheRead": null,
+        "cacheWrite": null,
+        "input": 1,
+        "output": 2.625
+      },
+      "releaseDate": "2025-07-02",
       "tags": []
     },
     {
@@ -155108,10 +155361,10 @@
       },
       "name": "Gemma 4 26B A4B IT",
       "price": {
-        "cacheRead": 0.022,
+        "cacheRead": 0.025,
         "cacheWrite": null,
-        "input": 0.044,
-        "output": 0.157
+        "input": 0.05,
+        "output": 0.18
       },
       "releaseDate": "2026-04-02",
       "tags": []
@@ -158022,7 +158275,7 @@
       "knowledge": "2024-12-31",
       "lastUpdated": "2025-07-11",
       "maxCtxTokens": 131072,
-      "maxOutputTokens": 98304,
+      "maxOutputTokens": 131072,
       "modalities": {
         "input": [
           "text"
@@ -237572,10 +237825,10 @@
       },
       "name": "Tencent Hy4 Preview",
       "price": {
-        "cacheRead": 0.0378,
+        "cacheRead": 0.042,
         "cacheWrite": null,
-        "input": 0.7506,
-        "output": 2.2509
+        "input": 0.834,
+        "output": 2.501
       },
       "releaseDate": "2026-08-28",
       "tags": []
@@ -263646,10 +263899,10 @@
       },
       "name": "Gemini 4 Argon",
       "price": {
-        "cacheRead": 0.1,
+        "cacheRead": 0.2,
         "cacheWrite": null,
-        "input": 2,
-        "output": 10
+        "input": 4,
+        "output": 20
       },
       "releaseDate": "2026-10-13",
       "tags": []
@@ -263686,10 +263939,10 @@
       },
       "name": "Gemini 4 Carbon",
       "price": {
-        "cacheRead": 0.1,
+        "cacheRead": 0.2,
         "cacheWrite": null,
-        "input": 2,
-        "output": 10
+        "input": 4,
+        "output": 20
       },
       "releaseDate": "2026-11-10",
       "tags": []
@@ -267897,10 +268150,10 @@
       },
       "name": "Gemini 4 Argon",
       "price": {
-        "cacheRead": 0.1,
+        "cacheRead": 0.2,
         "cacheWrite": null,
-        "input": 2,
-        "output": 10
+        "input": 4,
+        "output": 20
       },
       "releaseDate": "2026-10-13",
       "tags": []
@@ -275720,42 +275973,6 @@
         "tool_call": true
       },
       "icon": "lb:openrouter-color",
-      "id": "moonshotai/kimi-k2",
-      "knowledge": "2024-12-31",
-      "lastUpdated": "2025-07-11",
-      "maxCtxTokens": 131072,
-      "maxOutputTokens": 98304,
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Kimi K2 0711",
-      "price": {
-        "cacheRead": null,
-        "cacheWrite": null,
-        "input": 0.57,
-        "output": 2.3
-      },
-      "releaseDate": "2025-07-11",
-      "tags": []
-    },
-    {
-      "description": "Kimi model for long-context chat, coding, and agentic reasoning",
-      "firm": "openrouter",
-      "flags": {
-        "attachment": false,
-        "audio": false,
-        "image": false,
-        "open_weights": true,
-        "reasoning": false,
-        "temperature": true,
-        "tool_call": true
-      },
-      "icon": "lb:openrouter-color",
       "id": "moonshotai/kimi-k2-0905",
       "knowledge": null,
       "lastUpdated": "2025-09-05",
@@ -276469,9 +276686,9 @@
       },
       "name": "Nemotron 3.5 Lightning 30B A3B",
       "price": {
-        "cacheRead": 0.04,
+        "cacheRead": 0.01,
         "cacheWrite": null,
-        "input": 0.07,
+        "input": 0.05,
         "output": 0.2
       },
       "releaseDate": "2026-08-11",
@@ -280287,10 +280504,10 @@
       },
       "name": "Qwen3.5 9B",
       "price": {
-        "cacheRead": 0.069,
+        "cacheRead": 0.0765,
         "cacheWrite": null,
-        "input": 0.077,
-        "output": 0.113
+        "input": 0.085,
+        "output": 0.125
       },
       "releaseDate": "2026-02-23",
       "tags": []
@@ -309411,6 +309628,44 @@
         "tool_call": true
       },
       "icon": "lb:requesty",
+      "id": "claude-haiku-5-5@apac",
+      "knowledge": "2026-06",
+      "lastUpdated": "2026-10-07",
+      "maxCtxTokens": 1000000,
+      "maxOutputTokens": 128000,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Claude Haiku 5.5 (APAC)",
+      "price": {
+        "cacheRead": 0.011,
+        "cacheWrite": 0.1375,
+        "input": 0.11,
+        "output": 0.55
+      },
+      "releaseDate": "2026-10-07",
+      "tags": []
+    },
+    {
+      "description": "Fast Claude model for responsive assistance, classification, and lightweight agents",
+      "firm": "requesty",
+      "flags": {
+        "attachment": true,
+        "audio": false,
+        "image": true,
+        "open_weights": false,
+        "reasoning": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "icon": "lb:requesty",
       "id": "claude-haiku-5-5@eu",
       "knowledge": "2026-06",
       "lastUpdated": "2026-10-07",
@@ -309791,6 +310046,44 @@
         "tool_call": true
       },
       "icon": "lb:requesty",
+      "id": "claude-opus-4-8@apac",
+      "knowledge": "2026-01",
+      "lastUpdated": "2026-05-28",
+      "maxCtxTokens": 1000000,
+      "maxOutputTokens": 128000,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Claude Opus 4.8 (APAC)",
+      "price": {
+        "cacheRead": 0.55,
+        "cacheWrite": 6.875,
+        "input": 5.5,
+        "output": 27.5
+      },
+      "releaseDate": "2026-05-28",
+      "tags": []
+    },
+    {
+      "description": "Top Claude Opus tier for the hardest reasoning, coding, and long-horizon agents",
+      "firm": "requesty",
+      "flags": {
+        "attachment": true,
+        "audio": false,
+        "image": true,
+        "open_weights": false,
+        "reasoning": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "icon": "lb:requesty",
       "id": "claude-opus-4-8@eu",
       "knowledge": "2026-01",
       "lastUpdated": "2026-05-28",
@@ -309905,6 +310198,44 @@
         "tool_call": true
       },
       "icon": "lb:requesty",
+      "id": "claude-opus-5-5@apac",
+      "knowledge": "2026-06",
+      "lastUpdated": "2026-09-22",
+      "maxCtxTokens": 1000000,
+      "maxOutputTokens": 128000,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Claude Opus 5.5 (APAC)",
+      "price": {
+        "cacheRead": 0.22,
+        "cacheWrite": 5.5,
+        "input": 4.4,
+        "output": 22
+      },
+      "releaseDate": "2026-09-22",
+      "tags": []
+    },
+    {
+      "description": "Claude model for long-running agentic coding and knowledge work",
+      "firm": "requesty",
+      "flags": {
+        "attachment": true,
+        "audio": false,
+        "image": true,
+        "open_weights": false,
+        "reasoning": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "icon": "lb:requesty",
       "id": "claude-opus-5-5@eu",
       "knowledge": "2026-06",
       "lastUpdated": "2026-09-22",
@@ -309966,6 +310297,44 @@
         "output": 22
       },
       "releaseDate": "2026-09-22",
+      "tags": []
+    },
+    {
+      "description": "Strongest Claude Opus model for coding, agents, and professional work",
+      "firm": "requesty",
+      "flags": {
+        "attachment": true,
+        "audio": false,
+        "image": true,
+        "open_weights": false,
+        "reasoning": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "icon": "lb:requesty",
+      "id": "claude-opus-5@apac",
+      "knowledge": "2026-05",
+      "lastUpdated": "2026-07-24",
+      "maxCtxTokens": 1000000,
+      "maxOutputTokens": 128000,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Claude Opus 5 (APAC)",
+      "price": {
+        "cacheRead": 0.55,
+        "cacheWrite": 6.875,
+        "input": 5.5,
+        "output": 27.5
+      },
+      "releaseDate": "2026-07-24",
       "tags": []
     },
     {
@@ -310112,7 +310481,7 @@
       },
       "name": "Claude Sonnet 4.5 (latest) (EU)",
       "price": {
-        "cacheRead": 0.3,
+        "cacheRead": 0.33,
         "cacheWrite": 4.125,
         "input": 3.3,
         "output": 16.5
@@ -310150,7 +310519,7 @@
       },
       "name": "Claude Sonnet 4.5 (latest) (US)",
       "price": {
-        "cacheRead": 0.3,
+        "cacheRead": 0.33,
         "cacheWrite": 4.125,
         "input": 3.3,
         "output": 16.5
@@ -310226,7 +310595,7 @@
       },
       "name": "Claude Sonnet 4.6 (EU)",
       "price": {
-        "cacheRead": 0.3,
+        "cacheRead": 0.33,
         "cacheWrite": 4.125,
         "input": 3.3,
         "output": 16.5
@@ -310264,7 +310633,7 @@
       },
       "name": "Claude Sonnet 4.6 (US)",
       "price": {
-        "cacheRead": 0.3,
+        "cacheRead": 0.33,
         "cacheWrite": 4.125,
         "input": 3.3,
         "output": 16.5
@@ -310361,6 +310730,44 @@
         "tool_call": true
       },
       "icon": "lb:requesty",
+      "id": "claude-sonnet-5-5@apac",
+      "knowledge": "2026-06",
+      "lastUpdated": "2026-09-28",
+      "maxCtxTokens": 1000000,
+      "maxOutputTokens": 128000,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Claude Sonnet 5.5 (APAC)",
+      "price": {
+        "cacheRead": 0.11,
+        "cacheWrite": 2.75,
+        "input": 2.2,
+        "output": 11
+      },
+      "releaseDate": "2026-09-28",
+      "tags": []
+    },
+    {
+      "description": "Fast Claude model for everyday coding, agents, and knowledge work",
+      "firm": "requesty",
+      "flags": {
+        "attachment": true,
+        "audio": false,
+        "image": true,
+        "open_weights": false,
+        "reasoning": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "icon": "lb:requesty",
       "id": "claude-sonnet-5-5@eu",
       "knowledge": "2026-06",
       "lastUpdated": "2026-09-28",
@@ -310422,6 +310829,44 @@
         "output": 11
       },
       "releaseDate": "2026-09-28",
+      "tags": []
+    },
+    {
+      "description": "Everyday Claude agent model for coding, planning, browsing, and general work",
+      "firm": "requesty",
+      "flags": {
+        "attachment": true,
+        "audio": false,
+        "image": true,
+        "open_weights": false,
+        "reasoning": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "icon": "lb:requesty",
+      "id": "claude-sonnet-5@apac",
+      "knowledge": "2026-01-31",
+      "lastUpdated": "2026-06-30",
+      "maxCtxTokens": 1000000,
+      "maxOutputTokens": 128000,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Claude Sonnet 5 (APAC)",
+      "price": {
+        "cacheRead": 0.22,
+        "cacheWrite": 2.75,
+        "input": 2.2,
+        "output": 11
+      },
+      "releaseDate": "2026-06-30",
       "tags": []
     },
     {
@@ -311201,10 +311646,10 @@
       },
       "name": "Nano Banana 2",
       "price": {
-        "cacheRead": null,
+        "cacheRead": 0.05,
         "cacheWrite": null,
         "input": 0.5,
-        "output": 2
+        "output": 3
       },
       "releaseDate": "2026-05-28",
       "tags": []
@@ -312359,6 +312804,45 @@
         "tool_call": true
       },
       "icon": "lb:requesty",
+      "id": "glm-5.3-flash@apac",
+      "knowledge": null,
+      "lastUpdated": "2026-08-26",
+      "maxCtxTokens": 1048576,
+      "maxOutputTokens": 131072,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GLM-5.3-Flash (APAC)",
+      "price": {
+        "cacheRead": 0.03,
+        "cacheWrite": null,
+        "input": 0.15,
+        "output": 0.5
+      },
+      "releaseDate": "2026-08-26",
+      "tags": []
+    },
+    {
+      "description": "Native multimodal GLM model for efficient coding and long-horizon agent tasks",
+      "firm": "requesty",
+      "flags": {
+        "attachment": true,
+        "audio": false,
+        "image": true,
+        "open_weights": true,
+        "reasoning": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "icon": "lb:requesty",
       "id": "glm-5.3-flash@eu",
       "knowledge": null,
       "lastUpdated": "2026-08-26",
@@ -312383,6 +312867,42 @@
         "output": 0.6
       },
       "releaseDate": "2026-08-26",
+      "tags": []
+    },
+    {
+      "description": "Flagship GLM model for long-horizon coding, agents, and complex project delivery",
+      "firm": "requesty",
+      "flags": {
+        "attachment": false,
+        "audio": false,
+        "image": false,
+        "open_weights": true,
+        "reasoning": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "icon": "lb:requesty",
+      "id": "glm-5.3@apac",
+      "knowledge": null,
+      "lastUpdated": "2026-08-14",
+      "maxCtxTokens": 1048576,
+      "maxOutputTokens": 131072,
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GLM-5.3 (APAC)",
+      "price": {
+        "cacheRead": 0.26,
+        "cacheWrite": null,
+        "input": 1.4,
+        "output": 4.4
+      },
+      "releaseDate": "2026-08-14",
       "tags": []
     },
     {
@@ -313282,6 +313802,44 @@
         "cacheWrite": 5,
         "input": 4,
         "output": 20
+      },
+      "releaseDate": "2026-07-09",
+      "tags": []
+    },
+    {
+      "description": "Frontier GPT-5.6 model for complex professional work, coding, and agentic workflows",
+      "firm": "requesty",
+      "flags": {
+        "attachment": true,
+        "audio": false,
+        "image": true,
+        "open_weights": false,
+        "reasoning": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "icon": "lb:requesty",
+      "id": "gpt-5.6-sol@apac",
+      "knowledge": "2026-02-16",
+      "lastUpdated": "2026-07-09",
+      "maxCtxTokens": 1050000,
+      "maxOutputTokens": 128000,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GPT-5.6 Sol (APAC)",
+      "price": {
+        "cacheRead": 0.44,
+        "cacheWrite": 5.5,
+        "input": 4.4,
+        "output": 22
       },
       "releaseDate": "2026-07-09",
       "tags": []
@@ -314687,6 +315245,44 @@
       "tags": []
     },
     {
+      "description": "Multimodal Kimi workhorse for agent loops, coding tasks, and visual context",
+      "firm": "requesty",
+      "flags": {
+        "attachment": true,
+        "audio": false,
+        "image": true,
+        "open_weights": true,
+        "reasoning": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "icon": "lb:requesty",
+      "id": "kimi-k2.6@eu",
+      "knowledge": "2025-01",
+      "lastUpdated": "2026-04-20",
+      "maxCtxTokens": 262144,
+      "maxOutputTokens": 262144,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Kimi K2.6 (EU)",
+      "price": {
+        "cacheRead": 0.2,
+        "cacheWrite": null,
+        "input": 0.8,
+        "output": 3.5
+      },
+      "releaseDate": "2026-04-20",
+      "tags": []
+    },
+    {
       "description": "Coding-focused Kimi model, stronger on long-horizon repo work with less overthinking",
       "firm": "requesty",
       "flags": {
@@ -314965,6 +315561,44 @@
         "tool_call": true
       },
       "icon": "lb:requesty",
+      "id": "kimi-k3@apac",
+      "knowledge": null,
+      "lastUpdated": "2026-07-16",
+      "maxCtxTokens": 1048576,
+      "maxOutputTokens": 1048576,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Kimi K3 (APAC)",
+      "price": {
+        "cacheRead": 0.3,
+        "cacheWrite": null,
+        "input": 3,
+        "output": 15
+      },
+      "releaseDate": "2026-07-16",
+      "tags": []
+    },
+    {
+      "description": "Multimodal Kimi model with 1M context and always-on thinking for long-horizon agent work",
+      "firm": "requesty",
+      "flags": {
+        "attachment": true,
+        "audio": false,
+        "image": true,
+        "open_weights": true,
+        "reasoning": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "icon": "lb:requesty",
       "id": "kimi-k3@eu",
       "knowledge": null,
       "lastUpdated": "2026-07-16",
@@ -315134,7 +315768,7 @@
       },
       "name": "MiMo-V2.6-Flash",
       "price": {
-        "cacheRead": 0.0027,
+        "cacheRead": 0.0028,
         "cacheWrite": null,
         "input": 0.14,
         "output": 0.28
@@ -315634,43 +316268,6 @@
       "tags": []
     },
     {
-      "description": "Muse Glimmer is a 30-billion-parameter open-weight multimodal model from Meta Superintelligence Labs, distilled from Muse Spark for always-on local agents, tool use, coding, and image understanding.",
-      "firm": "requesty",
-      "flags": {
-        "attachment": true,
-        "audio": false,
-        "image": true,
-        "open_weights": true,
-        "reasoning": true,
-        "temperature": true,
-        "tool_call": true
-      },
-      "icon": "lb:requesty",
-      "id": "muse-glimmer-30b",
-      "knowledge": "2026-01-04",
-      "lastUpdated": "2026-08-10",
-      "maxCtxTokens": 131072,
-      "maxOutputTokens": 20480,
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Muse Glimmer 30B",
-      "price": {
-        "cacheRead": null,
-        "cacheWrite": null,
-        "input": null,
-        "output": null
-      },
-      "releaseDate": "2026-08-10",
-      "tags": []
-    },
-    {
       "description": "Muse Spark 1.3 is a multimodal reasoning model from Meta for long-running agentic, multi-agent, and coding workflows. It improves long-horizon agent collaboration, instruction following, and coding efficiency relative to Muse Spark 1.2.",
       "firm": "requesty",
       "flags": {
@@ -316042,43 +316639,6 @@
         "output": 2.5
       },
       "releaseDate": "2026-06-04",
-      "tags": []
-    },
-    {
-      "description": "Fast o-series model for compact reasoning, coding, and tool use",
-      "firm": "requesty",
-      "flags": {
-        "attachment": true,
-        "audio": false,
-        "image": true,
-        "open_weights": false,
-        "reasoning": true,
-        "temperature": false,
-        "tool_call": true
-      },
-      "icon": "lb:requesty",
-      "id": "o4-mini@eu",
-      "knowledge": "2024-05",
-      "lastUpdated": "2025-04-16",
-      "maxCtxTokens": 200000,
-      "maxOutputTokens": 100000,
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "o4-mini (EU)",
-      "price": {
-        "cacheRead": 0.3025,
-        "cacheWrite": null,
-        "input": 1.21,
-        "output": 4.84
-      },
-      "releaseDate": "2025-04-16",
       "tags": []
     },
     {
@@ -316572,43 +317132,6 @@
       "tags": []
     },
     {
-      "description": "ByteDance Seed model for multimodal reasoning, long-context analysis, and agent workflows",
-      "firm": "requesty",
-      "flags": {
-        "attachment": true,
-        "audio": false,
-        "image": true,
-        "open_weights": false,
-        "reasoning": true,
-        "temperature": true,
-        "tool_call": true
-      },
-      "icon": "lb:requesty",
-      "id": "seed-1.8",
-      "knowledge": null,
-      "lastUpdated": "2025-12-28",
-      "maxCtxTokens": 256000,
-      "maxOutputTokens": 64000,
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Seed 1.8",
-      "price": {
-        "cacheRead": 0.05,
-        "cacheWrite": null,
-        "input": 0.25,
-        "output": 2
-      },
-      "releaseDate": "2025-12-28",
-      "tags": []
-    },
-    {
       "description": "ByteDance Seed coding model for multimodal software engineering and long-running agents",
       "firm": "requesty",
       "flags": {
@@ -316642,45 +317165,6 @@
         "cacheWrite": null,
         "input": 0.5,
         "output": 3
-      },
-      "releaseDate": "2026-02-14",
-      "tags": []
-    },
-    {
-      "description": "Lightweight ByteDance Seed 2.0 model for low-latency multimodal reasoning and high-volume tasks",
-      "firm": "requesty",
-      "flags": {
-        "attachment": true,
-        "audio": true,
-        "image": true,
-        "open_weights": false,
-        "reasoning": true,
-        "temperature": true,
-        "tool_call": true
-      },
-      "icon": "lb:requesty",
-      "id": "seed-2.0-mini",
-      "knowledge": null,
-      "lastUpdated": "2026-02-14",
-      "maxCtxTokens": 256000,
-      "maxOutputTokens": 131072,
-      "modalities": {
-        "input": [
-          "text",
-          "image",
-          "audio",
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Seed 2.0 Mini",
-      "price": {
-        "cacheRead": 0.02,
-        "cacheWrite": null,
-        "input": 0.1,
-        "output": 0.4
       },
       "releaseDate": "2026-02-14",
       "tags": []
@@ -356205,8 +356689,8 @@
       "price": {
         "cacheRead": null,
         "cacheWrite": null,
-        "input": 0.5,
-        "output": 6
+        "input": null,
+        "output": null
       },
       "releaseDate": "2026-09-22",
       "tags": []
@@ -356241,8 +356725,8 @@
       "price": {
         "cacheRead": null,
         "cacheWrite": null,
-        "input": 0.5,
-        "output": 9
+        "input": null,
+        "output": null
       },
       "releaseDate": "2026-09-22",
       "tags": []

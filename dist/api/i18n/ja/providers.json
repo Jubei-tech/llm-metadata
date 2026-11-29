@@ -522,7 +522,7 @@
       "doc": "https://concentrate.ai/docs",
       "iconURL": "https://models.dev/logos/concentrate.svg",
       "id": "concentrate",
-      "modelCount": 157,
+      "modelCount": 158,
       "name": "Concentrate"
     },
     {
@@ -586,7 +586,7 @@
       "iconURL": "https://models.dev/logos/deepinfra.svg",
       "id": "deepinfra",
       "lobeIcon": "DeepInfra",
-      "modelCount": 77,
+      "modelCount": 80,
       "name": "Deep Infra"
     },
     {
@@ -932,7 +932,7 @@
       "iconURL": "https://models.dev/logos/huggingface.svg",
       "id": "huggingface",
       "lobeIcon": "HuggingFace.Color",
-      "modelCount": 102,
+      "modelCount": 105,
       "name": "Hugging Face"
     },
     {
@@ -1706,7 +1706,7 @@
       "iconURL": "https://models.dev/logos/openrouter.svg",
       "id": "openrouter",
       "lobeIcon": "OpenRouter.Color",
-      "modelCount": 374,
+      "modelCount": 373,
       "name": "OpenRouter"
     },
     {
@@ -1921,7 +1921,7 @@
       "iconURL": "https://models.dev/logos/requesty.svg",
       "id": "requesty",
       "lobeIcon": "Requesty",
-      "modelCount": 203,
+      "modelCount": 210,
       "name": "Requesty"
     },
     {

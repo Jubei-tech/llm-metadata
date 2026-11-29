@@ -22439,6 +22439,17 @@
     {
       "flags": {
         "attachment": true,
+        "reasoning": true,
+        "tool_call": true
+      },
+      "id": "qwen3-14b",
+      "name": "Qwen3 14B",
+      "providerId": "concentrate",
+      "updated": "2025-04-28"
+    },
+    {
+      "flags": {
+        "attachment": true,
         "reasoning": false,
         "tool_call": true
       },
@@ -26123,6 +26134,17 @@
     },
     {
       "flags": {
+        "attachment": false,
+        "reasoning": false,
+        "tool_call": false
+      },
+      "id": "microsoft/phi-4",
+      "name": "Phi-4",
+      "providerId": "deepinfra",
+      "updated": "2024-12-12"
+    },
+    {
+      "flags": {
         "attachment": true,
         "reasoning": true,
         "tool_call": true
@@ -26274,6 +26296,28 @@
       "name": "GPT OSS 20B",
       "providerId": "deepinfra",
       "updated": "2025-08-05"
+    },
+    {
+      "flags": {
+        "attachment": false,
+        "reasoning": false,
+        "tool_call": true
+      },
+      "id": "Qwen/Qwen2.5-72B-Instruct",
+      "name": "Qwen2.5 72B Instruct",
+      "providerId": "deepinfra",
+      "updated": "2024-09-19"
+    },
+    {
+      "flags": {
+        "attachment": false,
+        "reasoning": true,
+        "tool_call": true
+      },
+      "id": "Qwen/Qwen3-14B",
+      "name": "Qwen3 14B",
+      "providerId": "deepinfra",
+      "updated": "2025-04-28"
     },
     {
       "flags": {
@@ -38762,6 +38806,17 @@
     {
       "flags": {
         "attachment": false,
+        "reasoning": true,
+        "tool_call": true
+      },
+      "id": "LiquidAI/LFM2.5-24B-A2B",
+      "name": "LFM2.5 24B A2B",
+      "providerId": "huggingface",
+      "updated": "2026-10-13"
+    },
+    {
+      "flags": {
+        "attachment": false,
         "reasoning": false,
         "tool_call": true
       },
@@ -39114,6 +39169,17 @@
     {
       "flags": {
         "attachment": false,
+        "reasoning": true,
+        "tool_call": true
+      },
+      "id": "Qwen/Qwen3-14B",
+      "name": "Qwen3 14B",
+      "providerId": "huggingface",
+      "updated": "2025-04-28"
+    },
+    {
+      "flags": {
+        "attachment": false,
         "reasoning": false,
         "tool_call": true
       },
@@ -39462,6 +39528,17 @@
       "name": "Inkling Small",
       "providerId": "huggingface",
       "updated": "2026-07-30"
+    },
+    {
+      "flags": {
+        "attachment": false,
+        "reasoning": true,
+        "tool_call": false
+      },
+      "id": "tngtech/DeepSeek-TNG-R1T2-Chimera",
+      "name": "DeepSeek R1T2 Chimera",
+      "providerId": "huggingface",
+      "updated": "2025-07-02"
     },
     {
       "flags": {
@@ -81324,17 +81401,6 @@
         "reasoning": false,
         "tool_call": true
       },
-      "id": "moonshotai/kimi-k2",
-      "name": "Kimi K2 0711",
-      "providerId": "openrouter",
-      "updated": "2025-07-11"
-    },
-    {
-      "flags": {
-        "attachment": false,
-        "reasoning": false,
-        "tool_call": true
-      },
       "id": "moonshotai/kimi-k2-0905",
       "name": "Kimi K2 Instruct 0905",
       "providerId": "openrouter",
@@ -91290,6 +91356,17 @@
         "reasoning": true,
         "tool_call": true
       },
+      "id": "claude-haiku-5-5@apac",
+      "name": "Claude Haiku 5.5 (APAC)",
+      "providerId": "requesty",
+      "updated": "2026-10-07"
+    },
+    {
+      "flags": {
+        "attachment": true,
+        "reasoning": true,
+        "tool_call": true
+      },
       "id": "claude-haiku-5-5@eu",
       "name": "Claude Haiku 5.5 (EU)",
       "providerId": "requesty",
@@ -91400,6 +91477,17 @@
         "reasoning": true,
         "tool_call": true
       },
+      "id": "claude-opus-4-8@apac",
+      "name": "Claude Opus 4.8 (APAC)",
+      "providerId": "requesty",
+      "updated": "2026-05-28"
+    },
+    {
+      "flags": {
+        "attachment": true,
+        "reasoning": true,
+        "tool_call": true
+      },
       "id": "claude-opus-4-8@eu",
       "name": "Claude Opus 4.8 (EU)",
       "providerId": "requesty",
@@ -91433,6 +91521,17 @@
         "reasoning": true,
         "tool_call": true
       },
+      "id": "claude-opus-5-5@apac",
+      "name": "Claude Opus 5.5 (APAC)",
+      "providerId": "requesty",
+      "updated": "2026-09-22"
+    },
+    {
+      "flags": {
+        "attachment": true,
+        "reasoning": true,
+        "tool_call": true
+      },
       "id": "claude-opus-5-5@eu",
       "name": "Claude Opus 5.5 (EU)",
       "providerId": "requesty",
@@ -91448,6 +91547,17 @@
       "name": "Claude Opus 5.5 (US)",
       "providerId": "requesty",
       "updated": "2026-09-22"
+    },
+    {
+      "flags": {
+        "attachment": true,
+        "reasoning": true,
+        "tool_call": true
+      },
+      "id": "claude-opus-5@apac",
+      "name": "Claude Opus 5 (APAC)",
+      "providerId": "requesty",
+      "updated": "2026-07-24"
     },
     {
       "flags": {
@@ -91565,6 +91675,17 @@
         "reasoning": true,
         "tool_call": true
       },
+      "id": "claude-sonnet-5-5@apac",
+      "name": "Claude Sonnet 5.5 (APAC)",
+      "providerId": "requesty",
+      "updated": "2026-09-28"
+    },
+    {
+      "flags": {
+        "attachment": true,
+        "reasoning": true,
+        "tool_call": true
+      },
       "id": "claude-sonnet-5-5@eu",
       "name": "Claude Sonnet 5.5 (EU)",
       "providerId": "requesty",
@@ -91580,6 +91701,17 @@
       "name": "Claude Sonnet 5.5 (US)",
       "providerId": "requesty",
       "updated": "2026-09-28"
+    },
+    {
+      "flags": {
+        "attachment": true,
+        "reasoning": true,
+        "tool_call": true
+      },
+      "id": "claude-sonnet-5@apac",
+      "name": "Claude Sonnet 5 (APAC)",
+      "providerId": "requesty",
+      "updated": "2026-06-30"
     },
     {
       "flags": {
@@ -92137,10 +92269,32 @@
         "reasoning": true,
         "tool_call": true
       },
+      "id": "glm-5.3-flash@apac",
+      "name": "GLM-5.3-Flash (APAC)",
+      "providerId": "requesty",
+      "updated": "2026-08-26"
+    },
+    {
+      "flags": {
+        "attachment": true,
+        "reasoning": true,
+        "tool_call": true
+      },
       "id": "glm-5.3-flash@eu",
       "name": "GLM-5.3-Flash (EU)",
       "providerId": "requesty",
       "updated": "2026-08-26"
+    },
+    {
+      "flags": {
+        "attachment": false,
+        "reasoning": true,
+        "tool_call": true
+      },
+      "id": "glm-5.3@apac",
+      "name": "GLM-5.3 (APAC)",
+      "providerId": "requesty",
+      "updated": "2026-08-14"
     },
     {
       "flags": {
@@ -92403,6 +92557,17 @@
       },
       "id": "gpt-5.6-sol",
       "name": "GPT-5.6 Sol",
+      "providerId": "requesty",
+      "updated": "2026-07-09"
+    },
+    {
+      "flags": {
+        "attachment": true,
+        "reasoning": true,
+        "tool_call": true
+      },
+      "id": "gpt-5.6-sol@apac",
+      "name": "GPT-5.6 Sol (APAC)",
       "providerId": "requesty",
       "updated": "2026-07-09"
     },
@@ -92819,6 +92984,17 @@
         "reasoning": true,
         "tool_call": true
       },
+      "id": "kimi-k2.6@eu",
+      "name": "Kimi K2.6 (EU)",
+      "providerId": "requesty",
+      "updated": "2026-04-20"
+    },
+    {
+      "flags": {
+        "attachment": true,
+        "reasoning": true,
+        "tool_call": true
+      },
       "id": "kimi-k2.7-code",
       "name": "Kimi K2.7 Code",
       "providerId": "requesty",
@@ -92889,6 +93065,17 @@
       "name": "Kimi K3.1 Pro (EU)",
       "providerId": "requesty",
       "updated": "2026-10-23"
+    },
+    {
+      "flags": {
+        "attachment": true,
+        "reasoning": true,
+        "tool_call": true
+      },
+      "id": "kimi-k3@apac",
+      "name": "Kimi K3 (APAC)",
+      "providerId": "requesty",
+      "updated": "2026-07-16"
     },
     {
       "flags": {
@@ -93094,17 +93281,6 @@
         "reasoning": true,
         "tool_call": true
       },
-      "id": "muse-glimmer-30b",
-      "name": "Muse Glimmer 30B",
-      "providerId": "requesty",
-      "updated": "2026-08-10"
-    },
-    {
-      "flags": {
-        "attachment": true,
-        "reasoning": true,
-        "tool_call": true
-      },
       "id": "muse-spark-1.3",
       "name": "Muse Spark 1.3",
       "providerId": "requesty",
@@ -93208,17 +93384,6 @@
       "name": "Nemotron 3 Ultra 550B A55B",
       "providerId": "requesty",
       "updated": "2026-06-04"
-    },
-    {
-      "flags": {
-        "attachment": true,
-        "reasoning": true,
-        "tool_call": true
-      },
-      "id": "o4-mini@eu",
-      "name": "o4-mini (EU)",
-      "providerId": "requesty",
-      "updated": "2025-04-16"
     },
     {
       "flags": {
@@ -93369,30 +93534,8 @@
         "reasoning": true,
         "tool_call": true
       },
-      "id": "seed-1.8",
-      "name": "Seed 1.8",
-      "providerId": "requesty",
-      "updated": "2025-12-28"
-    },
-    {
-      "flags": {
-        "attachment": true,
-        "reasoning": true,
-        "tool_call": true
-      },
       "id": "seed-2.0-code",
       "name": "Seed 2.0 Code",
-      "providerId": "requesty",
-      "updated": "2026-02-14"
-    },
-    {
-      "flags": {
-        "attachment": true,
-        "reasoning": true,
-        "tool_call": true
-      },
-      "id": "seed-2.0-mini",
-      "name": "Seed 2.0 Mini",
       "providerId": "requesty",
       "updated": "2026-02-14"
     },
@@ -113247,7 +113390,7 @@
       "doc": "https://concentrate.ai/docs",
       "iconURL": "https://models.dev/logos/concentrate.svg",
       "id": "concentrate",
-      "modelCount": 157,
+      "modelCount": 158,
       "name": "Concentrate"
     },
     {
@@ -113311,7 +113454,7 @@
       "iconURL": "https://models.dev/logos/deepinfra.svg",
       "id": "deepinfra",
       "lobeIcon": "DeepInfra",
-      "modelCount": 77,
+      "modelCount": 80,
       "name": "Deep Infra"
     },
     {
@@ -113657,7 +113800,7 @@
       "iconURL": "https://models.dev/logos/huggingface.svg",
       "id": "huggingface",
       "lobeIcon": "HuggingFace.Color",
-      "modelCount": 102,
+      "modelCount": 105,
       "name": "Hugging Face"
     },
     {
@@ -114431,7 +114574,7 @@
       "iconURL": "https://models.dev/logos/openrouter.svg",
       "id": "openrouter",
       "lobeIcon": "OpenRouter.Color",
-      "modelCount": 374,
+      "modelCount": 373,
       "name": "OpenRouter"
     },
     {
@@ -114646,7 +114789,7 @@
       "iconURL": "https://models.dev/logos/requesty.svg",
       "id": "requesty",
       "lobeIcon": "Requesty",
-      "modelCount": 203,
+      "modelCount": 210,
       "name": "Requesty"
     },
     {
