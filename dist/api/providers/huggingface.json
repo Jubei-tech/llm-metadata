@@ -1460,6 +1460,37 @@
       "temperature": true,
       "tool_call": true
     },
+    "deepseek-ai/DeepSeek-V3-0324": {
+      "attachment": false,
+      "canonical_model_id": "deepseek/deepseek-v3-0324",
+      "cost": {
+        "input": 1,
+        "output": 2.625
+      },
+      "description": "March 2025 checkpoint of DeepSeek-V3 with improved reasoning and coding",
+      "family": "deepseek",
+      "id": "deepseek-ai/DeepSeek-V3-0324",
+      "last_updated": "2025-03-24",
+      "limit": {
+        "context": 131072,
+        "output": 131072
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "DeepSeek V3 0324",
+      "open_weights": true,
+      "reasoning": false,
+      "release_date": "2025-03-24",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
     "deepseek-ai/DeepSeek-V3.1": {
       "attachment": false,
       "canonical_model_id": "deepseek/deepseek-v3.1",
@@ -1528,8 +1559,8 @@
       "attachment": false,
       "canonical_model_id": "deepseek/deepseek-v4-flash",
       "cost": {
-        "input": 0.07,
-        "output": 0.14
+        "input": 0.09,
+        "output": 0.18
       },
       "description": "Fast DeepSeek V4 lane for economical reasoning, coding, and long-context work",
       "family": "deepseek-flash",
@@ -1948,8 +1979,8 @@
       "attachment": true,
       "canonical_model_id": "google/gemma-3-4b-it",
       "cost": {
-        "input": 0.04,
-        "output": 0.05
+        "input": 0.05,
+        "output": 0.1
       },
       "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
       "family": "gemma",
@@ -2014,8 +2045,8 @@
       "attachment": true,
       "canonical_model_id": "google/gemma-4-31b-it",
       "cost": {
-        "input": 0.142,
-        "output": 0.238
+        "input": 0.1,
+        "output": 0.34
       },
       "description": "Largest Gemma 4 instruction model for open, self-hosted chat and reasoning",
       "family": "gemma",
@@ -2933,8 +2964,8 @@
       "attachment": true,
       "canonical_model_id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "cost": {
-        "input": 0.1,
-        "output": 0.4
+        "input": 0.07,
+        "output": 0.37
       },
       "description": "NVIDIA vision-language reasoning model for text, image, and video understanding and agentic tool use",
       "family": "nemotron-super",
