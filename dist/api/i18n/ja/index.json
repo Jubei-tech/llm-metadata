@@ -17250,10 +17250,10 @@
         "reasoning": true,
         "tool_call": true
       },
-      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017-TEE",
-      "name": "DeepSeek V4.1 Flash 1017 TEE",
+      "id": "google/gemma-4-26B-A4B-it-TEE",
+      "name": "Gemma 4 26B A4B IT TEE",
       "providerId": "chutes",
-      "updated": "2026-10-17"
+      "updated": "2026-04-02"
     },
     {
       "flags": {
@@ -17393,10 +17393,32 @@
         "reasoning": true,
         "tool_call": true
       },
+      "id": "Qwen/Qwen4-35B-A3B-TEE",
+      "name": "Qwen4 35B A3B TEE",
+      "providerId": "chutes",
+      "updated": "2026-12-04"
+    },
+    {
+      "flags": {
+        "attachment": true,
+        "reasoning": true,
+        "tool_call": true
+      },
       "id": "Qwen/Qwen4-Max",
       "name": "Qwen4 Max",
       "providerId": "chutes",
       "updated": "2026-11-16"
+    },
+    {
+      "flags": {
+        "attachment": true,
+        "reasoning": true,
+        "tool_call": true
+      },
+      "id": "thinkingmachines/Inkling-2-Mini-TEE",
+      "name": "Inkling 2 Mini TEE",
+      "providerId": "chutes",
+      "updated": "2026-11-20"
     },
     {
       "flags": {
@@ -63390,6 +63412,17 @@
     },
     {
       "flags": {
+        "attachment": true,
+        "reasoning": true,
+        "tool_call": true
+      },
+      "id": "astorias/kimi-k3.1-pro-uncensored:non-zdr",
+      "name": "Kimi K3.1 Pro Uncensored (Astorias, Non-ZDR)",
+      "providerId": "nano-gpt",
+      "updated": "2026-12-06"
+    },
+    {
+      "flags": {
         "attachment": false,
         "reasoning": false,
         "tool_call": true
@@ -66885,6 +66918,17 @@
       "name": "OpenAI o3",
       "providerId": "nano-gpt",
       "updated": "2025-04-16"
+    },
+    {
+      "flags": {
+        "attachment": false,
+        "reasoning": true,
+        "tool_call": true
+      },
+      "id": "orca/orcacyber-ergo-1.0",
+      "name": "OrcaCyber Ergo 1.0",
+      "providerId": "nano-gpt",
+      "updated": "2026-12-03"
     },
     {
       "flags": {
@@ -110616,7 +110660,7 @@
       "iconURL": "https://models.dev/logos/chutes.svg",
       "id": "chutes",
       "lobeIcon": "Chutes",
-      "modelCount": 27,
+      "modelCount": 29,
       "name": "Chutes"
     },
     {
@@ -111701,7 +111745,7 @@
       "doc": "https://docs.nano-gpt.com",
       "iconURL": "https://models.dev/logos/nano-gpt.svg",
       "id": "nano-gpt",
-      "modelCount": 617,
+      "modelCount": 619,
       "name": "NanoGPT"
     },
     {
