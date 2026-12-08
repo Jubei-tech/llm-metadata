@@ -2,14 +2,14 @@
   "attachment": true,
   "canonical_model_id": "bytedance-seed/seed-2.0-lite",
   "cost": {
-    "cache_read": 0.31,
-    "input": 0.31,
-    "output": 2.5,
+    "cache_read": 0.054,
+    "input": 0.27,
+    "output": 2.15,
     "tiers": [
       {
-        "cache_read": 0.62,
-        "input": 0.62,
-        "output": 5,
+        "cache_read": 0.108,
+        "input": 0.54,
+        "output": 4.3,
         "tier": {
           "size": 128000,
           "type": "context"

@@ -24,8 +24,9 @@
       "knowledge": "2025-05",
       "last_updated": "2026-09-10",
       "limit": {
-        "context": 1000000,
-        "output": 384000
+        "context": 1048576,
+        "input": 1048576,
+        "output": 393216
       },
       "modalities": {
         "input": [
@@ -74,8 +75,9 @@
       "knowledge": "2025-05",
       "last_updated": "2026-10-17",
       "limit": {
-        "context": 1000000,
-        "output": 384000
+        "context": 1048576,
+        "input": 1048576,
+        "output": 393216
       },
       "modalities": {
         "input": [
@@ -124,8 +126,9 @@
       "knowledge": "2025-05",
       "last_updated": "2026-10-17",
       "limit": {
-        "context": 1000000,
-        "output": 384000
+        "context": 1048576,
+        "input": 1048576,
+        "output": 393216
       },
       "modalities": {
         "input": [
@@ -482,8 +485,9 @@
       },
       "last_updated": "2026-09-15",
       "limit": {
-        "context": 1024000,
-        "output": 256000
+        "context": 1048576,
+        "input": 1048576,
+        "output": 262144
       },
       "modalities": {
         "input": [
@@ -532,9 +536,9 @@
       },
       "last_updated": "2026-06-23",
       "limit": {
-        "context": 256000,
-        "input": 256000,
-        "output": 256000
+        "context": 262144,
+        "input": 262144,
+        "output": 262144
       },
       "modalities": {
         "input": [
@@ -582,8 +586,9 @@
       },
       "last_updated": "2026-06-23",
       "limit": {
-        "context": 1024000,
-        "output": 256000
+        "context": 1048576,
+        "input": 1048576,
+        "output": 262144
       },
       "modalities": {
         "input": [
@@ -677,7 +682,7 @@
             "input": 0.17812,
             "output": 0.8906,
             "tier": {
-              "size": 32000,
+              "size": 32768,
               "type": "context"
             }
           }
@@ -691,9 +696,9 @@
       },
       "last_updated": "2026-06-23",
       "limit": {
-        "context": 128000,
-        "input": 128000,
-        "output": 32000
+        "context": 131072,
+        "input": 131072,
+        "output": 32768
       },
       "modalities": {
         "input": [
@@ -741,8 +746,9 @@
       },
       "last_updated": "2026-06-23",
       "limit": {
-        "context": 1024000,
-        "output": 256000
+        "context": 1048576,
+        "input": 1048576,
+        "output": 262144
       },
       "modalities": {
         "input": [
@@ -966,6 +972,7 @@
       "last_updated": "2026-10-23",
       "limit": {
         "context": 1048576,
+        "input": 1048576,
         "output": 1048576
       },
       "modalities": {
