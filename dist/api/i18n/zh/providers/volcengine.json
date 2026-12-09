@@ -177,8 +177,9 @@
       "knowledge": "2025-05",
       "last_updated": "2026-07-31",
       "limit": {
-        "context": 1000000,
-        "output": 384000
+        "context": 1048576,
+        "input": 1048576,
+        "output": 393216
       },
       "modalities": {
         "input": [
@@ -223,8 +224,9 @@
       },
       "last_updated": "2026-08-22",
       "limit": {
-        "context": 1000000,
-        "output": 384000
+        "context": 1048576,
+        "input": 1048576,
+        "output": 393216
       },
       "modalities": {
         "input": [
@@ -267,7 +269,7 @@
             "input": 0.13359,
             "output": 0.80154,
             "tier": {
-              "size": 32000,
+              "size": 32768,
               "type": "context"
             }
           },
@@ -276,7 +278,7 @@
             "input": 0.26718,
             "output": 1.60308,
             "tier": {
-              "size": 128000,
+              "size": 131072,
               "type": "context"
             }
           }
@@ -290,8 +292,8 @@
       },
       "last_updated": "2026-02-14",
       "limit": {
-        "context": 256000,
-        "input": 224000,
+        "context": 262144,
+        "input": 229376,
         "output": 131072
       },
       "modalities": {
@@ -339,7 +341,7 @@
             "input": 0.05937,
             "output": 0.59374,
             "tier": {
-              "size": 32000,
+              "size": 32768,
               "type": "context"
             }
           },
@@ -348,7 +350,7 @@
             "input": 0.11875,
             "output": 1.18747,
             "tier": {
-              "size": 128000,
+              "size": 131072,
               "type": "context"
             }
           }
@@ -362,8 +364,8 @@
       },
       "last_updated": "2026-02-14",
       "limit": {
-        "context": 256000,
-        "input": 224000,
+        "context": 262144,
+        "input": 229376,
         "output": 131072
       },
       "modalities": {
@@ -410,7 +412,7 @@
             "input": 0.71248,
             "output": 3.56241,
             "tier": {
-              "size": 32000,
+              "size": 32768,
               "type": "context"
             }
           },
@@ -419,7 +421,7 @@
             "input": 1.42496,
             "output": 7.12482,
             "tier": {
-              "size": 128000,
+              "size": 131072,
               "type": "context"
             }
           }
@@ -433,9 +435,9 @@
       },
       "last_updated": "2026-02-14",
       "limit": {
-        "context": 256000,
-        "input": 224000,
-        "output": 128000
+        "context": 262144,
+        "input": 229376,
+        "output": 131072
       },
       "modalities": {
         "input": [
@@ -636,8 +638,8 @@
       },
       "last_updated": "2026-06-23",
       "limit": {
-        "context": 256000,
-        "output": 256000
+        "context": 262144,
+        "output": 262144
       },
       "modalities": {
         "input": [
@@ -830,7 +832,8 @@
       },
       "last_updated": "2026-06-13",
       "limit": {
-        "context": 1000000,
+        "context": 1048576,
+        "input": 1048576,
         "output": 131072
       },
       "modalities": {
@@ -875,7 +878,8 @@
       },
       "last_updated": "2026-08-26",
       "limit": {
-        "context": 1000000,
+        "context": 1048576,
+        "input": 1048576,
         "output": 131072
       },
       "modalities": {
@@ -923,7 +927,8 @@
       },
       "last_updated": "2026-11-23",
       "limit": {
-        "context": 1000000,
+        "context": 1048576,
+        "input": 1048576,
         "output": 131072
       },
       "modalities": {
