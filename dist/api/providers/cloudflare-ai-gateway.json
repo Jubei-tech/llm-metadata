@@ -357,7 +357,6 @@
         {
           "type": "effort",
           "values": [
-            "none",
             "low",
             "medium",
             "high",
@@ -1910,7 +1909,7 @@
         {
           "type": "effort",
           "values": [
-            "none",
+            "minimal",
             "low",
             "medium",
             "high",
@@ -1958,7 +1957,7 @@
         {
           "type": "effort",
           "values": [
-            "none",
+            "minimal",
             "low",
             "medium",
             "high",
@@ -3613,7 +3612,6 @@
         {
           "type": "effort",
           "values": [
-            "none",
             "low",
             "medium",
             "high",
@@ -3757,7 +3755,6 @@
         {
           "type": "effort",
           "values": [
-            "none",
             "low",
             "medium",
             "high",
@@ -3829,7 +3826,6 @@
         {
           "type": "effort",
           "values": [
-            "none",
             "low",
             "medium",
             "high",

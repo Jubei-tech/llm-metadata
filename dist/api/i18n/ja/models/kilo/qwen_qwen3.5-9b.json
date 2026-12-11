@@ -4,7 +4,7 @@
   "cost": {
     "cache_read": 0.037,
     "input": 0.041,
-    "output": 0.061
+    "output": 0.06
   },
   "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
   "family": "qwen",

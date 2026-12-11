@@ -315,14 +315,14 @@
       "iconURL": "https://models.dev/logos/azure.svg",
       "id": "azure",
       "lobeIcon": "AzureAI.Color",
-      "modelCount": 101,
+      "modelCount": 98,
       "name": "Azure"
     },
     {
       "doc": "https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/models",
       "iconURL": "https://models.dev/logos/azure-cognitive-services.svg",
       "id": "azure-cognitive-services",
-      "modelCount": 101,
+      "modelCount": 98,
       "name": "Azure Cognitive Services"
     },
     {
@@ -443,7 +443,7 @@
       "iconURL": "https://models.dev/logos/chutes.svg",
       "id": "chutes",
       "lobeIcon": "Chutes",
-      "modelCount": 27,
+      "modelCount": 23,
       "name": "Chutes"
     },
     {
@@ -491,7 +491,7 @@
       "iconURL": "https://models.dev/logos/cloudflare-workers-ai.svg",
       "id": "cloudflare-workers-ai",
       "lobeIcon": "Cloudflare.Color",
-      "modelCount": 18,
+      "modelCount": 19,
       "name": "Cloudflare Workers AI"
     },
     {
@@ -506,7 +506,7 @@
       "doc": "https://commandcode.ai/docs/provider",
       "iconURL": "https://models.dev/logos/commandcode.svg",
       "id": "commandcode",
-      "modelCount": 90,
+      "modelCount": 91,
       "name": "CommandCode"
     },
     {
@@ -578,7 +578,7 @@
       "iconURL": "https://models.dev/logos/deepinfra.svg",
       "id": "deepinfra",
       "lobeIcon": "DeepInfra",
-      "modelCount": 81,
+      "modelCount": 82,
       "name": "Deep Infra"
     },
     {
@@ -1126,7 +1126,7 @@
       "doc": "https://kenari.id/docs",
       "iconURL": "https://models.dev/logos/kenari.svg",
       "id": "kenari",
-      "modelCount": 79,
+      "modelCount": 77,
       "name": "Kenari"
     },
     {
@@ -1134,7 +1134,7 @@
       "doc": "https://kilo.ai",
       "iconURL": "https://models.dev/logos/kilo.svg",
       "id": "kilo",
-      "modelCount": 467,
+      "modelCount": 458,
       "name": "Kilo Gateway"
     },
     {
@@ -1244,7 +1244,7 @@
       "doc": "https://llmgateway.io/docs",
       "iconURL": "https://models.dev/logos/llmgateway.svg",
       "id": "llmgateway",
-      "modelCount": 221,
+      "modelCount": 225,
       "name": "DevPass (LLM Gateway)"
     },
     {
@@ -1252,7 +1252,7 @@
       "doc": "https://llmgateway.io/docs",
       "iconURL": "https://models.dev/logos/llmgateway-providers.svg",
       "id": "llmgateway-providers",
-      "modelCount": 520,
+      "modelCount": 532,
       "name": "LLM Gateway"
     },
     {
@@ -1544,7 +1544,7 @@
       "doc": "https://docs.near.ai/",
       "iconURL": "https://models.dev/logos/nearai.svg",
       "id": "nearai",
-      "modelCount": 56,
+      "modelCount": 57,
       "name": "NEAR AI Cloud"
     },
     {
@@ -1664,7 +1664,7 @@
       "iconURL": "https://models.dev/logos/openai.svg",
       "id": "openai",
       "lobeIcon": "OpenAI.Color",
-      "modelCount": 46,
+      "modelCount": 47,
       "name": "OpenAI"
     },
     {
@@ -1673,7 +1673,7 @@
       "iconURL": "https://models.dev/logos/opencode.svg",
       "id": "opencode",
       "lobeIcon": "OpenCode",
-      "modelCount": 153,
+      "modelCount": 154,
       "name": "OpenCode"
     },
     {
@@ -1698,7 +1698,7 @@
       "iconURL": "https://models.dev/logos/openrouter.svg",
       "id": "openrouter",
       "lobeIcon": "OpenRouter.Color",
-      "modelCount": 370,
+      "modelCount": 365,
       "name": "OpenRouter"
     },
     {
@@ -1915,6 +1915,14 @@
       "lobeIcon": "Requesty",
       "modelCount": 212,
       "name": "Requesty"
+    },
+    {
+      "api": "https://gateway.respan.ai/v1",
+      "doc": "https://respan.ai/docs/gateway/overview",
+      "iconURL": "https://models.dev/logos/respan.svg",
+      "id": "respan",
+      "modelCount": 24,
+      "name": "Respan"
     },
     {
       "api": "https://api.routing.run/v1",
@@ -2464,7 +2472,7 @@
       "iconURL": "https://models.dev/logos/vercel.svg",
       "id": "vercel",
       "lobeIcon": "Vercel.Color",
-      "modelCount": 425,
+      "modelCount": 420,
       "name": "Vercel AI Gateway"
     },
     {
@@ -2488,7 +2496,7 @@
       "doc": "https://docs.vivgrid.com/models",
       "iconURL": "https://models.dev/logos/vivgrid.svg",
       "id": "vivgrid",
-      "modelCount": 33,
+      "modelCount": 34,
       "name": "Vivgrid"
     },
     {

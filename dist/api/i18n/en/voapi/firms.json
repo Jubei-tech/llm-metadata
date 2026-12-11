@@ -396,7 +396,7 @@
       "doc": "https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/models",
       "icon": "lb:azureai-color",
       "id": "azure",
-      "modelCount": 101,
+      "modelCount": 98,
       "name": "Azure",
       "status": 1
     },
@@ -406,7 +406,7 @@
       "doc": "https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/models",
       "icon": "https://models.dev/logos/azure-cognitive-services.svg",
       "id": "azure-cognitive-services",
-      "modelCount": 101,
+      "modelCount": 98,
       "name": "Azure Cognitive Services",
       "status": 1
     },
@@ -556,7 +556,7 @@
       "doc": "https://llm.chutes.ai/v1/models",
       "icon": "lb:chutes",
       "id": "chutes",
-      "modelCount": 27,
+      "modelCount": 23,
       "name": "Chutes",
       "status": 1
     },
@@ -616,7 +616,7 @@
       "doc": "https://developers.cloudflare.com/workers-ai/models/",
       "icon": "lb:cloudflare-color",
       "id": "cloudflare-workers-ai",
-      "modelCount": 18,
+      "modelCount": 19,
       "name": "Cloudflare Workers AI",
       "status": 1
     },
@@ -636,7 +636,7 @@
       "doc": "https://commandcode.ai/docs/provider",
       "icon": "https://models.dev/logos/commandcode.svg",
       "id": "commandcode",
-      "modelCount": 90,
+      "modelCount": 91,
       "name": "CommandCode",
       "status": 1
     },
@@ -726,7 +726,7 @@
       "doc": "https://deepinfra.com/models",
       "icon": "lb:deepinfra",
       "id": "deepinfra",
-      "modelCount": 81,
+      "modelCount": 82,
       "name": "Deep Infra",
       "status": 1
     },
@@ -1406,7 +1406,7 @@
       "doc": "https://kenari.id/docs",
       "icon": "https://models.dev/logos/kenari.svg",
       "id": "kenari",
-      "modelCount": 79,
+      "modelCount": 77,
       "name": "Kenari",
       "status": 1
     },
@@ -1416,7 +1416,7 @@
       "doc": "https://kilo.ai",
       "icon": "https://models.dev/logos/kilo.svg",
       "id": "kilo",
-      "modelCount": 467,
+      "modelCount": 458,
       "name": "Kilo Gateway",
       "status": 1
     },
@@ -1556,7 +1556,7 @@
       "doc": "https://llmgateway.io/docs",
       "icon": "https://models.dev/logos/llmgateway.svg",
       "id": "llmgateway",
-      "modelCount": 221,
+      "modelCount": 225,
       "name": "DevPass (LLM Gateway)",
       "status": 1
     },
@@ -1566,7 +1566,7 @@
       "doc": "https://llmgateway.io/docs",
       "icon": "https://models.dev/logos/llmgateway-providers.svg",
       "id": "llmgateway-providers",
-      "modelCount": 520,
+      "modelCount": 532,
       "name": "LLM Gateway",
       "status": 1
     },
@@ -1926,7 +1926,7 @@
       "doc": "https://docs.near.ai/",
       "icon": "https://models.dev/logos/nearai.svg",
       "id": "nearai",
-      "modelCount": 56,
+      "modelCount": 57,
       "name": "NEAR AI Cloud",
       "status": 1
     },
@@ -2076,7 +2076,7 @@
       "doc": "https://platform.openai.com/docs/models",
       "icon": "lb:openai-color",
       "id": "openai",
-      "modelCount": 46,
+      "modelCount": 47,
       "name": "OpenAI",
       "status": 1
     },
@@ -2086,7 +2086,7 @@
       "doc": "https://opencode.ai/v2/docs/console/models/",
       "icon": "lb:opencode",
       "id": "opencode",
-      "modelCount": 153,
+      "modelCount": 154,
       "name": "OpenCode",
       "status": 1
     },
@@ -2116,7 +2116,7 @@
       "doc": "https://openrouter.ai/models",
       "icon": "lb:openrouter-color",
       "id": "openrouter",
-      "modelCount": 370,
+      "modelCount": 365,
       "name": "OpenRouter",
       "status": 1
     },
@@ -2388,6 +2388,16 @@
       "id": "requesty",
       "modelCount": 212,
       "name": "Requesty",
+      "status": 1
+    },
+    {
+      "api": "https://gateway.respan.ai/v1",
+      "description": "",
+      "doc": "https://respan.ai/docs/gateway/overview",
+      "icon": "https://models.dev/logos/respan.svg",
+      "id": "respan",
+      "modelCount": 24,
+      "name": "Respan",
       "status": 1
     },
     {
@@ -3076,7 +3086,7 @@
       "doc": "https://github.com/vercel/ai/tree/5eb85cc45a259553501f535b8ac79a77d0e79223/packages/gateway",
       "icon": "lb:vercel-color",
       "id": "vercel",
-      "modelCount": 425,
+      "modelCount": 420,
       "name": "Vercel AI Gateway",
       "status": 1
     },
@@ -3106,7 +3116,7 @@
       "doc": "https://docs.vivgrid.com/models",
       "icon": "https://models.dev/logos/vivgrid.svg",
       "id": "vivgrid",
-      "modelCount": 33,
+      "modelCount": 34,
       "name": "Vivgrid",
       "status": 1
     },

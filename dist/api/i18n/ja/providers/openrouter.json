@@ -2131,8 +2131,8 @@
       "canonical_model_id": "deepseek/deepseek-v4-pro",
       "cost": {
         "cache_read": 0.22,
-        "input": 0.54263,
-        "output": 1.558
+        "input": 0.60347,
+        "output": 1.5016
       },
       "description": "Open MoE flagship with million-token context for coding and long agent runs",
       "family": "deepseek-pro",
@@ -2219,8 +2219,8 @@
       "attachment": true,
       "canonical_model_id": "deepseek/deepseek-v4.1-flash",
       "cost": {
-        "cache_read": 0.0024,
-        "input": 0.12,
+        "cache_read": 0.018,
+        "input": 0.05,
         "output": 0.48
       },
       "description": "Fast DeepSeek model for efficient chat, coding help, and agent loops",
@@ -2230,7 +2230,7 @@
       "last_updated": "2026-09-10",
       "limit": {
         "context": 1048576,
-        "output": 393216
+        "output": 384000
       },
       "modalities": {
         "input": [
@@ -3855,9 +3855,9 @@
       "attachment": true,
       "canonical_model_id": "google/gemma-4-26b-a4b-it",
       "cost": {
-        "cache_read": 0.009225,
-        "input": 0.032878,
-        "output": 0.120553
+        "cache_read": 0.045,
+        "input": 0.09,
+        "output": 0.27
       },
       "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
       "family": "gemma",
@@ -3932,9 +3932,9 @@
       "attachment": true,
       "canonical_model_id": "google/gemma-4-26b-a4b-it",
       "cost": {
-        "cache_read": 0.011691,
-        "input": 0.0433,
-        "output": 0.159
+        "cache_read": 0.00864,
+        "input": 0.032,
+        "output": 0.117
       },
       "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
       "family": "gemma",
@@ -4389,7 +4389,7 @@
       "id": "inclusionai/ling-3.2-flash",
       "last_updated": "2026-11-05",
       "limit": {
-        "context": 1048576,
+        "context": 262144,
         "output": 32768
       },
       "modalities": {
@@ -6124,9 +6124,9 @@
       "attachment": true,
       "canonical_model_id": "moonshotai/kimi-k2.6",
       "cost": {
-        "cache_read": 0.16,
-        "input": 0.95,
-        "output": 4
+        "cache_read": 0.15,
+        "input": 0.65,
+        "output": 3.41
       },
       "description": "Multimodal Kimi workhorse for agent loops, coding tasks, and visual context",
       "family": "kimi",
@@ -7154,50 +7154,11 @@
       "temperature": false,
       "tool_call": true
     },
-    "openai/gpt-5-image": {
-      "attachment": true,
-      "canonical_model_id": "openai/gpt-5-image",
-      "cost": {
-        "cache_read": 1.25,
-        "input": 10,
-        "output": 10
-      },
-      "description": "Image model for prompt-driven generation, editing, and visual design workflows",
-      "family": "gpt-image",
-      "id": "openai/gpt-5-image",
-      "knowledge": "2024-10-01",
-      "last_updated": "2025-10-14",
-      "limit": {
-        "context": 400000,
-        "output": 128000
-      },
-      "modalities": {
-        "input": [
-          "image",
-          "text",
-          "pdf"
-        ],
-        "output": [
-          "image",
-          "text"
-        ]
-      },
-      "name": "GPT-5 Image",
-      "open_weights": false,
-      "reasoning": true,
-      "reasoning_options": [],
-      "release_date": "2025-10-14",
-      "status": "deprecated",
-      "structured_output": true,
-      "temperature": true,
-      "tool_call": false,
-      "type": "image"
-    },
     "openai/gpt-5-mini": {
       "attachment": true,
       "canonical_model_id": "openai/gpt-5-mini",
       "cost": {
-        "cache_read": 0.025,
+        "cache_read": 0.03,
         "input": 0.25,
         "output": 2
       },
@@ -7245,7 +7206,7 @@
       "attachment": true,
       "canonical_model_id": "openai/gpt-5-nano",
       "cost": {
-        "cache_read": 0.005,
+        "cache_read": 0.01,
         "input": 0.05,
         "output": 0.4
       },
@@ -7284,50 +7245,6 @@
         }
       ],
       "release_date": "2025-08-07",
-      "status": "deprecated",
-      "structured_output": true,
-      "temperature": false,
-      "tool_call": true
-    },
-    "openai/gpt-5-pro": {
-      "attachment": true,
-      "canonical_model_id": "openai/gpt-5-pro",
-      "cost": {
-        "input": 15,
-        "output": 120
-      },
-      "description": "Higher-accuracy GPT-5 tier for tough analysis, coding reviews, and planning",
-      "family": "gpt-pro",
-      "id": "openai/gpt-5-pro",
-      "knowledge": "2024-09-30",
-      "last_updated": "2025-10-06",
-      "limit": {
-        "context": 400000,
-        "input": 272000,
-        "output": 128000
-      },
-      "modalities": {
-        "input": [
-          "image",
-          "text",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "GPT-5 Pro",
-      "open_weights": false,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "high"
-          ]
-        }
-      ],
-      "release_date": "2025-10-06",
       "status": "deprecated",
       "structured_output": true,
       "temperature": false,
@@ -9678,87 +9595,6 @@
       "temperature": true,
       "tool_call": true
     },
-    "openai/o3": {
-      "attachment": true,
-      "canonical_model_id": "openai/o3",
-      "cost": {
-        "cache_read": 0.5,
-        "input": 2,
-        "output": 8
-      },
-      "description": "Deliberate o-series reasoner for hard math, coding, and multi-step analysis",
-      "family": "o",
-      "id": "openai/o3",
-      "knowledge": "2024-06",
-      "last_updated": "2025-04-16",
-      "limit": {
-        "context": 200000,
-        "output": 100000
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "o3",
-      "open_weights": false,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "toggle"
-        }
-      ],
-      "release_date": "2025-04-16",
-      "status": "deprecated",
-      "structured_output": true,
-      "temperature": false,
-      "tool_call": true
-    },
-    "openai/o3-pro": {
-      "attachment": true,
-      "canonical_model_id": "openai/o3-pro",
-      "cost": {
-        "input": 20,
-        "output": 80
-      },
-      "description": "High-effort o3 tier for difficult technical reasoning and careful answers",
-      "family": "o-pro",
-      "id": "openai/o3-pro",
-      "knowledge": "2024-06",
-      "last_updated": "2025-06-10",
-      "limit": {
-        "context": 200000,
-        "output": 100000
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "pdf",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "o3-pro",
-      "open_weights": false,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "toggle"
-        }
-      ],
-      "release_date": "2025-06-10",
-      "status": "deprecated",
-      "structured_output": true,
-      "temperature": false,
-      "tool_call": true
-    },
     "openrouter/auto": {
       "attachment": true,
       "description": "Image model for prompt-driven generation, editing, and visual design workflows",
@@ -10923,7 +10759,7 @@
       "attachment": true,
       "canonical_model_id": "alibaba/qwen3.5-27b",
       "cost": {
-        "cache_read": 0.018,
+        "cache_read": 0.045,
         "input": 0.18,
         "output": 1.5
       },
@@ -11040,9 +10876,9 @@
       "attachment": true,
       "canonical_model_id": "alibaba/qwen3.5-9b",
       "cost": {
-        "cache_read": 0.075,
-        "input": 0.083,
-        "output": 0.122
+        "cache_read": 0.0765,
+        "input": 0.085,
+        "output": 0.125
       },
       "description": "Qwen instruction model for multilingual chat, reasoning, and tool use",
       "family": "qwen",
@@ -11652,9 +11488,9 @@
       "attachment": true,
       "canonical_model_id": "alibaba/qwen3.8-27b",
       "cost": {
-        "cache_read": 0.059,
-        "input": 0.06,
-        "output": 1.96
+        "cache_read": 0.018,
+        "input": 0.04,
+        "output": 1.35
       },
       "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
       "family": "qwen",
@@ -11662,7 +11498,7 @@
       "last_updated": "2026-08-14",
       "limit": {
         "context": 1024000,
-        "output": 131072
+        "output": 65536
       },
       "modalities": {
         "input": [
@@ -11698,7 +11534,7 @@
       "canonical_model_id": "alibaba/qwen3.8-27b",
       "cost": {
         "cache_read": 0.01632,
-        "input": 0.034,
+        "input": 0.06,
         "output": 1.25
       },
       "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
@@ -12854,49 +12690,6 @@
       "temperature": true,
       "tool_call": false
     },
-    "tencent/hy3": {
-      "attachment": false,
-      "canonical_model_id": "tencent/hy3",
-      "cost": {
-        "cache_read": 0.033,
-        "input": 0.132,
-        "output": 0.528
-      },
-      "description": "Tencent Hy reasoning model for coding, instruction following, and agent tasks",
-      "family": "hy",
-      "id": "tencent/hy3",
-      "last_updated": "2026-07-06",
-      "limit": {
-        "context": 262144,
-        "input": 192000,
-        "output": 128000
-      },
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Hy3",
-      "open_weights": true,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "none",
-            "low",
-            "high"
-          ]
-        }
-      ],
-      "release_date": "2026-07-06",
-      "structured_output": true,
-      "temperature": true,
-      "tool_call": true
-    },
     "tencent/hy4": {
       "attachment": true,
       "canonical_model_id": "tencent/hy4",
@@ -13183,7 +12976,7 @@
       "attachment": true,
       "canonical_model_id": "thinkingmachines/inkling-2-mini",
       "cost": {
-        "cache_read": 0.006989,
+        "cache_read": 0.011399,
         "input": 0.0241,
         "output": 0.0965
       },
@@ -14450,7 +14243,7 @@
       "attachment": false,
       "canonical_model_id": "zhipuai/glm-5.1",
       "cost": {
-        "cache_read": 0.141,
+        "cache_read": 0.17014,
         "input": 0.94,
         "output": 2.95
       },
@@ -15077,9 +14870,9 @@
     "~deepseek/deepseek-flash-latest": {
       "attachment": true,
       "cost": {
-        "cache_read": 0.001,
-        "input": 0.02,
-        "output": 0.2
+        "cache_read": 0.0013,
+        "input": 0.026,
+        "output": 0.26
       },
       "description": "Fast DeepSeek model for efficient chat, coding help, and agent loops",
       "family": "deepseek-flash",
@@ -15163,9 +14956,9 @@
     "~deepseek/deepseek-pro-latest": {
       "attachment": false,
       "cost": {
-        "cache_read": 0.00441,
-        "input": 0.1386,
-        "output": 0.4158
+        "cache_read": 0.017472,
+        "input": 0.54912,
+        "output": 1.64736
       },
       "description": "Flagship DeepSeek model for coding, reasoning, and agentic work",
       "family": "deepseek",
@@ -15554,7 +15347,7 @@
       "cost": {
         "cache_read": 0.2,
         "input": 0.2403,
-        "output": 24.46
+        "output": 8.1523
       },
       "description": "Kimi multimodal agent model for visual understanding, coding, and planning",
       "family": "kimi-pro",

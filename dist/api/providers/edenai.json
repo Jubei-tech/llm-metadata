@@ -3354,7 +3354,7 @@
       "attachment": true,
       "canonical_model_id": "zhipuai/glm-5.4",
       "cost": {
-        "cache_read": 0.25,
+        "cache_read": 0.14,
         "input": 1.3,
         "output": 4
       },
@@ -3753,8 +3753,7 @@
       "knowledge": "2024-09-30",
       "last_updated": "2025-08-07",
       "limit": {
-        "context": 400000,
-        "input": 272000,
+        "context": 272000,
         "output": 128000
       },
       "modalities": {
@@ -3801,8 +3800,7 @@
       "knowledge": "2024-05-31",
       "last_updated": "2025-08-07",
       "limit": {
-        "context": 400000,
-        "input": 272000,
+        "context": 272000,
         "output": 128000
       },
       "modalities": {
@@ -3849,8 +3847,7 @@
       "knowledge": "2024-05-31",
       "last_updated": "2025-08-07",
       "limit": {
-        "context": 400000,
-        "input": 272000,
+        "context": 272000,
         "output": 128000
       },
       "modalities": {
@@ -6707,8 +6704,8 @@
       "attachment": true,
       "canonical_model_id": "moonshotai/kimi-k2.6",
       "cost": {
-        "input": 0.6513,
-        "output": 3.256502
+        "input": 0.6492,
+        "output": 3.246001
       },
       "description": "Multimodal Kimi workhorse for agent loops, coding tasks, and visual context",
       "family": "kimi",
@@ -7680,8 +7677,8 @@
       "attachment": true,
       "canonical_model_id": "mistral/ministral-3-14b-instruct-2512",
       "cost": {
-        "input": 0.32565,
-        "output": 0.4342
+        "input": 0.3246,
+        "output": 0.4328
       },
       "description": "Open vision-language model for efficient local deployment, instruction following, and tool use",
       "family": "ministral",
@@ -9338,8 +9335,8 @@
       "attachment": false,
       "canonical_model_id": "alibaba/qwen3-coder-next",
       "cost": {
-        "input": 0.162825,
-        "output": 0.8684
+        "input": 0.1623,
+        "output": 0.8656
       },
       "description": "Open-weight Qwen coding model for agents, repository edits, and multi-turn tool use",
       "family": "qwen-coder",
