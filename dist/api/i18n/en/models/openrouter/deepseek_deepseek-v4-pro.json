@@ -2,9 +2,9 @@
   "attachment": false,
   "canonical_model_id": "deepseek/deepseek-v4-pro",
   "cost": {
-    "cache_read": 0.23,
-    "input": 0.43278,
-    "output": 1.5356
+    "cache_read": 0.22,
+    "input": 0.54263,
+    "output": 1.558
   },
   "description": "Open MoE flagship with million-token context for coding and long agent runs",
   "family": "deepseek-pro",

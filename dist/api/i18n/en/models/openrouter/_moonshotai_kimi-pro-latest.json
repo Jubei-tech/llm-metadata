@@ -3,7 +3,7 @@
   "cost": {
     "cache_read": 0.2,
     "input": 0.2403,
-    "output": 8.1523
+    "output": 24.46
   },
   "description": "Kimi multimodal agent model for visual understanding, coding, and planning",
   "family": "kimi-pro",
