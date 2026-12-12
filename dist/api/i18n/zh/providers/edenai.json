@@ -3892,8 +3892,7 @@
       "knowledge": "2024-09-30",
       "last_updated": "2025-10-06",
       "limit": {
-        "context": 400000,
-        "input": 272000,
+        "context": 272000,
         "output": 272000
       },
       "modalities": {
@@ -5610,6 +5609,74 @@
         }
       ],
       "release_date": "2026-11-24",
+      "structured_output": true,
+      "temperature": false,
+      "tool_call": true
+    },
+    "gpt-6.3-astra": {
+      "attachment": true,
+      "canonical_model_id": "openai/gpt-6.3-astra",
+      "cost": {
+        "cache_read": 0.4,
+        "cache_write": 10,
+        "context_over_200k": {
+          "cache_read": 0.8,
+          "cache_write": 20,
+          "input": 16,
+          "output": 60
+        },
+        "input": 8,
+        "output": 40,
+        "tiers": [
+          {
+            "cache_read": 0.8,
+            "cache_write": 20,
+            "input": 16,
+            "output": 60,
+            "tier": {
+              "size": 272000,
+              "type": "context"
+            }
+          }
+        ]
+      },
+      "description": "OpenAI's flagship reasoning model for complex coding, visual design, research and professional work, with native audio understanding.",
+      "family": "gpt-astra",
+      "id": "gpt-6.3-astra",
+      "knowledge": "2026-05-18",
+      "last_updated": "2026-12-11",
+      "limit": {
+        "context": 1050000,
+        "input": 922000,
+        "output": 128000
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf",
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GPT-6.3 Astra",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-11",
       "structured_output": true,
       "temperature": false,
       "tool_call": true
@@ -7518,9 +7585,9 @@
       "attachment": true,
       "canonical_model_id": "minimax/MiniMax-M3.1-Flash",
       "cost": {
-        "cache_read": 0.0075,
-        "input": 0.075,
-        "output": 0.3
+        "cache_read": 0.015,
+        "input": 0.135,
+        "output": 0.54
       },
       "description": "Frontier multimodal coding model with 1M context window and tunable thinking depth",
       "family": "minimax-m-flash",
@@ -8796,95 +8863,6 @@
       "release_date": "2024-12-03",
       "structured_output": true,
       "temperature": true,
-      "tool_call": true
-    },
-    "o3": {
-      "attachment": true,
-      "canonical_model_id": "openai/o3",
-      "cost": {
-        "cache_read": 0.5,
-        "input": 2,
-        "output": 8
-      },
-      "description": "Deliberate o-series reasoner for hard math, coding, and multi-step analysis",
-      "family": "o",
-      "id": "o3",
-      "knowledge": "2024-06",
-      "last_updated": "2025-04-16",
-      "limit": {
-        "context": 200000,
-        "output": 100000
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "o3",
-      "open_weights": false,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "release_date": "2025-04-16",
-      "structured_output": true,
-      "temperature": false,
-      "tool_call": true
-    },
-    "o3-pro": {
-      "attachment": true,
-      "canonical_model_id": "openai/o3-pro",
-      "cost": {
-        "input": 20,
-        "output": 80
-      },
-      "description": "High-effort o3 tier for difficult technical reasoning and careful answers",
-      "family": "o-pro",
-      "id": "o3-pro",
-      "knowledge": "2024-06",
-      "last_updated": "2025-06-10",
-      "limit": {
-        "context": 200000,
-        "output": 100000
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "pdf",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "o3-pro",
-      "open_weights": false,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "release_date": "2025-06-10",
-      "structured_output": true,
-      "temperature": false,
       "tool_call": true
     },
     "palmyra-vision-7b": {

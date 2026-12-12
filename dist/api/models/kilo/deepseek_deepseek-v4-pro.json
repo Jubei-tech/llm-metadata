@@ -2,9 +2,9 @@
   "attachment": false,
   "canonical_model_id": "deepseek/deepseek-v4-pro",
   "cost": {
-    "cache_read": 0.22,
-    "input": 0.61361,
-    "output": 1.5016
+    "cache_read": 0.24,
+    "input": 0.25871,
+    "output": 1.5791
   },
   "description": "Flagship DeepSeek model for coding, reasoning, and agentic work",
   "family": "deepseek-pro",

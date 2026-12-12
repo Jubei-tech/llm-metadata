@@ -74679,6 +74679,78 @@
         "temperature": false,
         "tool_call": true
       },
+      "openai/gpt-6.3-astra": {
+        "attachment": true,
+        "canonical_model_id": "openai/gpt-6.3-astra",
+        "cost": {
+          "cache_read": 0.4,
+          "cache_write": 10,
+          "context_over_200k": {
+            "cache_read": 0.8,
+            "cache_write": 20,
+            "input": 16,
+            "output": 60
+          },
+          "input": 8,
+          "output": 40,
+          "tiers": [
+            {
+              "cache_read": 0.8,
+              "cache_write": 20,
+              "input": 16,
+              "output": 60,
+              "tier": {
+                "size": 272000,
+                "type": "context"
+              }
+            }
+          ]
+        },
+        "description": "OpenAI's flagship reasoning model for complex coding, visual design, research and professional work, with native audio understanding.",
+        "family": "gpt-astra",
+        "id": "openai/gpt-6.3-astra",
+        "knowledge": "2026-05-18",
+        "last_updated": "2026-12-11",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "GPT-6.3 Astra",
+        "open_weights": false,
+        "provider": {
+          "api": "https://gateway.ai.cloudflare.com/v1/${CLOUDFLARE_ACCOUNT_ID}/${CLOUDFLARE_GATEWAY_ID}/openai",
+          "npm": "@ai-sdk/openai"
+        },
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-11",
+        "structured_output": true,
+        "temperature": false,
+        "tool_call": true
+      },
       "openai/o3": {
         "attachment": true,
         "canonical_model_id": "openai/o3",
@@ -84528,6 +84600,73 @@
           }
         ],
         "release_date": "2026-11-17",
+        "structured_output": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "gpt-6.3-astra": {
+        "attachment": true,
+        "canonical_model_id": "openai/gpt-6.3-astra",
+        "cost": {
+          "cache_read": 0.4,
+          "cache_write": 10,
+          "context_over_200k": {
+            "cache_read": 0.8,
+            "cache_write": 20,
+            "input": 16,
+            "output": 60
+          },
+          "input": 8,
+          "output": 40,
+          "tiers": [
+            {
+              "cache_read": 0.8,
+              "cache_write": 20,
+              "input": 16,
+              "output": 60,
+              "tier": {
+                "size": 272000,
+                "type": "context"
+              }
+            }
+          ]
+        },
+        "description": "OpenAI's flagship reasoning model for complex coding, visual design, research and professional work, with native audio understanding.",
+        "family": "gpt-astra",
+        "id": "gpt-6.3-astra",
+        "knowledge": "2026-05-18",
+        "last_updated": "2026-12-11",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "GPT-6.3 Astra",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-11",
         "structured_output": true,
         "temperature": false,
         "tool_call": true
@@ -104186,6 +104325,7 @@
           }
         ],
         "release_date": "2026-11-19",
+        "status": "deprecated",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -115562,8 +115702,7 @@
         "knowledge": "2024-09-30",
         "last_updated": "2025-10-06",
         "limit": {
-          "context": 400000,
-          "input": 272000,
+          "context": 272000,
           "output": 272000
         },
         "modalities": {
@@ -117280,6 +117419,74 @@
           }
         ],
         "release_date": "2026-11-24",
+        "structured_output": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "gpt-6.3-astra": {
+        "attachment": true,
+        "canonical_model_id": "openai/gpt-6.3-astra",
+        "cost": {
+          "cache_read": 0.4,
+          "cache_write": 10,
+          "context_over_200k": {
+            "cache_read": 0.8,
+            "cache_write": 20,
+            "input": 16,
+            "output": 60
+          },
+          "input": 8,
+          "output": 40,
+          "tiers": [
+            {
+              "cache_read": 0.8,
+              "cache_write": 20,
+              "input": 16,
+              "output": 60,
+              "tier": {
+                "size": 272000,
+                "type": "context"
+              }
+            }
+          ]
+        },
+        "description": "OpenAI's flagship reasoning model for complex coding, visual design, research and professional work, with native audio understanding.",
+        "family": "gpt-astra",
+        "id": "gpt-6.3-astra",
+        "knowledge": "2026-05-18",
+        "last_updated": "2026-12-11",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "GPT-6.3 Astra",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-11",
         "structured_output": true,
         "temperature": false,
         "tool_call": true
@@ -119188,9 +119395,9 @@
         "attachment": true,
         "canonical_model_id": "minimax/MiniMax-M3.1-Flash",
         "cost": {
-          "cache_read": 0.0075,
-          "input": 0.075,
-          "output": 0.3
+          "cache_read": 0.015,
+          "input": 0.135,
+          "output": 0.54
         },
         "description": "Frontier multimodal coding model with 1M context window and tunable thinking depth",
         "family": "minimax-m-flash",
@@ -120466,95 +120673,6 @@
         "release_date": "2024-12-03",
         "structured_output": true,
         "temperature": true,
-        "tool_call": true
-      },
-      "o3": {
-        "attachment": true,
-        "canonical_model_id": "openai/o3",
-        "cost": {
-          "cache_read": 0.5,
-          "input": 2,
-          "output": 8
-        },
-        "description": "Deliberate o-series reasoner for hard math, coding, and multi-step analysis",
-        "family": "o",
-        "id": "o3",
-        "knowledge": "2024-06",
-        "last_updated": "2025-04-16",
-        "limit": {
-          "context": 200000,
-          "output": 100000
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "o3",
-        "open_weights": false,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "effort",
-            "values": [
-              "low",
-              "medium",
-              "high"
-            ]
-          }
-        ],
-        "release_date": "2025-04-16",
-        "structured_output": true,
-        "temperature": false,
-        "tool_call": true
-      },
-      "o3-pro": {
-        "attachment": true,
-        "canonical_model_id": "openai/o3-pro",
-        "cost": {
-          "input": 20,
-          "output": 80
-        },
-        "description": "High-effort o3 tier for difficult technical reasoning and careful answers",
-        "family": "o-pro",
-        "id": "o3-pro",
-        "knowledge": "2024-06",
-        "last_updated": "2025-06-10",
-        "limit": {
-          "context": 200000,
-          "output": 100000
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "pdf",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "o3-pro",
-        "open_weights": false,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "effort",
-            "values": [
-              "low",
-              "medium",
-              "high"
-            ]
-          }
-        ],
-        "release_date": "2025-06-10",
-        "structured_output": true,
-        "temperature": false,
         "tool_call": true
       },
       "palmyra-vision-7b": {
@@ -154714,7 +154832,7 @@
         "cost": {
           "cache_read": 0.03,
           "input": 0.8,
-          "output": 2.5
+          "output": 2.4
         },
         "description": "Open-weights agentic reasoning model for software engineering and long-running professional work",
         "family": "ergo",
@@ -155802,7 +155920,8 @@
         "attachment": true,
         "canonical_model_id": "alibaba/qwen3.6-27b",
         "cost": {
-          "input": 0.32,
+          "cache_read": 0.1,
+          "input": 0.45,
           "output": 3.2
         },
         "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
@@ -156193,9 +156312,9 @@
         "attachment": true,
         "canonical_model_id": "xiaomi/mimo-v2.6-flash",
         "cost": {
-          "cache_read": 0.02,
-          "input": 0.3,
-          "output": 0.27
+          "cache_read": 0.0028,
+          "input": 0.14,
+          "output": 0.28
         },
         "description": "MiMo Flash model for multimodal coding agents and long-context automation",
         "family": "mimo-flash",
@@ -156578,9 +156697,9 @@
         "attachment": false,
         "canonical_model_id": "deepseek/deepseek-v4-pro",
         "cost": {
-          "cache_read": 0.22,
-          "input": 0.62375,
-          "output": 1.5016
+          "cache_read": 0.2,
+          "input": 0.89,
+          "output": 1.5069
         },
         "description": "Open MoE flagship with million-token context for coding and long agent runs",
         "family": "deepseek-pro",
@@ -156712,9 +156831,9 @@
         "attachment": true,
         "canonical_model_id": "deepseek/deepseek-v4.1-flash-1017",
         "cost": {
-          "cache_read": 0.0013,
-          "input": 0.026,
-          "output": 0.26
+          "cache_read": 0.006,
+          "input": 0.08,
+          "output": 0.1
         },
         "description": "Fast DeepSeek model for efficient chat, coding help, and agent loops",
         "family": "deepseek-flash",
@@ -156920,9 +157039,9 @@
         "attachment": true,
         "canonical_model_id": "google/gemma-4-26b-a4b-it",
         "cost": {
-          "cache_read": 0.03588,
-          "input": 0.06164,
-          "output": 0.2668
+          "cache_read": 0.03375,
+          "input": 0.0675,
+          "output": 0.2025
         },
         "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
         "family": "gemma",
@@ -158552,9 +158671,8 @@
         "attachment": false,
         "canonical_model_id": "zhipuai/glm-5.2",
         "cost": {
-          "cache_read": 0.105,
-          "input": 0.5625,
-          "output": 1.8
+          "input": 0.0069,
+          "output": 2.61
         },
         "description": "Open flagship GLM for long-horizon coding agents and million-token context work",
         "family": "glm",
@@ -177574,9 +177692,9 @@
         "attachment": false,
         "canonical_model_id": "deepseek/deepseek-v4-pro",
         "cost": {
-          "cache_read": 0.22,
-          "input": 0.61361,
-          "output": 1.5016
+          "cache_read": 0.24,
+          "input": 0.25871,
+          "output": 1.5791
         },
         "description": "Flagship DeepSeek model for coding, reasoning, and agentic work",
         "family": "deepseek-pro",
@@ -177716,7 +177834,7 @@
         "last_updated": "2026-10-17",
         "limit": {
           "context": 1048576,
-          "output": 384000
+          "output": 393216
         },
         "modalities": {
           "input": [
@@ -181003,8 +181121,8 @@
         "attachment": true,
         "canonical_model_id": "meta/llama-guard-4-12b",
         "cost": {
-          "input": 0.144,
-          "output": 0.144
+          "input": 0.18,
+          "output": 0.18
         },
         "description": "Safety model for policy screening, moderation, and risk-aware routing workflows",
         "family": "llama-guard",
@@ -183288,7 +183406,7 @@
         "knowledge": "2025-09",
         "last_updated": "2026-08-11",
         "limit": {
-          "context": 262144,
+          "context": 1048576,
           "output": 262144
         },
         "modalities": {
@@ -186709,6 +186827,106 @@
         "temperature": false,
         "tool_call": true
       },
+      "openai/gpt-6.3-astra": {
+        "attachment": true,
+        "canonical_model_id": "openai/gpt-6.3-astra",
+        "cost": {
+          "cache_read": 0.4,
+          "cache_write": 10,
+          "input": 8,
+          "output": 40
+        },
+        "description": "GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work. It is suited for agentic coding, frontend and physical engineering, and professional work,...",
+        "family": "gpt-astra",
+        "id": "openai/gpt-6.3-astra",
+        "knowledge": "2026-05-18",
+        "last_updated": "2026-12-11",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "OpenAI: GPT-6.3 Astra (new)",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-11",
+        "structured_output": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "openai/gpt-6.3-astra-fast": {
+        "attachment": true,
+        "canonical_model_id": "openai/gpt-6.3-astra",
+        "cost": {
+          "cache_read": 0.8,
+          "cache_write": 20,
+          "input": 16,
+          "output": 80,
+          "reasoning": 0
+        },
+        "description": "GPT-6.3 Astra is OpenAI's flagship reasoning model for complex coding, visual design, and research. It can follow a project's conventions, check its work, and try a different approach when a check fails. It accepts text and images, generates text, and supports a 1,050,000-token context window with up to 128,000 output tokens, along with structured outputs, prompt caching, and Responses API tools such as web search.",
+        "family": "gpt-astra",
+        "id": "openai/gpt-6.3-astra-fast",
+        "knowledge": "2026-05-18",
+        "last_updated": "2026-12-11",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "OpenAI: GPT-6.3 Astra (Fast) ($$$$)",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-11",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
       "openai/gpt-audio": {
         "attachment": true,
         "canonical_model_id": "openai/gpt-audio",
@@ -187311,8 +187529,8 @@
         "canonical_model_id": "particle-ai/particle-1",
         "cost": {
           "cache_read": 0.03,
-          "input": 0.25,
-          "output": 1,
+          "input": 0.07,
+          "output": 0.5,
           "reasoning": 0
         },
         "description": "Particle-1 is Particle AI’s model for agentic coding and software engineering, post-trained on DeepSeek V4.1 Flash to complete tasks with fewer tokens. It supports text and image inputs, reasoning, tool use, and implicit prompt caching.",
@@ -191057,8 +191275,8 @@
         "knowledge": "2026-04",
         "last_updated": "2026-07-15",
         "limit": {
-          "context": 524288,
-          "output": 524288
+          "context": 1048576,
+          "output": 262144
         },
         "modalities": {
           "input": [
@@ -193824,7 +194042,8 @@
           "input": [
             "pdf",
             "image",
-            "text"
+            "text",
+            "audio"
           ],
           "output": [
             "text"
@@ -204193,6 +204412,56 @@
           }
         ],
         "release_date": "2026-11-17",
+        "structured_output": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "gpt-6.3-astra": {
+        "attachment": true,
+        "canonical_model_id": "openai/gpt-6.3-astra",
+        "cost": {
+          "cache_read": 0.4,
+          "cache_write": 10,
+          "input": 8,
+          "output": 40
+        },
+        "description": "OpenAI's flagship reasoning model for complex coding, visual design, research and professional work, with native audio understanding.",
+        "family": "gpt-astra",
+        "id": "gpt-6.3-astra",
+        "knowledge": "2026-05-18",
+        "last_updated": "2026-12-11",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "GPT-6.3 Astra",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-11",
         "structured_output": true,
         "temperature": false,
         "tool_call": true
@@ -217537,9 +217806,9 @@
         "attachment": true,
         "canonical_model_id": "deepseek/deepseek-v4.1-flash-1017",
         "cost": {
-          "cache_read": 0.0057,
-          "input": 0.285,
-          "output": 1.14
+          "cache_read": 0.00285,
+          "input": 0.1425,
+          "output": 0.57
         },
         "description": "October 17 update of DeepSeek V4.1 Flash with improved reasoning, coding, agentic tasks, and visual understanding",
         "family": "deepseek-flash",
@@ -217584,9 +217853,9 @@
       "corvex-ai/deepseek-v4.1-flash-latest": {
         "attachment": true,
         "cost": {
-          "cache_read": 0.0057,
-          "input": 0.285,
-          "output": 1.14
+          "cache_read": 0.00285,
+          "input": 0.1425,
+          "output": 0.57
         },
         "description": "Fast DeepSeek model for efficient chat, coding help, and agent loops",
         "family": "deepseek",
@@ -223375,6 +223644,51 @@
         "temperature": true,
         "tool_call": true
       },
+      "mistral/glm-5.4": {
+        "attachment": true,
+        "canonical_model_id": "zhipuai/glm-5.4",
+        "cost": {
+          "cache_read": 0.14,
+          "input": 1.4,
+          "output": 4.4
+        },
+        "description": "Multimodal GLM flagship model for coding, agents, and complex project delivery",
+        "family": "glm",
+        "id": "mistral/glm-5.4",
+        "last_updated": "2026-11-23",
+        "limit": {
+          "context": 1048576,
+          "output": 131072
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "GLM-5.4 (Mistral AI)",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-11-23",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
       "mistral/ministral-14b-2512": {
         "attachment": true,
         "canonical_model_id": "mistral/ministral-14b-2512",
@@ -226859,6 +227173,56 @@
           }
         ],
         "release_date": "2026-11-17",
+        "structured_output": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "openai/gpt-6.3-astra": {
+        "attachment": true,
+        "canonical_model_id": "openai/gpt-6.3-astra",
+        "cost": {
+          "cache_read": 0.4,
+          "cache_write": 10,
+          "input": 8,
+          "output": 40
+        },
+        "description": "OpenAI's flagship reasoning model for complex coding, visual design, research and professional work, with native audio understanding.",
+        "family": "gpt-astra",
+        "id": "openai/gpt-6.3-astra",
+        "knowledge": "2026-05-18",
+        "last_updated": "2026-12-11",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "GPT-6.3 Astra (OpenAI)",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-11",
         "structured_output": true,
         "temperature": false,
         "tool_call": true
@@ -244150,6 +244514,73 @@
           }
         ],
         "release_date": "2026-11-17",
+        "structured_output": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "openai/gpt-6.3-astra": {
+        "attachment": true,
+        "canonical_model_id": "openai/gpt-6.3-astra",
+        "cost": {
+          "cache_read": 0.4,
+          "cache_write": 10,
+          "context_over_200k": {
+            "cache_read": 0.8,
+            "cache_write": 20,
+            "input": 16,
+            "output": 60
+          },
+          "input": 8,
+          "output": 40,
+          "tiers": [
+            {
+              "cache_read": 0.8,
+              "cache_write": 20,
+              "input": 16,
+              "output": 60,
+              "tier": {
+                "size": 272000,
+                "type": "context"
+              }
+            }
+          ]
+        },
+        "description": "OpenAI's flagship reasoning model for complex coding, visual design, research and professional work, with native audio understanding.",
+        "family": "gpt-astra",
+        "id": "openai/gpt-6.3-astra",
+        "knowledge": "2026-05-18",
+        "last_updated": "2026-12-11",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "GPT-6.3 Astra",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-11",
         "structured_output": true,
         "temperature": false,
         "tool_call": true
@@ -264120,9 +264551,9 @@
         "attachment": true,
         "canonical_model_id": "google/gemma-4-26b-a4b-it",
         "cost": {
-          "cache_read": 0.046,
-          "input": 0.07,
-          "output": 0.24
+          "cache_read": 0.03375,
+          "input": 0.0675,
+          "output": 0.2025
         },
         "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
         "family": "gemma",
@@ -281831,8 +282262,24 @@
         "canonical_model_id": "openai/gpt-6.2-astra",
         "cost": {
           "cache_read": 0.4,
+          "context_over_200k": {
+            "cache_read": 0.8,
+            "input": 16,
+            "output": 60
+          },
           "input": 8,
-          "output": 40
+          "output": 40,
+          "tiers": [
+            {
+              "cache_read": 0.8,
+              "input": 16,
+              "output": 60,
+              "tier": {
+                "size": 272000,
+                "type": "context"
+              }
+            }
+          ]
         },
         "description": "A frontier reasoning model for coding, computer use, and professional work such as slides, spreadsheets, and documents.",
         "family": "gpt-astra",
@@ -281916,6 +282363,69 @@
           }
         ],
         "release_date": "2026-11-17",
+        "structured_output": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "openai/gpt-6.3-astra": {
+        "attachment": true,
+        "canonical_model_id": "openai/gpt-6.3-astra",
+        "cost": {
+          "cache_read": 0.4,
+          "context_over_200k": {
+            "cache_read": 0.8,
+            "input": 16,
+            "output": 60
+          },
+          "input": 8,
+          "output": 40,
+          "tiers": [
+            {
+              "cache_read": 0.8,
+              "input": 16,
+              "output": 60,
+              "tier": {
+                "size": 272000,
+                "type": "context"
+              }
+            }
+          ]
+        },
+        "description": "OpenAI's flagship reasoning model for complex coding, visual design, research and professional work, with native audio understanding.",
+        "family": "gpt-astra",
+        "id": "openai/gpt-6.3-astra",
+        "knowledge": "2026-05-18",
+        "last_updated": "2026-12-11",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "GPT-6.3 Astra",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-11",
         "structured_output": true,
         "temperature": false,
         "tool_call": true
@@ -292411,10 +292921,10 @@
         "attachment": true,
         "canonical_model_id": "anthropic/claude-haiku-5-5",
         "cost": {
-          "cache_read": 0.0117,
-          "cache_write": 0.14625,
-          "input": 0.117,
-          "output": 0.585
+          "cache_read": 0.013,
+          "cache_write": 0.1625,
+          "input": 0.13,
+          "output": 0.65
         },
         "description": "Fast Claude model for responsive assistance, classification, and lightweight agents",
         "family": "claude-haiku",
@@ -292461,10 +292971,10 @@
         "attachment": true,
         "canonical_model_id": "anthropic/claude-sonnet-5-5",
         "cost": {
-          "cache_read": 0.117,
-          "cache_write": 2.925,
-          "input": 2.34,
-          "output": 11.7
+          "cache_read": 0.13,
+          "cache_write": 3.25,
+          "input": 2.6,
+          "output": 13
         },
         "description": "Fast Claude model for everyday coding, agents, and knowledge work",
         "family": "claude-sonnet",
@@ -292596,9 +293106,9 @@
         "attachment": true,
         "canonical_model_id": "google/gemini-3.8-flash",
         "cost": {
-          "cache_read": 0.08775,
-          "input": 0.8775,
-          "output": 4.3875
+          "cache_read": 0.0975,
+          "input": 0.975,
+          "output": 4.875
         },
         "description": "Google's most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows",
         "family": "gemini-flash",
@@ -292641,8 +293151,8 @@
         "attachment": false,
         "canonical_model_id": "meta/llama-3.3-70b-instruct",
         "cost": {
-          "input": 0.117,
-          "output": 0.3744
+          "input": 0.767,
+          "output": 1.027
         },
         "description": "Popular open Llama workhorse for multilingual chat, coding, and self-hosting",
         "family": "llama",
@@ -292747,9 +293257,9 @@
         "attachment": true,
         "canonical_model_id": "openai/gpt-5.5",
         "cost": {
-          "cache_read": 0.585,
-          "input": 5.85,
-          "output": 35.1
+          "cache_read": 0.65,
+          "input": 6.5,
+          "output": 39
         },
         "description": "Default frontier GPT for coding, computer use, research, and knowledge work",
         "family": "gpt",
@@ -292843,8 +293353,8 @@
         "attachment": false,
         "canonical_model_id": "alibaba/qwen3-coder-480b-a35b-instruct",
         "cost": {
-          "input": 0.351,
-          "output": 1.17
+          "input": 0.39,
+          "output": 1.3
         },
         "description": "Open Qwen coding heavyweight for repository reasoning and agentic engineering",
         "family": "qwen-coder",
@@ -292873,9 +293383,9 @@
         "attachment": true,
         "canonical_model_id": "alibaba/qwen3.8-27b",
         "cost": {
-          "cache_read": 0.0468,
-          "input": 0.1755,
-          "output": 0.819
+          "cache_read": 0.0572,
+          "input": 0.26,
+          "output": 1.95
         },
         "description": "Dense 27B vision-language model for coding, agent tasks, and image and video understanding",
         "family": "qwen",
@@ -292917,9 +293427,9 @@
         "attachment": true,
         "canonical_model_id": "xai/grok-4.7",
         "cost": {
-          "cache_read": 0.585,
-          "input": 2.34,
-          "output": 7.02
+          "cache_read": 0.65,
+          "input": 2.6,
+          "output": 7.8
         },
         "description": "xAI's frontier model for long-running agents, coding, knowledge work, and visual projects",
         "family": "grok",
@@ -293002,8 +293512,8 @@
         "attachment": true,
         "canonical_model_id": "zhipuai/glm-5.3-flash",
         "cost": {
-          "input": 0.0975,
-          "output": 0.325
+          "input": 0.07605,
+          "output": 0.3055
         },
         "description": "Native multimodal GLM model for efficient coding and long-horizon agent tasks",
         "family": "glm-flash",
@@ -295847,7 +296357,7 @@
         "cost": {
           "cache_read": 0.2,
           "input": 2,
-          "output": 11
+          "output": 10
         },
         "description": "Multimodal Kimi model with a 1M-token context window and always-on reasoning, for coding, 3D creation and financial research",
         "family": "kimi-pro",
@@ -310659,6 +311169,7 @@
           }
         ],
         "release_date": "2026-11-26",
+        "status": "deprecated",
         "temperature": true,
         "tool_call": true
       },
@@ -315763,9 +316274,9 @@
         "attachment": false,
         "canonical_model_id": "deepseek/deepseek-v4-pro",
         "cost": {
-          "cache_read": 0.22,
-          "input": 0.60347,
-          "output": 1.5016
+          "cache_read": 0.24,
+          "input": 0.25871,
+          "output": 1.5791
         },
         "description": "Open MoE flagship with million-token context for coding and long agent runs",
         "family": "deepseek-pro",
@@ -315897,9 +316408,9 @@
         "attachment": true,
         "canonical_model_id": "deepseek/deepseek-v4.1-flash-1017",
         "cost": {
-          "cache_read": 0.0025,
-          "input": 0.045,
-          "output": 0.25
+          "cache_read": 0.003,
+          "input": 0.15,
+          "output": 0.6
         },
         "description": "Fast DeepSeek model for efficient chat, coding help, and agent loops",
         "family": "deepseek-flash",
@@ -315908,7 +316419,7 @@
         "last_updated": "2026-10-17",
         "limit": {
           "context": 1048576,
-          "output": 384000
+          "output": 393216
         },
         "modalities": {
           "input": [
@@ -317488,9 +317999,9 @@
         "attachment": true,
         "canonical_model_id": "google/gemma-4-26b-a4b-it",
         "cost": {
-          "cache_read": 0.045,
-          "input": 0.09,
-          "output": 0.27
+          "cache_read": 0.03375,
+          "input": 0.0675,
+          "output": 0.2025
         },
         "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
         "family": "gemma",
@@ -318081,6 +318592,7 @@
           }
         ],
         "release_date": "2026-11-19",
+        "status": "deprecated",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -320276,9 +320788,9 @@
         "attachment": false,
         "canonical_model_id": "nvidia/nemotron-3.5-lightning",
         "cost": {
-          "cache_read": 0.005,
-          "input": 0.025,
-          "output": 0.1
+          "cache_read": 0.01,
+          "input": 0.05,
+          "output": 0.16
         },
         "description": "Nemotron model for efficient reasoning, coding, and specialized AI agents",
         "family": "nemotron-lightning",
@@ -322994,6 +323506,74 @@
         "temperature": false,
         "tool_call": true
       },
+      "openai/gpt-6.3-astra": {
+        "attachment": true,
+        "canonical_model_id": "openai/gpt-6.3-astra",
+        "cost": {
+          "cache_read": 0.4,
+          "cache_write": 10,
+          "context_over_200k": {
+            "cache_read": 0.8,
+            "cache_write": 20,
+            "input": 16,
+            "output": 60
+          },
+          "input": 8,
+          "output": 40,
+          "tiers": [
+            {
+              "cache_read": 0.8,
+              "cache_write": 20,
+              "input": 16,
+              "output": 60,
+              "tier": {
+                "size": 272000,
+                "type": "context"
+              }
+            }
+          ]
+        },
+        "description": "GPT model for general reasoning, writing, coding, and tool-assisted tasks",
+        "family": "gpt-astra",
+        "id": "openai/gpt-6.3-astra",
+        "knowledge": "2026-05-18",
+        "last_updated": "2026-12-11",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "GPT-6.3 Astra",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-11",
+        "structured_output": true,
+        "temperature": false,
+        "tool_call": true
+      },
       "openai/gpt-audio": {
         "attachment": true,
         "canonical_model_id": "openai/gpt-audio",
@@ -325211,10 +325791,10 @@
         "attachment": true,
         "canonical_model_id": "alibaba/qwen3.8-flash",
         "cost": {
-          "cache_read": 0.014,
-          "cache_write": 0.177,
-          "input": 0.113,
-          "output": 0.382
+          "cache_read": 0.016,
+          "cache_write": 0.2,
+          "input": 0.15,
+          "output": 0.47
         },
         "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
         "family": "qwen-flash",
@@ -325255,6 +325835,7 @@
         "canonical_model_id": "alibaba/qwen3.8-max-0902",
         "cost": {
           "cache_read": 0.25,
+          "cache_write": 2.5,
           "input": 2,
           "output": 6
         },
@@ -326508,9 +327089,9 @@
         "attachment": true,
         "canonical_model_id": "thinkingmachines/inkling",
         "cost": {
-          "cache_read": 0.2125,
-          "input": 1.25,
-          "output": 5.0625
+          "cache_read": 0.27,
+          "input": 1.2,
+          "output": 5
         },
         "description": "Multimodal reasoning model for visual analysis, planning, and tool use",
         "family": "inkling",
@@ -326522,7 +327103,7 @@
         "last_updated": "2026-07-15",
         "limit": {
           "context": 1048576,
-          "output": 524288
+          "output": 262144
         },
         "modalities": {
           "input": [
@@ -326657,8 +327238,8 @@
         "canonical_model_id": "thinkingmachines/inkling-2-small",
         "cost": {
           "cache_read": 0.03,
-          "input": 0.15,
-          "output": 0.5
+          "input": 0.3,
+          "output": 1
         },
         "description": "Multimodal reasoning model for visual analysis, planning, and tool use",
         "family": "inkling-small",
@@ -328004,8 +328585,8 @@
         "canonical_model_id": "zhipuai/glm-5.3-flash",
         "cost": {
           "cache_read": 0.02,
-          "input": 0.105,
-          "output": 0.34
+          "input": 0.074,
+          "output": 0.24
         },
         "description": "GLM vision model for visual reasoning, documents, and multimodal agents",
         "family": "glm-flash",
@@ -329057,7 +329638,8 @@
           "input": [
             "pdf",
             "image",
-            "text"
+            "text",
+            "audio"
           ],
           "output": [
             "text"
@@ -365459,6 +366041,74 @@
         "temperature": false,
         "tool_call": true
       },
+      "gpt-6.3-astra": {
+        "attachment": true,
+        "canonical_model_id": "openai/gpt-6.3-astra",
+        "cost": {
+          "cache_read": 0.4,
+          "cache_write": 10,
+          "context_over_200k": {
+            "cache_read": 0.8,
+            "cache_write": 20,
+            "input": 16,
+            "output": 60
+          },
+          "input": 8,
+          "output": 40,
+          "tiers": [
+            {
+              "cache_read": 0.8,
+              "cache_write": 20,
+              "input": 16,
+              "output": 60,
+              "tier": {
+                "size": 272001,
+                "type": "context"
+              }
+            }
+          ]
+        },
+        "description": "OpenAI's flagship reasoning model for complex coding, visual design, research and professional work, with native audio understanding.",
+        "family": "gpt-astra",
+        "id": "gpt-6.3-astra",
+        "knowledge": "2026-05-18",
+        "last_updated": "2026-12-11",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "GPT-6.3 Astra",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "none",
+              "low",
+              "medium",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-11",
+        "structured_output": true,
+        "temperature": false,
+        "tool_call": true
+      },
       "grok-4.2-beta": {
         "attachment": true,
         "canonical_model_id": "xai/grok-4.20-0309-reasoning",
@@ -368731,8 +369381,8 @@
         "attachment": false,
         "canonical_model_id": "deepseek/deepseek-v4-pro",
         "cost": {
-          "input": 0.61361,
-          "output": 1.5016
+          "input": 0.26885,
+          "output": 1.5579
         },
         "description": "Open MoE flagship with million-token context for coding and long agent runs",
         "family": "deepseek-pro",
@@ -374185,10 +374835,10 @@
         "attachment": true,
         "canonical_model_id": "anthropic/claude-fable-5",
         "cost": {
-          "cache_read": 0.7725,
-          "cache_write": 9.65625,
-          "input": 7.725,
-          "output": 38.625
+          "cache_read": 0.8755,
+          "cache_write": 10.94375,
+          "input": 8.755,
+          "output": 43.775
         },
         "description": "Claude model for creative writing, analysis, and controlled agent workflows",
         "family": "claude-fable",
@@ -374237,10 +374887,10 @@
         "attachment": true,
         "canonical_model_id": "anthropic/claude-fable-5-1",
         "cost": {
-          "cache_read": 0.193125,
-          "cache_write": 9.65625,
-          "input": 7.725,
-          "output": 38.625
+          "cache_read": 0.218875,
+          "cache_write": 10.94375,
+          "input": 8.755,
+          "output": 43.775
         },
         "description": "Claude model for demanding reasoning and long-horizon agentic work",
         "family": "claude-fable",
@@ -374289,10 +374939,10 @@
         "attachment": true,
         "canonical_model_id": "anthropic/claude-fable-5-2",
         "cost": {
-          "cache_read": 0.1545,
-          "cache_write": 7.725,
-          "input": 6.18,
-          "output": 30.9
+          "cache_read": 0.1751,
+          "cache_write": 8.755,
+          "input": 7.004,
+          "output": 35.02
         },
         "description": "Claude model for demanding reasoning and long-horizon agentic work",
         "family": "claude-fable",
@@ -374341,10 +374991,10 @@
         "attachment": true,
         "canonical_model_id": "anthropic/claude-haiku-4-5",
         "cost": {
-          "cache_read": 0.07725,
-          "cache_write": 0.965625,
-          "input": 0.7725,
-          "output": 3.8625
+          "cache_read": 0.08755,
+          "cache_write": 1.094375,
+          "input": 0.8755,
+          "output": 4.3775
         },
         "description": "Fast Claude lane for lightweight agents, office tasks, and responsive chat",
         "family": "claude-haiku",
@@ -374387,16 +375037,16 @@
         "attachment": true,
         "canonical_model_id": "anthropic/claude-haiku-5-5",
         "cost": {
-          "cache_read": 0.007725,
-          "cache_write": 0.0965625,
-          "input": 0.07725,
-          "output": 0.38625,
+          "cache_read": 0.008755,
+          "cache_write": 0.1094375,
+          "input": 0.08755,
+          "output": 0.43775,
           "tiers": [
             {
-              "cache_read": 0.038625,
-              "cache_write": 0.4828125,
-              "input": 0.38625,
-              "output": 1.93125,
+              "cache_read": 0.043775,
+              "cache_write": 0.5471875,
+              "input": 0.43775,
+              "output": 2.18875,
               "tier": {
                 "size": 100000,
                 "type": "context"
@@ -374454,10 +375104,10 @@
         "attachment": true,
         "canonical_model_id": "anthropic/claude-opus-4-7",
         "cost": {
-          "cache_read": 0.38625,
-          "cache_write": 4.828125,
-          "input": 3.8625,
-          "output": 19.3125
+          "cache_read": 0.43775,
+          "cache_write": 5.471875,
+          "input": 4.3775,
+          "output": 21.8875
         },
         "description": "Stronger Opus tier for advanced software work and high-stakes reasoning",
         "family": "claude-opus",
@@ -374506,10 +375156,10 @@
         "attachment": true,
         "canonical_model_id": "anthropic/claude-opus-4-8",
         "cost": {
-          "cache_read": 0.38625,
-          "cache_write": 4.828125,
-          "input": 3.8625,
-          "output": 19.3125
+          "cache_read": 0.43775,
+          "cache_write": 5.471875,
+          "input": 4.3775,
+          "output": 21.8875
         },
         "description": "Top Claude Opus tier for the hardest reasoning, coding, and long-horizon agents",
         "family": "claude-opus",
@@ -374558,10 +375208,10 @@
         "attachment": true,
         "canonical_model_id": "anthropic/claude-opus-5",
         "cost": {
-          "cache_read": 0.38625,
-          "cache_write": 4.828125,
-          "input": 3.8625,
-          "output": 19.3125
+          "cache_read": 0.43775,
+          "cache_write": 5.471875,
+          "input": 4.3775,
+          "output": 21.8875
         },
         "description": "Strongest Claude Opus model for coding, agents, and professional work",
         "family": "claude-opus",
@@ -374610,10 +375260,10 @@
         "attachment": true,
         "canonical_model_id": "anthropic/claude-opus-5-5",
         "cost": {
-          "cache_read": 0.1545,
-          "cache_write": 3.8625,
-          "input": 3.09,
-          "output": 15.45
+          "cache_read": 0.1751,
+          "cache_write": 4.3775,
+          "input": 3.502,
+          "output": 17.51
         },
         "description": "Claude model for long-running agentic coding and knowledge work",
         "family": "claude-opus",
@@ -374662,10 +375312,10 @@
         "attachment": true,
         "canonical_model_id": "anthropic/claude-sonnet-4-6",
         "cost": {
-          "cache_read": 0.23175,
-          "cache_write": 2.896875,
-          "input": 2.3175,
-          "output": 11.5875
+          "cache_read": 0.26265,
+          "cache_write": 3.283125,
+          "input": 2.6265,
+          "output": 13.1325
         },
         "description": "Claude workhorse for coding agents, careful analysis, and production cost control",
         "family": "claude-sonnet",
@@ -374717,10 +375367,10 @@
         "attachment": true,
         "canonical_model_id": "anthropic/claude-sonnet-5",
         "cost": {
-          "cache_read": 0.1545,
-          "cache_write": 1.93125,
-          "input": 1.545,
-          "output": 7.725
+          "cache_read": 0.1751,
+          "cache_write": 2.18875,
+          "input": 1.751,
+          "output": 8.755
         },
         "description": "Everyday Claude agent model for coding, planning, browsing, and general work",
         "family": "claude-sonnet",
@@ -374772,10 +375422,10 @@
         "attachment": true,
         "canonical_model_id": "anthropic/claude-sonnet-5-5",
         "cost": {
-          "cache_read": 0.07725,
-          "cache_write": 1.93125,
-          "input": 1.545,
-          "output": 7.725
+          "cache_read": 0.08755,
+          "cache_write": 2.18875,
+          "input": 1.751,
+          "output": 8.755
         },
         "description": "Fast Claude model for everyday coding, agents, and knowledge work",
         "family": "claude-sonnet",
@@ -375005,9 +375655,9 @@
         "attachment": true,
         "canonical_model_id": "deepseek/deepseek-v4.1-flash-1017",
         "cost": {
-          "cache_read": 0.003973122,
-          "input": 0.1986561,
-          "output": 0.7946244
+          "cache_read": 0.004326,
+          "input": 0.2163,
+          "output": 0.8652
         },
         "description": "October 17 update of DeepSeek V4.1 Flash with improved reasoning, coding, agentic tasks, and visual understanding",
         "family": "deepseek-flash",
@@ -375055,9 +375705,9 @@
         "attachment": false,
         "canonical_model_id": "amazon/ergo-1.0",
         "cost": {
-          "cache_read": 0.028428,
-          "input": 0.9476,
-          "output": 2.8428
+          "cache_read": 0.029355,
+          "input": 0.9785,
+          "output": 2.9355
         },
         "description": "Open-weights agentic reasoning model for software engineering and long-running professional work",
         "family": "ergo",
@@ -399719,6 +400369,68 @@
         "temperature": true,
         "tool_call": true
       },
+      "thinkingmachines/Inkling-2-Mini-Base": {
+        "attachment": false,
+        "canonical_model_id": "thinkingmachines/inkling-2-mini-base",
+        "cost": {
+          "cache_read": 0.015,
+          "input": 0.15,
+          "output": 0.5
+        },
+        "description": "Pretrained Inkling 2 Mini base checkpoint for fine-tuning and research, without post-training",
+        "family": "inkling-mini-base",
+        "id": "thinkingmachines/Inkling-2-Mini-Base",
+        "last_updated": "2026-12-11",
+        "limit": {
+          "context": 524288,
+          "output": 65536
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Inkling 2 Mini Base",
+        "open_weights": true,
+        "reasoning": false,
+        "release_date": "2026-12-11",
+        "temperature": true,
+        "tool_call": false
+      },
+      "thinkingmachines/Inkling-2-Mini-Base:peft:262144": {
+        "attachment": false,
+        "canonical_model_id": "thinkingmachines/inkling-2-mini-base",
+        "cost": {
+          "cache_read": 0.015,
+          "input": 0.15,
+          "output": 0.5
+        },
+        "description": "Pretrained Inkling 2 Mini base checkpoint for fine-tuning and research, without post-training",
+        "family": "inkling-mini-base",
+        "id": "thinkingmachines/Inkling-2-Mini-Base:peft:262144",
+        "last_updated": "2026-12-11",
+        "limit": {
+          "context": 524288,
+          "output": 65536
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Inkling 2 Mini Base",
+        "open_weights": true,
+        "reasoning": false,
+        "release_date": "2026-12-11",
+        "temperature": true,
+        "tool_call": false
+      },
       "thinkingmachines/Inkling-2-Mini:peft:262144": {
         "attachment": true,
         "canonical_model_id": "thinkingmachines/inkling-2-mini",
@@ -415542,6 +416254,72 @@
         "structured_output": true,
         "tool_call": true
       },
+      "openai-gpt-63-astra": {
+        "attachment": true,
+        "canonical_model_id": "openai/gpt-6.3-astra",
+        "cost": {
+          "cache_read": 0.4,
+          "cache_write": 10,
+          "context_over_200k": {
+            "cache_read": 0.8,
+            "cache_write": 20,
+            "input": 16,
+            "output": 60
+          },
+          "input": 8,
+          "output": 40,
+          "tiers": [
+            {
+              "cache_read": 0.8,
+              "cache_write": 20,
+              "input": 16,
+              "output": 60,
+              "tier": {
+                "size": 272000,
+                "type": "context"
+              }
+            }
+          ]
+        },
+        "description": "OpenAI's flagship reasoning model for complex coding, visual design, research and professional work, with native audio understanding.",
+        "family": "gpt-astra",
+        "id": "openai-gpt-63-astra",
+        "knowledge": "2026-05-18",
+        "last_updated": "2026-12-11",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "GPT-6.3 Astra",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-11",
+        "structured_output": true,
+        "temperature": false,
+        "tool_call": true
+      },
       "openai-gpt-oss-120b": {
         "attachment": false,
         "canonical_model_id": "openai/gpt-oss-120b",
@@ -429225,6 +430003,140 @@
         "temperature": false,
         "tool_call": true
       },
+      "openai/gpt-6.3-astra": {
+        "attachment": true,
+        "canonical_model_id": "openai/gpt-6.3-astra",
+        "cost": {
+          "cache_read": 0.4,
+          "cache_write": 10,
+          "context_over_200k": {
+            "cache_read": 0.8,
+            "cache_write": 20,
+            "input": 16,
+            "output": 60
+          },
+          "input": 8,
+          "output": 40,
+          "tiers": [
+            {
+              "cache_read": 0.8,
+              "cache_write": 20,
+              "input": 16,
+              "output": 60,
+              "tier": {
+                "size": 272001,
+                "type": "context"
+              }
+            }
+          ]
+        },
+        "description": "OpenAI's flagship reasoning model for complex coding, visual design, research and professional work, with native audio understanding.",
+        "family": "gpt-astra",
+        "id": "openai/gpt-6.3-astra",
+        "knowledge": "2026-05-18",
+        "last_updated": "2026-12-11",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "GPT-6.3 Astra",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-11",
+        "structured_output": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "openai/gpt-6.3-astra-fast": {
+        "attachment": true,
+        "canonical_model_id": "openai/gpt-6.3-astra",
+        "cost": {
+          "cache_read": 0.8,
+          "cache_write": 20,
+          "context_over_200k": {
+            "cache_read": 1.6,
+            "cache_write": 40,
+            "input": 32,
+            "output": 120
+          },
+          "input": 16,
+          "output": 80,
+          "tiers": [
+            {
+              "cache_read": 1.6,
+              "cache_write": 40,
+              "input": 32,
+              "output": 120,
+              "tier": {
+                "size": 272001,
+                "type": "context"
+              }
+            }
+          ]
+        },
+        "description": "OpenAI's flagship reasoning model for complex coding, visual design, research and professional work, with native audio understanding.",
+        "family": "gpt-astra",
+        "id": "openai/gpt-6.3-astra-fast",
+        "knowledge": "2026-05-18",
+        "last_updated": "2026-12-11",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "GPT-6.3 Astra (Fast)",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-11",
+        "structured_output": true,
+        "temperature": false,
+        "tool_call": true
+      },
       "openai/gpt-image-2": {
         "attachment": true,
         "canonical_model_id": "openai/gpt-image-2",
@@ -430127,8 +431039,8 @@
       "particle/particle-1": {
         "attachment": true,
         "cost": {
-          "cache_read": 0.015,
-          "input": 0.125,
+          "cache_read": 0.03,
+          "input": 0.07,
           "output": 0.5
         },
         "description": "Multimodal reasoning model for visual analysis, planning, and tool use",

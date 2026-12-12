@@ -63909,6 +63909,45 @@
       "tags": []
     },
     {
+      "description": "OpenAI's flagship reasoning model for complex coding, visual design, research and professional work, with native audio understanding.",
+      "firm": "cloudflare-ai-gateway",
+      "flags": {
+        "attachment": true,
+        "audio": true,
+        "image": true,
+        "open_weights": false,
+        "reasoning": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "icon": "",
+      "id": "openai/gpt-6.3-astra",
+      "knowledge": "2026-05-18",
+      "lastUpdated": "2026-12-11",
+      "maxCtxTokens": 1050000,
+      "maxOutputTokens": 128000,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf",
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GPT-6.3 Astra",
+      "price": {
+        "cacheRead": 0.4,
+        "cacheWrite": 10,
+        "input": 8,
+        "output": 40
+      },
+      "releaseDate": "2026-12-11",
+      "tags": []
+    },
+    {
       "description": "Deliberate o-series reasoner for hard math, coding, and multi-step analysis",
       "firm": "cloudflare-ai-gateway",
       "flags": {
@@ -72085,6 +72124,44 @@
         "output": 10
       },
       "releaseDate": "2026-11-17",
+      "tags": []
+    },
+    {
+      "description": "OpenAI's flagship reasoning model for complex coding, visual design, research and professional work, with native audio understanding.",
+      "firm": "concentrate",
+      "flags": {
+        "attachment": true,
+        "audio": false,
+        "image": true,
+        "open_weights": false,
+        "reasoning": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "icon": "",
+      "id": "gpt-6.3-astra",
+      "knowledge": "2026-05-18",
+      "lastUpdated": "2026-12-11",
+      "maxCtxTokens": 1050000,
+      "maxOutputTokens": 128000,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GPT-6.3 Astra",
+      "price": {
+        "cacheRead": 0.4,
+        "cacheWrite": 10,
+        "input": 8,
+        "output": 40
+      },
+      "releaseDate": "2026-12-11",
       "tags": []
     },
     {
@@ -98451,7 +98528,7 @@
       "id": "gpt-5-pro",
       "knowledge": "2024-09-30",
       "lastUpdated": "2025-10-06",
-      "maxCtxTokens": 400000,
+      "maxCtxTokens": 272000,
       "maxOutputTokens": 272000,
       "modalities": {
         "input": [
@@ -99573,6 +99650,45 @@
         "output": 10
       },
       "releaseDate": "2026-11-24",
+      "tags": []
+    },
+    {
+      "description": "OpenAI's flagship reasoning model for complex coding, visual design, research and professional work, with native audio understanding.",
+      "firm": "edenai",
+      "flags": {
+        "attachment": true,
+        "audio": true,
+        "image": true,
+        "open_weights": false,
+        "reasoning": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "icon": "",
+      "id": "gpt-6.3-astra",
+      "knowledge": "2026-05-18",
+      "lastUpdated": "2026-12-11",
+      "maxCtxTokens": 1050000,
+      "maxOutputTokens": 128000,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf",
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GPT-6.3 Astra",
+      "price": {
+        "cacheRead": 0.4,
+        "cacheWrite": 10,
+        "input": 8,
+        "output": 40
+      },
+      "releaseDate": "2026-12-11",
       "tags": []
     },
     {
@@ -101336,10 +101452,10 @@
       },
       "name": "MiniMax-M3.1-Flash",
       "price": {
-        "cacheRead": 0.0075,
+        "cacheRead": 0.015,
         "cacheWrite": null,
-        "input": 0.075,
-        "output": 0.3
+        "input": 0.135,
+        "output": 0.54
       },
       "releaseDate": "2026-10-19",
       "tags": []
@@ -102537,82 +102653,6 @@
         "output": 3.2
       },
       "releaseDate": "2024-12-03",
-      "tags": []
-    },
-    {
-      "description": "Deliberate o-series reasoner for hard math, coding, and multi-step analysis",
-      "firm": "edenai",
-      "flags": {
-        "attachment": true,
-        "audio": false,
-        "image": true,
-        "open_weights": false,
-        "reasoning": true,
-        "temperature": false,
-        "tool_call": true
-      },
-      "icon": "",
-      "id": "o3",
-      "knowledge": "2024-06",
-      "lastUpdated": "2025-04-16",
-      "maxCtxTokens": 200000,
-      "maxOutputTokens": 100000,
-      "modalities": {
-        "input": [
-          "text",
-          "image",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "o3",
-      "price": {
-        "cacheRead": 0.5,
-        "cacheWrite": null,
-        "input": 2,
-        "output": 8
-      },
-      "releaseDate": "2025-04-16",
-      "tags": []
-    },
-    {
-      "description": "High-effort o3 tier for difficult technical reasoning and careful answers",
-      "firm": "edenai",
-      "flags": {
-        "attachment": true,
-        "audio": false,
-        "image": true,
-        "open_weights": false,
-        "reasoning": true,
-        "temperature": false,
-        "tool_call": true
-      },
-      "icon": "",
-      "id": "o3-pro",
-      "knowledge": "2024-06",
-      "lastUpdated": "2025-06-10",
-      "maxCtxTokens": 200000,
-      "maxOutputTokens": 100000,
-      "modalities": {
-        "input": [
-          "text",
-          "pdf",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "o3-pro",
-      "price": {
-        "cacheRead": null,
-        "cacheWrite": null,
-        "input": 20,
-        "output": 80
-      },
-      "releaseDate": "2025-06-10",
       "tags": []
     },
     {
@@ -129693,7 +129733,7 @@
         "cacheRead": 0.03,
         "cacheWrite": null,
         "input": 0.8,
-        "output": 2.5
+        "output": 2.4
       },
       "releaseDate": "2026-12-01",
       "tags": []
@@ -130089,10 +130129,10 @@
       },
       "name": "DeepSeek V4 Pro",
       "price": {
-        "cacheRead": 0.22,
+        "cacheRead": 0.2,
         "cacheWrite": null,
-        "input": 0.62375,
-        "output": 1.5016
+        "input": 0.89,
+        "output": 1.5069
       },
       "releaseDate": "2026-04-24",
       "tags": []
@@ -130199,10 +130239,10 @@
       },
       "name": "DeepSeek V4.1 Flash 1017",
       "price": {
-        "cacheRead": 0.0013,
+        "cacheRead": 0.006,
         "cacheWrite": null,
-        "input": 0.026,
-        "output": 0.26
+        "input": 0.08,
+        "output": 0.1
       },
       "releaseDate": "2026-10-17",
       "tags": []
@@ -130419,10 +130459,10 @@
       },
       "name": "Gemma 4 26B A4B IT",
       "price": {
-        "cacheRead": 0.03588,
+        "cacheRead": 0.03375,
         "cacheWrite": null,
-        "input": 0.06164,
-        "output": 0.2668
+        "input": 0.0675,
+        "output": 0.2025
       },
       "releaseDate": "2026-04-02",
       "tags": []
@@ -132570,9 +132610,9 @@
       },
       "name": "Qwen3.6 27B",
       "price": {
-        "cacheRead": null,
+        "cacheRead": 0.1,
         "cacheWrite": null,
-        "input": 0.32,
+        "input": 0.45,
         "output": 3.2
       },
       "releaseDate": "2026-04-22",
@@ -133231,10 +133271,10 @@
       },
       "name": "MiMo-V2.6-Flash",
       "price": {
-        "cacheRead": 0.02,
+        "cacheRead": 0.0028,
         "cacheWrite": null,
-        "input": 0.3,
-        "output": 0.27
+        "input": 0.14,
+        "output": 0.28
       },
       "releaseDate": "2026-09-22",
       "tags": []
@@ -133448,10 +133488,10 @@
       },
       "name": "GLM-5.2",
       "price": {
-        "cacheRead": 0.105,
+        "cacheRead": null,
         "cacheWrite": null,
-        "input": 0.5625,
-        "output": 1.8
+        "input": 0.0069,
+        "output": 2.61
       },
       "releaseDate": "2026-06-16",
       "tags": []
@@ -148090,7 +148130,7 @@
       "firm": "kilo",
       "flags": {
         "attachment": true,
-        "audio": false,
+        "audio": true,
         "image": true,
         "open_weights": false,
         "reasoning": true,
@@ -148107,7 +148147,8 @@
         "input": [
           "pdf",
           "image",
-          "text"
+          "text",
+          "audio"
         ],
         "output": [
           "text"
@@ -150788,10 +150829,10 @@
       },
       "name": "DeepSeek V4 Pro",
       "price": {
-        "cacheRead": 0.22,
+        "cacheRead": 0.24,
         "cacheWrite": null,
-        "input": 0.61361,
-        "output": 1.5016
+        "input": 0.25871,
+        "output": 1.5791
       },
       "releaseDate": "2026-04-24",
       "tags": []
@@ -150886,7 +150927,7 @@
       "knowledge": "2025-05",
       "lastUpdated": "2026-10-17",
       "maxCtxTokens": 1048576,
-      "maxOutputTokens": 384000,
+      "maxOutputTokens": 393216,
       "modalities": {
         "input": [
           "text",
@@ -153854,8 +153895,8 @@
       "price": {
         "cacheRead": null,
         "cacheWrite": null,
-        "input": 0.144,
-        "output": 0.144
+        "input": 0.18,
+        "output": 0.18
       },
       "releaseDate": "2025-04-29",
       "tags": []
@@ -155969,7 +156010,7 @@
       "id": "nvidia/nemotron-3.5-lightning",
       "knowledge": "2025-09",
       "lastUpdated": "2026-08-11",
-      "maxCtxTokens": 262144,
+      "maxCtxTokens": 1048576,
       "maxOutputTokens": 262144,
       "modalities": {
         "input": [
@@ -158798,6 +158839,83 @@
       "tags": []
     },
     {
+      "description": "GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work. It is suited for agentic coding, frontend and physical engineering, and professional work,...",
+      "firm": "kilo",
+      "flags": {
+        "attachment": true,
+        "audio": true,
+        "image": true,
+        "open_weights": false,
+        "reasoning": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "icon": "",
+      "id": "openai/gpt-6.3-astra",
+      "knowledge": "2026-05-18",
+      "lastUpdated": "2026-12-11",
+      "maxCtxTokens": 1050000,
+      "maxOutputTokens": 128000,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf",
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "OpenAI: GPT-6.3 Astra (new)",
+      "price": {
+        "cacheRead": 0.4,
+        "cacheWrite": 10,
+        "input": 8,
+        "output": 40
+      },
+      "releaseDate": "2026-12-11",
+      "tags": []
+    },
+    {
+      "description": "GPT-6.3 Astra is OpenAI's flagship reasoning model for complex coding, visual design, and research. It can follow a project's conventions, check its work, and try a different approach when a check fails. It accepts text and images, generates text, and supports a 1,050,000-token context window with up to 128,000 output tokens, along with structured outputs, prompt caching, and Responses API tools such as web search.",
+      "firm": "kilo",
+      "flags": {
+        "attachment": true,
+        "audio": false,
+        "image": true,
+        "open_weights": false,
+        "reasoning": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "icon": "",
+      "id": "openai/gpt-6.3-astra-fast",
+      "knowledge": "2026-05-18",
+      "lastUpdated": "2026-12-11",
+      "maxCtxTokens": 1050000,
+      "maxOutputTokens": 128000,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "OpenAI: GPT-6.3 Astra (Fast) ($$$$)",
+      "price": {
+        "cacheRead": 0.8,
+        "cacheWrite": 20,
+        "input": 16,
+        "output": 80
+      },
+      "releaseDate": "2026-12-11",
+      "tags": []
+    },
+    {
       "description": "Speech generation model for controllable voice, narration, and audio delivery",
       "firm": "kilo",
       "flags": {
@@ -159389,8 +159507,8 @@
       "price": {
         "cacheRead": 0.03,
         "cacheWrite": null,
-        "input": 0.25,
-        "output": 1
+        "input": 0.07,
+        "output": 0.5
       },
       "releaseDate": "2026-10-28",
       "tags": []
@@ -162892,8 +163010,8 @@
       "id": "thinkingmachines/inkling",
       "knowledge": "2026-04",
       "lastUpdated": "2026-07-15",
-      "maxCtxTokens": 524288,
-      "maxOutputTokens": 524288,
+      "maxCtxTokens": 1048576,
+      "maxOutputTokens": 262144,
       "modalities": {
         "input": [
           "text",
@@ -172770,6 +172888,45 @@
         "output": 10
       },
       "releaseDate": "2026-11-17",
+      "tags": []
+    },
+    {
+      "description": "OpenAI's flagship reasoning model for complex coding, visual design, research and professional work, with native audio understanding.",
+      "firm": "llmgateway",
+      "flags": {
+        "attachment": true,
+        "audio": true,
+        "image": true,
+        "open_weights": false,
+        "reasoning": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "icon": "",
+      "id": "gpt-6.3-astra",
+      "knowledge": "2026-05-18",
+      "lastUpdated": "2026-12-11",
+      "maxCtxTokens": 1050000,
+      "maxOutputTokens": 128000,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf",
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GPT-6.3 Astra",
+      "price": {
+        "cacheRead": 0.4,
+        "cacheWrite": 10,
+        "input": 8,
+        "output": 40
+      },
+      "releaseDate": "2026-12-11",
       "tags": []
     },
     {
@@ -183853,10 +184010,10 @@
       },
       "name": "DeepSeek V4.1 Flash 1017 (corvex-ai)",
       "price": {
-        "cacheRead": 0.0057,
+        "cacheRead": 0.00285,
         "cacheWrite": null,
-        "input": 0.285,
-        "output": 1.14
+        "input": 0.1425,
+        "output": 0.57
       },
       "releaseDate": "2026-10-17",
       "tags": []
@@ -183890,10 +184047,10 @@
       },
       "name": "DeepSeek V4.1 Flash Latest (corvex-ai)",
       "price": {
-        "cacheRead": 0.0057,
+        "cacheRead": 0.00285,
         "cacheWrite": null,
-        "input": 0.285,
-        "output": 1.14
+        "input": 0.1425,
+        "output": 0.57
       },
       "releaseDate": "2026-10-17",
       "tags": []
@@ -188683,6 +188840,45 @@
       "tags": []
     },
     {
+      "description": "Multimodal GLM flagship model for coding, agents, and complex project delivery",
+      "firm": "llmgateway-providers",
+      "flags": {
+        "attachment": true,
+        "audio": false,
+        "image": true,
+        "open_weights": false,
+        "reasoning": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "icon": "",
+      "id": "mistral/glm-5.4",
+      "knowledge": null,
+      "lastUpdated": "2026-11-23",
+      "maxCtxTokens": 1048576,
+      "maxOutputTokens": 131072,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GLM-5.4 (Mistral AI)",
+      "price": {
+        "cacheRead": 0.14,
+        "cacheWrite": null,
+        "input": 1.4,
+        "output": 4.4
+      },
+      "releaseDate": "2026-11-23",
+      "tags": []
+    },
+    {
       "description": "Compact Mistral model for edge, latency-sensitive, and cost-efficient workloads",
       "firm": "llmgateway-providers",
       "flags": {
@@ -191621,6 +191817,45 @@
         "output": 10
       },
       "releaseDate": "2026-11-17",
+      "tags": []
+    },
+    {
+      "description": "OpenAI's flagship reasoning model for complex coding, visual design, research and professional work, with native audio understanding.",
+      "firm": "llmgateway-providers",
+      "flags": {
+        "attachment": true,
+        "audio": true,
+        "image": true,
+        "open_weights": false,
+        "reasoning": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "icon": "",
+      "id": "openai/gpt-6.3-astra",
+      "knowledge": "2026-05-18",
+      "lastUpdated": "2026-12-11",
+      "maxCtxTokens": 1050000,
+      "maxOutputTokens": 128000,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf",
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GPT-6.3 Astra (OpenAI)",
+      "price": {
+        "cacheRead": 0.4,
+        "cacheWrite": 10,
+        "input": 8,
+        "output": 40
+      },
+      "releaseDate": "2026-12-11",
       "tags": []
     },
     {
@@ -206363,6 +206598,44 @@
         "output": 10
       },
       "releaseDate": "2026-11-17",
+      "tags": []
+    },
+    {
+      "description": "OpenAI's flagship reasoning model for complex coding, visual design, research and professional work, with native audio understanding.",
+      "firm": "merge-gateway",
+      "flags": {
+        "attachment": true,
+        "audio": true,
+        "image": true,
+        "open_weights": false,
+        "reasoning": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "icon": "",
+      "id": "openai/gpt-6.3-astra",
+      "knowledge": "2026-05-18",
+      "lastUpdated": "2026-12-11",
+      "maxCtxTokens": 1050000,
+      "maxOutputTokens": 128000,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GPT-6.3 Astra",
+      "price": {
+        "cacheRead": 0.4,
+        "cacheWrite": 10,
+        "input": 8,
+        "output": 40
+      },
+      "releaseDate": "2026-12-11",
       "tags": []
     },
     {
@@ -223454,10 +223727,10 @@
       },
       "name": "Gemma 4 26B A4B Thinking",
       "price": {
-        "cacheRead": 0.046,
+        "cacheRead": 0.03375,
         "cacheWrite": null,
-        "input": 0.07,
-        "output": 0.24
+        "input": 0.0675,
+        "output": 0.2025
       },
       "releaseDate": "2026-04-02",
       "tags": []
@@ -241159,6 +241432,43 @@
       "tags": []
     },
     {
+      "description": "OpenAI's flagship reasoning model for complex coding, visual design, research and professional work, with native audio understanding.",
+      "firm": "nearai",
+      "flags": {
+        "attachment": true,
+        "audio": false,
+        "image": true,
+        "open_weights": false,
+        "reasoning": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "icon": "",
+      "id": "openai/gpt-6.3-astra",
+      "knowledge": "2026-05-18",
+      "lastUpdated": "2026-12-11",
+      "maxCtxTokens": 1050000,
+      "maxOutputTokens": 128000,
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GPT-6.3 Astra",
+      "price": {
+        "cacheRead": 0.4,
+        "cacheWrite": null,
+        "input": 8,
+        "output": 40
+      },
+      "releaseDate": "2026-12-11",
+      "tags": []
+    },
+    {
       "description": "Speech transcription model for accurate audio-to-text and captioning workflows",
       "firm": "nearai",
       "flags": {
@@ -250001,10 +250311,10 @@
       },
       "name": "Claude Haiku 5.5",
       "price": {
-        "cacheRead": 0.0117,
-        "cacheWrite": 0.14625,
-        "input": 0.117,
-        "output": 0.585
+        "cacheRead": 0.013,
+        "cacheWrite": 0.1625,
+        "input": 0.13,
+        "output": 0.65
       },
       "releaseDate": "2026-10-07",
       "tags": []
@@ -250039,10 +250349,10 @@
       },
       "name": "Claude Sonnet 5.5",
       "price": {
-        "cacheRead": 0.117,
-        "cacheWrite": 2.925,
-        "input": 2.34,
-        "output": 11.7
+        "cacheRead": 0.13,
+        "cacheWrite": 3.25,
+        "input": 2.6,
+        "output": 13
       },
       "releaseDate": "2026-09-28",
       "tags": []
@@ -250151,10 +250461,10 @@
       },
       "name": "Gemini 3.8 Flash",
       "price": {
-        "cacheRead": 0.08775,
+        "cacheRead": 0.0975,
         "cacheWrite": null,
-        "input": 0.8775,
-        "output": 4.3875
+        "input": 0.975,
+        "output": 4.875
       },
       "releaseDate": "2026-09-02",
       "tags": []
@@ -250189,8 +250499,8 @@
       "price": {
         "cacheRead": null,
         "cacheWrite": null,
-        "input": 0.117,
-        "output": 0.3744
+        "input": 0.767,
+        "output": 1.027
       },
       "releaseDate": "2024-12-06",
       "tags": []
@@ -250299,10 +250609,10 @@
       },
       "name": "GPT-5.5",
       "price": {
-        "cacheRead": 0.585,
+        "cacheRead": 0.65,
         "cacheWrite": null,
-        "input": 5.85,
-        "output": 35.1
+        "input": 6.5,
+        "output": 39
       },
       "releaseDate": "2026-04-23",
       "tags": []
@@ -250375,8 +250685,8 @@
       "price": {
         "cacheRead": null,
         "cacheWrite": null,
-        "input": 0.351,
-        "output": 1.17
+        "input": 0.39,
+        "output": 1.3
       },
       "releaseDate": "2025-07-22",
       "tags": []
@@ -250411,10 +250721,10 @@
       },
       "name": "Qwen3.8 27B",
       "price": {
-        "cacheRead": 0.0468,
+        "cacheRead": 0.0572,
         "cacheWrite": null,
-        "input": 0.1755,
-        "output": 0.819
+        "input": 0.26,
+        "output": 1.95
       },
       "releaseDate": "2026-08-14",
       "tags": []
@@ -250448,10 +250758,10 @@
       },
       "name": "Grok 4.7",
       "price": {
-        "cacheRead": 0.585,
+        "cacheRead": 0.65,
         "cacheWrite": null,
-        "input": 2.34,
-        "output": 7.02
+        "input": 2.6,
+        "output": 7.8
       },
       "releaseDate": "2026-09-21",
       "tags": []
@@ -250525,8 +250835,8 @@
       "price": {
         "cacheRead": null,
         "cacheWrite": null,
-        "input": 0.0975,
-        "output": 0.325
+        "input": 0.07605,
+        "output": 0.3055
       },
       "releaseDate": "2026-08-26",
       "tags": []
@@ -252720,7 +253030,7 @@
         "cacheRead": 0.2,
         "cacheWrite": null,
         "input": 2,
-        "output": 11
+        "output": 10
       },
       "releaseDate": "2026-10-23",
       "tags": []
@@ -265954,7 +266264,7 @@
       "firm": "openrouter",
       "flags": {
         "attachment": true,
-        "audio": false,
+        "audio": true,
         "image": true,
         "open_weights": false,
         "reasoning": true,
@@ -265971,7 +266281,8 @@
         "input": [
           "pdf",
           "image",
-          "text"
+          "text",
+          "audio"
         ],
         "output": [
           "text"
@@ -268165,10 +268476,10 @@
       },
       "name": "DeepSeek V4 Pro",
       "price": {
-        "cacheRead": 0.22,
+        "cacheRead": 0.24,
         "cacheWrite": null,
-        "input": 0.60347,
-        "output": 1.5016
+        "input": 0.25871,
+        "output": 1.5791
       },
       "releaseDate": "2026-04-24",
       "tags": []
@@ -268263,7 +268574,7 @@
       "knowledge": "2025-05",
       "lastUpdated": "2026-10-17",
       "maxCtxTokens": 1048576,
-      "maxOutputTokens": 384000,
+      "maxOutputTokens": 393216,
       "modalities": {
         "input": [
           "text",
@@ -268275,10 +268586,10 @@
       },
       "name": "DeepSeek V4.1 Flash 1017",
       "price": {
-        "cacheRead": 0.0025,
+        "cacheRead": 0.003,
         "cacheWrite": null,
-        "input": 0.045,
-        "output": 0.25
+        "input": 0.15,
+        "output": 0.6
       },
       "releaseDate": "2026-10-17",
       "tags": []
@@ -269593,10 +269904,10 @@
       },
       "name": "Gemma 4 26B A4B IT",
       "price": {
-        "cacheRead": 0.045,
+        "cacheRead": 0.03375,
         "cacheWrite": null,
-        "input": 0.09,
-        "output": 0.27
+        "input": 0.0675,
+        "output": 0.2025
       },
       "releaseDate": "2026-04-02",
       "tags": []
@@ -272306,10 +272617,10 @@
       },
       "name": "Nemotron 3.5 Lightning 30B A3B",
       "price": {
-        "cacheRead": 0.005,
+        "cacheRead": 0.01,
         "cacheWrite": null,
-        "input": 0.025,
-        "output": 0.1
+        "input": 0.05,
+        "output": 0.16
       },
       "releaseDate": "2026-08-11",
       "tags": []
@@ -274207,6 +274518,45 @@
         "output": 10
       },
       "releaseDate": "2026-11-17",
+      "tags": []
+    },
+    {
+      "description": "GPT model for general reasoning, writing, coding, and tool-assisted tasks",
+      "firm": "openrouter",
+      "flags": {
+        "attachment": true,
+        "audio": true,
+        "image": true,
+        "open_weights": false,
+        "reasoning": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "icon": "lb:openrouter-color",
+      "id": "openai/gpt-6.3-astra",
+      "knowledge": "2026-05-18",
+      "lastUpdated": "2026-12-11",
+      "maxCtxTokens": 1050000,
+      "maxOutputTokens": 128000,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf",
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GPT-6.3 Astra",
+      "price": {
+        "cacheRead": 0.4,
+        "cacheWrite": 10,
+        "input": 8,
+        "output": 40
+      },
+      "releaseDate": "2026-12-11",
       "tags": []
     },
     {
@@ -276354,10 +276704,10 @@
       },
       "name": "Qwen3.8 Flash",
       "price": {
-        "cacheRead": 0.014,
-        "cacheWrite": 0.177,
-        "input": 0.113,
-        "output": 0.382
+        "cacheRead": 0.016,
+        "cacheWrite": 0.2,
+        "input": 0.15,
+        "output": 0.47
       },
       "releaseDate": "2026-08-26",
       "tags": []
@@ -276393,7 +276743,7 @@
       "name": "Qwen3.8 Max 0902",
       "price": {
         "cacheRead": 0.25,
-        "cacheWrite": null,
+        "cacheWrite": 2.5,
         "input": 2,
         "output": 6
       },
@@ -277564,7 +277914,7 @@
       "knowledge": "2026-04",
       "lastUpdated": "2026-07-15",
       "maxCtxTokens": 1048576,
-      "maxOutputTokens": 524288,
+      "maxOutputTokens": 262144,
       "modalities": {
         "input": [
           "text",
@@ -277577,10 +277927,10 @@
       },
       "name": "Inkling",
       "price": {
-        "cacheRead": 0.2125,
+        "cacheRead": 0.27,
         "cacheWrite": null,
-        "input": 1.25,
-        "output": 5.0625
+        "input": 1.2,
+        "output": 5
       },
       "releaseDate": "2026-07-15",
       "tags": []
@@ -277690,8 +278040,8 @@
       "price": {
         "cacheRead": 0.03,
         "cacheWrite": null,
-        "input": 0.15,
-        "output": 0.5
+        "input": 0.3,
+        "output": 1
       },
       "releaseDate": "2026-11-05",
       "tags": []
@@ -278801,8 +279151,8 @@
       "price": {
         "cacheRead": 0.02,
         "cacheWrite": null,
-        "input": 0.105,
-        "output": 0.34
+        "input": 0.074,
+        "output": 0.24
       },
       "releaseDate": "2026-08-26",
       "tags": []
@@ -309090,6 +309440,45 @@
       "tags": []
     },
     {
+      "description": "OpenAI's flagship reasoning model for complex coding, visual design, research and professional work, with native audio understanding.",
+      "firm": "requesty",
+      "flags": {
+        "attachment": true,
+        "audio": true,
+        "image": true,
+        "open_weights": false,
+        "reasoning": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "icon": "lb:requesty",
+      "id": "gpt-6.3-astra",
+      "knowledge": "2026-05-18",
+      "lastUpdated": "2026-12-11",
+      "maxCtxTokens": 1050000,
+      "maxOutputTokens": 128000,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf",
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GPT-6.3 Astra",
+      "price": {
+        "cacheRead": 0.4,
+        "cacheWrite": 10,
+        "input": 8,
+        "output": 40
+      },
+      "releaseDate": "2026-12-11",
+      "tags": []
+    },
+    {
       "description": "Reasoning Grok for document-heavy analysis and long-horizon tool use",
       "firm": "requesty",
       "flags": {
@@ -311723,8 +312112,8 @@
       "price": {
         "cacheRead": null,
         "cacheWrite": null,
-        "input": 0.61361,
-        "output": 1.5016
+        "input": 0.26885,
+        "output": 1.5579
       },
       "releaseDate": "2026-04-24",
       "tags": []
@@ -316097,10 +316486,10 @@
       },
       "name": "Claude Fable 5",
       "price": {
-        "cacheRead": 0.7725,
-        "cacheWrite": 9.65625,
-        "input": 7.725,
-        "output": 38.625
+        "cacheRead": 0.8755,
+        "cacheWrite": 10.94375,
+        "input": 8.755,
+        "output": 43.775
       },
       "releaseDate": "2026-06-09",
       "tags": []
@@ -316135,10 +316524,10 @@
       },
       "name": "Claude Fable 5.1",
       "price": {
-        "cacheRead": 0.193125,
-        "cacheWrite": 9.65625,
-        "input": 7.725,
-        "output": 38.625
+        "cacheRead": 0.218875,
+        "cacheWrite": 10.94375,
+        "input": 8.755,
+        "output": 43.775
       },
       "releaseDate": "2026-09-01",
       "tags": []
@@ -316173,10 +316562,10 @@
       },
       "name": "Claude Fable 5.2",
       "price": {
-        "cacheRead": 0.1545,
-        "cacheWrite": 7.725,
-        "input": 6.18,
-        "output": 30.9
+        "cacheRead": 0.1751,
+        "cacheWrite": 8.755,
+        "input": 7.004,
+        "output": 35.02
       },
       "releaseDate": "2026-11-09",
       "tags": []
@@ -316211,10 +316600,10 @@
       },
       "name": "Claude Haiku 4.5 (latest)",
       "price": {
-        "cacheRead": 0.07725,
-        "cacheWrite": 0.965625,
-        "input": 0.7725,
-        "output": 3.8625
+        "cacheRead": 0.08755,
+        "cacheWrite": 1.094375,
+        "input": 0.8755,
+        "output": 4.3775
       },
       "releaseDate": "2025-10-15",
       "tags": []
@@ -316249,10 +316638,10 @@
       },
       "name": "Claude Haiku 5.5",
       "price": {
-        "cacheRead": 0.007725,
-        "cacheWrite": 0.0965625,
-        "input": 0.07725,
-        "output": 0.38625
+        "cacheRead": 0.008755,
+        "cacheWrite": 0.1094375,
+        "input": 0.08755,
+        "output": 0.43775
       },
       "releaseDate": "2026-10-07",
       "tags": []
@@ -316287,10 +316676,10 @@
       },
       "name": "Claude Opus 4.7",
       "price": {
-        "cacheRead": 0.38625,
-        "cacheWrite": 4.828125,
-        "input": 3.8625,
-        "output": 19.3125
+        "cacheRead": 0.43775,
+        "cacheWrite": 5.471875,
+        "input": 4.3775,
+        "output": 21.8875
       },
       "releaseDate": "2026-04-16",
       "tags": []
@@ -316325,10 +316714,10 @@
       },
       "name": "Claude Opus 4.8",
       "price": {
-        "cacheRead": 0.38625,
-        "cacheWrite": 4.828125,
-        "input": 3.8625,
-        "output": 19.3125
+        "cacheRead": 0.43775,
+        "cacheWrite": 5.471875,
+        "input": 4.3775,
+        "output": 21.8875
       },
       "releaseDate": "2026-05-28",
       "tags": []
@@ -316363,10 +316752,10 @@
       },
       "name": "Claude Opus 5",
       "price": {
-        "cacheRead": 0.38625,
-        "cacheWrite": 4.828125,
-        "input": 3.8625,
-        "output": 19.3125
+        "cacheRead": 0.43775,
+        "cacheWrite": 5.471875,
+        "input": 4.3775,
+        "output": 21.8875
       },
       "releaseDate": "2026-07-24",
       "tags": []
@@ -316401,10 +316790,10 @@
       },
       "name": "Claude Opus 5.5",
       "price": {
-        "cacheRead": 0.1545,
-        "cacheWrite": 3.8625,
-        "input": 3.09,
-        "output": 15.45
+        "cacheRead": 0.1751,
+        "cacheWrite": 4.3775,
+        "input": 3.502,
+        "output": 17.51
       },
       "releaseDate": "2026-09-22",
       "tags": []
@@ -316439,10 +316828,10 @@
       },
       "name": "Claude Sonnet 4.6",
       "price": {
-        "cacheRead": 0.23175,
-        "cacheWrite": 2.896875,
-        "input": 2.3175,
-        "output": 11.5875
+        "cacheRead": 0.26265,
+        "cacheWrite": 3.283125,
+        "input": 2.6265,
+        "output": 13.1325
       },
       "releaseDate": "2026-02-17",
       "tags": []
@@ -316477,10 +316866,10 @@
       },
       "name": "Claude Sonnet 5",
       "price": {
-        "cacheRead": 0.1545,
-        "cacheWrite": 1.93125,
-        "input": 1.545,
-        "output": 7.725
+        "cacheRead": 0.1751,
+        "cacheWrite": 2.18875,
+        "input": 1.751,
+        "output": 8.755
       },
       "releaseDate": "2026-06-30",
       "tags": []
@@ -316515,10 +316904,10 @@
       },
       "name": "Claude Sonnet 5.5",
       "price": {
-        "cacheRead": 0.07725,
-        "cacheWrite": 1.93125,
-        "input": 1.545,
-        "output": 7.725
+        "cacheRead": 0.08755,
+        "cacheWrite": 2.18875,
+        "input": 1.751,
+        "output": 8.755
       },
       "releaseDate": "2026-09-28",
       "tags": []
@@ -316697,10 +317086,10 @@
       },
       "name": "DeepSeek V4.1 Flash 1017",
       "price": {
-        "cacheRead": 0.003973122,
+        "cacheRead": 0.004326,
         "cacheWrite": null,
-        "input": 0.1986561,
-        "output": 0.7946244
+        "input": 0.2163,
+        "output": 0.8652
       },
       "releaseDate": "2026-10-17",
       "tags": []
@@ -316733,10 +317122,10 @@
       },
       "name": "Ergo 1.0",
       "price": {
-        "cacheRead": 0.028428,
+        "cacheRead": 0.029355,
         "cacheWrite": null,
-        "input": 0.9476,
-        "output": 2.8428
+        "input": 0.9785,
+        "output": 2.9355
       },
       "releaseDate": "2026-12-01",
       "tags": []
@@ -337263,6 +337652,78 @@
       "tags": []
     },
     {
+      "description": "Pretrained Inkling 2 Mini base checkpoint for fine-tuning and research, without post-training",
+      "firm": "thinkingmachines",
+      "flags": {
+        "attachment": false,
+        "audio": false,
+        "image": false,
+        "open_weights": true,
+        "reasoning": false,
+        "temperature": true,
+        "tool_call": false
+      },
+      "icon": "",
+      "id": "thinkingmachines/Inkling-2-Mini-Base",
+      "knowledge": null,
+      "lastUpdated": "2026-12-11",
+      "maxCtxTokens": 524288,
+      "maxOutputTokens": 65536,
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Inkling 2 Mini Base",
+      "price": {
+        "cacheRead": 0.015,
+        "cacheWrite": null,
+        "input": 0.15,
+        "output": 0.5
+      },
+      "releaseDate": "2026-12-11",
+      "tags": []
+    },
+    {
+      "description": "Pretrained Inkling 2 Mini base checkpoint for fine-tuning and research, without post-training",
+      "firm": "thinkingmachines",
+      "flags": {
+        "attachment": false,
+        "audio": false,
+        "image": false,
+        "open_weights": true,
+        "reasoning": false,
+        "temperature": true,
+        "tool_call": false
+      },
+      "icon": "",
+      "id": "thinkingmachines/Inkling-2-Mini-Base:peft:262144",
+      "knowledge": null,
+      "lastUpdated": "2026-12-11",
+      "maxCtxTokens": 524288,
+      "maxOutputTokens": 65536,
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Inkling 2 Mini Base",
+      "price": {
+        "cacheRead": 0.015,
+        "cacheWrite": null,
+        "input": 0.15,
+        "output": 0.5
+      },
+      "releaseDate": "2026-12-11",
+      "tags": []
+    },
+    {
       "description": "Looped MoE reasoning model (26.4B total, 5.4B active with looping) for agentic coding, vision, and knowledge work",
       "firm": "thinkingmachines",
       "flags": {
@@ -349838,6 +350299,43 @@
       "tags": []
     },
     {
+      "description": "OpenAI's flagship reasoning model for complex coding, visual design, research and professional work, with native audio understanding.",
+      "firm": "venice",
+      "flags": {
+        "attachment": true,
+        "audio": false,
+        "image": true,
+        "open_weights": false,
+        "reasoning": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "icon": "lb:veniceai",
+      "id": "openai-gpt-63-astra",
+      "knowledge": "2026-05-18",
+      "lastUpdated": "2026-12-11",
+      "maxCtxTokens": 1050000,
+      "maxOutputTokens": 128000,
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GPT-6.3 Astra",
+      "price": {
+        "cacheRead": 0.4,
+        "cacheWrite": 10,
+        "input": 8,
+        "output": 40
+      },
+      "releaseDate": "2026-12-11",
+      "tags": []
+    },
+    {
       "description": "Open GPT reasoning model for self-hosted agents and controllable deployments",
       "firm": "venice",
       "flags": {
@@ -362040,6 +362538,82 @@
       "tags": []
     },
     {
+      "description": "OpenAI's flagship reasoning model for complex coding, visual design, research and professional work, with native audio understanding.",
+      "firm": "vercel",
+      "flags": {
+        "attachment": true,
+        "audio": false,
+        "image": true,
+        "open_weights": false,
+        "reasoning": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "icon": "lb:vercel-color",
+      "id": "openai/gpt-6.3-astra",
+      "knowledge": "2026-05-18",
+      "lastUpdated": "2026-12-11",
+      "maxCtxTokens": 1050000,
+      "maxOutputTokens": 128000,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GPT-6.3 Astra",
+      "price": {
+        "cacheRead": 0.4,
+        "cacheWrite": 10,
+        "input": 8,
+        "output": 40
+      },
+      "releaseDate": "2026-12-11",
+      "tags": []
+    },
+    {
+      "description": "OpenAI's flagship reasoning model for complex coding, visual design, research and professional work, with native audio understanding.",
+      "firm": "vercel",
+      "flags": {
+        "attachment": true,
+        "audio": false,
+        "image": true,
+        "open_weights": false,
+        "reasoning": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "icon": "lb:vercel-color",
+      "id": "openai/gpt-6.3-astra-fast",
+      "knowledge": "2026-05-18",
+      "lastUpdated": "2026-12-11",
+      "maxCtxTokens": 1050000,
+      "maxOutputTokens": 128000,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GPT-6.3 Astra (Fast)",
+      "price": {
+        "cacheRead": 0.8,
+        "cacheWrite": 20,
+        "input": 16,
+        "output": 80
+      },
+      "releaseDate": "2026-12-11",
+      "tags": []
+    },
+    {
       "description": "Image model for prompt-driven generation, editing, and visual design workflows",
       "firm": "vercel",
       "flags": {
@@ -362914,9 +363488,9 @@
       },
       "name": "Particle-1",
       "price": {
-        "cacheRead": 0.015,
+        "cacheRead": 0.03,
         "cacheWrite": null,
-        "input": 0.125,
+        "input": 0.07,
         "output": 0.5
       },
       "releaseDate": "2026-10-28",
