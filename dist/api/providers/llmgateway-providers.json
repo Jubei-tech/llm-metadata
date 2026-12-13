@@ -9394,7 +9394,7 @@
         ]
       },
       "name": "Ling 3.2 Flash (DeepInfra)",
-      "open_weights": false,
+      "open_weights": true,
       "reasoning": true,
       "reasoning_options": [
         {
@@ -14564,11 +14564,10 @@
         "input": 0.7,
         "output": 2.1
       },
-      "description": "Flagship Mistral model for advanced reasoning, coding, and multilingual work",
+      "description": "Mistral's 1T-parameter multimodal MoE for reasoning, coding, and agentic work",
       "family": "mistral-large",
       "id": "mistral/mistral-large-latest",
-      "knowledge": "2024-11",
-      "last_updated": "2025-12-02",
+      "last_updated": "2026-10-05",
       "limit": {
         "context": 1000000,
         "output": 128000
@@ -14595,7 +14594,7 @@
           ]
         }
       ],
-      "release_date": "2024-11-01",
+      "release_date": "2026-10-05",
       "structured_output": false,
       "temperature": true,
       "tool_call": true

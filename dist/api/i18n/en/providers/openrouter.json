@@ -270,9 +270,9 @@
       "attachment": false,
       "canonical_model_id": "amazon/ergo-1.0",
       "cost": {
-        "cache_read": 0.025628,
-        "input": 0.765,
-        "output": 2.385
+        "cache_read": 0.021356,
+        "input": 0.6375,
+        "output": 1.9875
       },
       "description": "Reasoning model for deliberate analysis, multi-step problem solving, and tool use",
       "family": "ergo",
@@ -2130,9 +2130,9 @@
       "attachment": false,
       "canonical_model_id": "deepseek/deepseek-v4-pro",
       "cost": {
-        "cache_read": 0.24,
-        "input": 0.25871,
-        "output": 1.5791
+        "cache_read": 0.2,
+        "input": 0.89,
+        "output": 1.5069
       },
       "description": "Open MoE flagship with million-token context for coding and long agent runs",
       "family": "deepseek-pro",
@@ -4402,7 +4402,7 @@
         ]
       },
       "name": "Ling 3.2 Flash",
-      "open_weights": false,
+      "open_weights": true,
       "reasoning": true,
       "reasoning_options": [
         {
@@ -6202,9 +6202,9 @@
       "attachment": true,
       "canonical_model_id": "moonshotai/kimi-k3",
       "cost": {
-        "cache_read": 0.182,
-        "input": 0.192,
-        "output": 15.9
+        "cache_read": 0.15,
+        "input": 1.5,
+        "output": 7.5
       },
       "description": "Kimi multimodal agent model for visual understanding, coding, and planning",
       "family": "kimi",
@@ -10654,9 +10654,9 @@
       "attachment": true,
       "canonical_model_id": "alibaba/qwen3-vl-235b-a22b-instruct",
       "cost": {
-        "cache_read": 0.1,
-        "input": 0.21,
-        "output": 1.9
+        "cache_read": 0.11,
+        "input": 0.2,
+        "output": 0.88
       },
       "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
       "family": "qwen-vl",
@@ -10664,7 +10664,7 @@
       "last_updated": "2025-09-23",
       "limit": {
         "context": 262144,
-        "output": 32768
+        "output": 16384
       },
       "modalities": {
         "input": [
@@ -11557,9 +11557,9 @@
       "attachment": true,
       "canonical_model_id": "alibaba/qwen3.8-27b",
       "cost": {
-        "cache_read": 0.018,
-        "input": 0.04,
-        "output": 1.35
+        "cache_read": 0.059,
+        "input": 0.06,
+        "output": 1.96
       },
       "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
       "family": "qwen",
@@ -11567,7 +11567,7 @@
       "last_updated": "2026-08-14",
       "limit": {
         "context": 1024000,
-        "output": 65536
+        "output": 131072
       },
       "modalities": {
         "input": [
@@ -11871,9 +11871,9 @@
       "attachment": true,
       "canonical_model_id": "alibaba/qwen4-35b-a3b",
       "cost": {
-        "cache_read": 0.002925,
-        "input": 0.039,
-        "output": 0.29
+        "cache_read": 0.00145,
+        "input": 0.029,
+        "output": 0.175
       },
       "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
       "family": "qwen",
@@ -14112,9 +14112,9 @@
       "attachment": false,
       "canonical_model_id": "zhipuai/glm-4.7",
       "cost": {
-        "cache_read": 0.08,
-        "input": 0.4,
-        "output": 1.75
+        "cache_read": 0.11,
+        "input": 0.6,
+        "output": 2.2
       },
       "description": "Mature GLM model for dependable coding, reasoning, and structured agent tasks",
       "family": "glm",
@@ -14145,6 +14145,7 @@
         }
       ],
       "release_date": "2025-12-22",
+      "status": "deprecated",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -14353,9 +14354,9 @@
       "attachment": false,
       "canonical_model_id": "zhipuai/glm-5.2",
       "cost": {
-        "cache_read": 0.006,
-        "input": 0.007,
-        "output": 5.8
+        "cache_read": 0.14,
+        "input": 0.62,
+        "output": 2.42
       },
       "description": "Open flagship GLM for long-horizon coding agents and million-token context work",
       "family": "glm",

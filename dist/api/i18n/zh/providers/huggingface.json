@@ -14,7 +14,7 @@
       "cost": {
         "cache_read": 0.03,
         "input": 0.8,
-        "output": 2.4
+        "output": 2.5
       },
       "description": "Open-weights agentic reasoning model for software engineering and long-running professional work",
       "family": "ergo",
@@ -330,8 +330,8 @@
       "canonical_model_id": "minimax/MiniMax-M3.1-Flash",
       "cost": {
         "cache_read": 0.04,
-        "input": 0.05,
-        "output": 0.12
+        "input": 0.1,
+        "output": 0.28
       },
       "description": "Frontier multimodal coding model with 1M context window and tunable thinking depth",
       "family": "minimax-m-flash",
@@ -1068,9 +1068,9 @@
       "attachment": true,
       "canonical_model_id": "alibaba/qwen3.5-9b",
       "cost": {
-        "cache_read": 0.0765,
-        "input": 0.085,
-        "output": 0.125
+        "cache_read": 0.075,
+        "input": 0.083,
+        "output": 0.122
       },
       "description": "Qwen instruction model for multilingual chat, reasoning, and tool use",
       "family": "qwen",
@@ -1102,8 +1102,7 @@
       "attachment": true,
       "canonical_model_id": "alibaba/qwen3.6-27b",
       "cost": {
-        "cache_read": 0.1,
-        "input": 0.45,
+        "input": 0.32,
         "output": 3.2
       },
       "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
@@ -3853,8 +3852,9 @@
       "attachment": false,
       "canonical_model_id": "zhipuai/glm-5.2",
       "cost": {
-        "input": 0.0069,
-        "output": 2.61
+        "cache_read": 0.105,
+        "input": 0.5625,
+        "output": 1.8
       },
       "description": "Open flagship GLM for long-horizon coding agents and million-token context work",
       "family": "glm",
