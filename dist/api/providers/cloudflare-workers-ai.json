@@ -66,6 +66,7 @@
       "open_weights": true,
       "reasoning": false,
       "release_date": "2026-10-29",
+      "status": "beta",
       "structured_output": true,
       "temperature": true,
       "tool_call": false
@@ -141,6 +142,7 @@
         }
       ],
       "release_date": "2026-10-17",
+      "status": "deprecated",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
