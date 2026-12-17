@@ -1196,9 +1196,9 @@
       "attachment": true,
       "canonical_model_id": "alibaba/qwen3.5-9b",
       "cost": {
-        "cache_read": 0.0765,
-        "input": 0.085,
-        "output": 0.125
+        "cache_read": 0.069,
+        "input": 0.076,
+        "output": 0.112
       },
       "description": "Qwen instruction model for multilingual chat, reasoning, and tool use",
       "family": "qwen",
@@ -1470,9 +1470,9 @@
       "attachment": true,
       "canonical_model_id": "radixark/daisyrose-27b",
       "cost": {
-        "cache_read": 0.0375,
-        "input": 0.15,
-        "output": 1.875
+        "cache_read": 0.05,
+        "input": 0.2,
+        "output": 2.5
       },
       "description": "Open-weight multimodal reasoning model based on Qwen3.8-27B, post-trained with RL on long-horizon agent tasks",
       "family": "daisyrose",
@@ -1621,8 +1621,8 @@
       "attachment": true,
       "canonical_model_id": "xiaomi/mimo-v2.6-flash",
       "cost": {
-        "cache_read": 0.06,
-        "input": 0.35,
+        "cache_read": 0.0028,
+        "input": 0.14,
         "output": 0.28
       },
       "description": "MiMo Flash model for multimodal coding agents and long-context automation",
@@ -1775,9 +1775,9 @@
       "attachment": false,
       "canonical_model_id": "deepseek/deepseek-v3-0324",
       "cost": {
-        "cache_read": 0.02,
-        "input": 1,
-        "output": 2.625
+        "cache_read": 0.0134,
+        "input": 0.67,
+        "output": 1.75875
       },
       "description": "March 2025 checkpoint of DeepSeek-V3 with improved reasoning and coding",
       "family": "deepseek",
@@ -2007,8 +2007,8 @@
       "canonical_model_id": "deepseek/deepseek-v4-pro",
       "cost": {
         "cache_read": 0.2,
-        "input": 0.888188,
-        "output": 1.5082
+        "input": 0.84347,
+        "output": 1.5381
       },
       "description": "Open MoE flagship with million-token context for coding and long agent runs",
       "family": "deepseek-pro",
@@ -4070,9 +4070,8 @@
       "attachment": false,
       "canonical_model_id": "zhipuai/glm-5.3",
       "cost": {
-        "cache_read": 0.05,
-        "input": 0.25,
-        "output": 0.9
+        "input": 0.0698,
+        "output": 1.32
       },
       "description": "Flagship GLM model for hybrid reasoning, coding, and agentic engineering",
       "family": "glm",

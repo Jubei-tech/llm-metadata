@@ -2,22 +2,22 @@
   "attachment": true,
   "canonical_model_id": "openai/gpt-5.6-luna",
   "cost": {
-    "cache_read": 0.01442,
-    "cache_write": 0.18025,
+    "cache_read": 0.018128,
+    "cache_write": 0.2266,
     "context_over_200k": {
-      "cache_read": 0.02884,
-      "cache_write": 0.3605,
-      "input": 0.2884,
-      "output": 1.2978
+      "cache_read": 0.036256,
+      "cache_write": 0.4532,
+      "input": 0.36256,
+      "output": 1.63152
     },
-    "input": 0.1442,
-    "output": 0.8652,
+    "input": 0.18128,
+    "output": 1.08768,
     "tiers": [
       {
-        "cache_read": 0.02884,
-        "cache_write": 0.3605,
-        "input": 0.2884,
-        "output": 1.2978,
+        "cache_read": 0.036256,
+        "cache_write": 0.4532,
+        "input": 0.36256,
+        "output": 1.63152,
         "tier": {
           "size": 272000,
           "type": "context"
