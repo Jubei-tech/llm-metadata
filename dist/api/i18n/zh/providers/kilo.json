@@ -2203,9 +2203,9 @@
       "attachment": false,
       "canonical_model_id": "deepseek/deepseek-v3.2",
       "cost": {
-        "cache_read": 0.028,
-        "input": 0.28,
-        "output": 0.42
+        "cache_read": 0.13,
+        "input": 0.26,
+        "output": 0.38
       },
       "description": "DeepSeek chat model for instruction following, coding, and analysis",
       "family": "deepseek",
@@ -2213,8 +2213,8 @@
       "knowledge": "2024-07",
       "last_updated": "2025-12-01",
       "limit": {
-        "context": 131072,
-        "output": 65536
+        "context": 163840,
+        "output": 64000
       },
       "modalities": {
         "input": [
@@ -2503,9 +2503,9 @@
       "attachment": false,
       "canonical_model_id": "deepseek/deepseek-v4-pro-0813",
       "cost": {
-        "cache_read": 0.044,
-        "input": 1.32,
-        "output": 3.96
+        "cache_read": 0.022,
+        "input": 0.66,
+        "output": 1.98
       },
       "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
       "family": "deepseek-pro",
@@ -6672,9 +6672,9 @@
       "attachment": true,
       "canonical_model_id": "minimax/MiniMax-M3.1-Flash",
       "cost": {
-        "cache_read": 0.015,
-        "input": 0.15,
-        "output": 0.6
+        "cache_read": 0.0075,
+        "input": 0.09,
+        "output": 0.45
       },
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
       "family": "minimax-m-flash",
@@ -18534,7 +18534,7 @@
     "~deepseek/deepseek-flash-latest:tee": {
       "attachment": true,
       "cost": {
-        "cache_read": 0.007,
+        "cache_read": 0.006,
         "input": 0.3,
         "output": 1.2
       },
@@ -18577,9 +18577,9 @@
     "~deepseek/deepseek-pro-latest": {
       "attachment": false,
       "cost": {
-        "cache_read": 0.044,
-        "input": 1.32,
-        "output": 3.96
+        "cache_read": 0.022,
+        "input": 0.66,
+        "output": 1.98
       },
       "description": "This model always redirects to the latest model in the DeepSeek Pro family.",
       "family": "deepseek",
@@ -19309,8 +19309,8 @@
     "~z-ai/glm-flash-latest:tee": {
       "attachment": true,
       "cost": {
-        "cache_read": 0.03,
-        "input": 0.15,
+        "cache_read": 0.012,
+        "input": 0.08,
         "output": 0.5
       },
       "description": "This model always redirects to the latest model in the GLM Flash family. This alias currently points to Z.ai: GLM 5.3 Flash (`z-ai/glm-5.3-flash`).",
@@ -19395,9 +19395,8 @@
     "~z-ai/glm-latest:free": {
       "attachment": false,
       "cost": {
-        "cache_read": 0.26,
-        "input": 1.4,
-        "output": 4.4
+        "input": 0,
+        "output": 0
       },
       "description": "This model always redirects to the latest GLM model from Z.ai. This alias currently points to Z.ai: GLM 5.3 (`z-ai/glm-5.3`).",
       "family": "glm",

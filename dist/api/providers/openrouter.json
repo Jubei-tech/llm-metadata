@@ -1869,9 +1869,9 @@
       "attachment": false,
       "canonical_model_id": "deepseek/deepseek-v3.2",
       "cost": {
-        "cache_read": 0.028,
-        "input": 0.28,
-        "output": 0.42
+        "cache_read": 0.13,
+        "input": 0.26,
+        "output": 0.38
       },
       "description": "DeepSeek chat model for instruction following, coding, and analysis",
       "family": "deepseek",
@@ -1880,7 +1880,7 @@
       "last_updated": "2025-12-01",
       "limit": {
         "context": 163840,
-        "output": 65536
+        "output": 64000
       },
       "modalities": {
         "input": [
@@ -6271,8 +6271,8 @@
       "attachment": true,
       "canonical_model_id": "moonshotai/kimi-k3.1-pro",
       "cost": {
-        "cache_read": 0.18,
-        "input": 0.21,
+        "cache_read": 0.155,
+        "input": 0.207,
         "output": 8.1
       },
       "description": "Kimi multimodal agent model for visual understanding, coding, and planning",
@@ -12064,9 +12064,9 @@
       "attachment": false,
       "canonical_model_id": "reflection/beam-1.0-501b-a23b",
       "cost": {
-        "cache_read": 0.04,
-        "input": 0.26,
-        "output": 1
+        "cache_read": 0.015,
+        "input": 0.125,
+        "output": 0.4
       },
       "description": "Reasoning model for deliberate analysis, multi-step problem solving, and tool use",
       "family": "beam",
@@ -15498,8 +15498,8 @@
     "~moonshotai/kimi-pro-latest": {
       "attachment": true,
       "cost": {
-        "cache_read": 0.18,
-        "input": 0.21,
+        "cache_read": 0.155,
+        "input": 0.207,
         "output": 8.1
       },
       "description": "Kimi multimodal agent model for visual understanding, coding, and planning",

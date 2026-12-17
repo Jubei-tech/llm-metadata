@@ -7228,6 +7228,17 @@
     },
     {
       "flags": {
+        "attachment": true,
+        "reasoning": true,
+        "tool_call": true
+      },
+      "id": "deepseek-v4.1-flash-1214",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "providerId": "alibaba-cn",
+      "updated": "2026-12-14"
+    },
+    {
+      "flags": {
         "attachment": false,
         "reasoning": true,
         "tool_call": true
@@ -11215,6 +11226,17 @@
       "name": "Claude Haiku 4.5 (India)",
       "providerId": "amazon-bedrock",
       "updated": "2025-10-15"
+    },
+    {
+      "flags": {
+        "attachment": true,
+        "reasoning": true,
+        "tool_call": true
+      },
+      "id": "in.anthropic.claude-haiku-5-5",
+      "name": "Claude Haiku 5.5 (India)",
+      "providerId": "amazon-bedrock",
+      "updated": "2026-10-07"
     },
     {
       "flags": {
@@ -19967,30 +19989,8 @@
         "reasoning": true,
         "tool_call": true
       },
-      "id": "meta/muse-spark-1.2-contributor",
-      "name": "Muse Spark 1.2 (Contributor)",
-      "providerId": "commandcode",
-      "updated": "2026-08-05"
-    },
-    {
-      "flags": {
-        "attachment": true,
-        "reasoning": true,
-        "tool_call": true
-      },
       "id": "meta/muse-spark-1.3",
       "name": "Muse Spark 1.3",
-      "providerId": "commandcode",
-      "updated": "2026-09-02"
-    },
-    {
-      "flags": {
-        "attachment": true,
-        "reasoning": true,
-        "tool_call": true
-      },
-      "id": "meta/muse-spark-1.3-contributor",
-      "name": "Muse Spark 1.3 (Contributor)",
       "providerId": "commandcode",
       "updated": "2026-09-02"
     },
@@ -33159,6 +33159,17 @@
       "name": "DeepSeek V4.1 Flash 1017 Spot (US)",
       "providerId": "fireworks-ai",
       "updated": "2026-10-17"
+    },
+    {
+      "flags": {
+        "attachment": true,
+        "reasoning": true,
+        "tool_call": true
+      },
+      "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex",
+      "name": "DeepSeek V4.1 Flash 1214 Flex",
+      "providerId": "fireworks-ai",
+      "updated": "2026-12-14"
     },
     {
       "flags": {
@@ -62404,30 +62415,8 @@
         "reasoning": true,
         "tool_call": true
       },
-      "id": "muse-spark-1.2-contributor",
-      "name": "Muse Spark 1.2 Contributor",
-      "providerId": "meta",
-      "updated": "2026-08-05"
-    },
-    {
-      "flags": {
-        "attachment": true,
-        "reasoning": true,
-        "tool_call": true
-      },
       "id": "muse-spark-1.3",
       "name": "Muse Spark 1.3",
-      "providerId": "meta",
-      "updated": "2026-09-02"
-    },
-    {
-      "flags": {
-        "attachment": true,
-        "reasoning": true,
-        "tool_call": true
-      },
-      "id": "muse-spark-1.3-contributor",
-      "name": "Muse Spark 1.3 Contributor",
       "providerId": "meta",
       "updated": "2026-09-02"
     },
@@ -65207,7 +65196,7 @@
       "flags": {
         "attachment": true,
         "reasoning": true,
-        "tool_call": true
+        "tool_call": false
       },
       "id": "bytedance-seed/seed-2.0-code",
       "name": "ByteDance Seed 2.0 Code",
@@ -65964,7 +65953,7 @@
     },
     {
       "flags": {
-        "attachment": true,
+        "attachment": false,
         "reasoning": false,
         "tool_call": true
       },
@@ -65972,39 +65961,6 @@
       "name": "Gemma 4 12B Instruct",
       "providerId": "nano-gpt",
       "updated": "2026-06-09"
-    },
-    {
-      "flags": {
-        "attachment": true,
-        "reasoning": true,
-        "tool_call": true
-      },
-      "id": "gemma-4-12b-it-semancer",
-      "name": "Gemma 4 12B Semancer",
-      "providerId": "nano-gpt",
-      "updated": "2026-09-09"
-    },
-    {
-      "flags": {
-        "attachment": true,
-        "reasoning": true,
-        "tool_call": true
-      },
-      "id": "gemma-4-12b-it-starry-ocean",
-      "name": "Gemma 4 12B Starry Ocean",
-      "providerId": "nano-gpt",
-      "updated": "2026-10-15"
-    },
-    {
-      "flags": {
-        "attachment": true,
-        "reasoning": true,
-        "tool_call": true
-      },
-      "id": "gemma-4-12b-it-station-keeper",
-      "name": "Gemma 4 12B StationKeeper",
-      "providerId": "nano-gpt",
-      "updated": "2026-09-09"
     },
     {
       "flags": {
@@ -66434,17 +66390,6 @@
       "name": "GLM 4.6 Derestricted v5",
       "providerId": "nano-gpt",
       "updated": "2025-12-23"
-    },
-    {
-      "flags": {
-        "attachment": false,
-        "reasoning": true,
-        "tool_call": false
-      },
-      "id": "google/diffusiongemma",
-      "name": "DiffusionGemma",
-      "providerId": "nano-gpt",
-      "updated": "2026-07-15"
     },
     {
       "flags": {
@@ -68891,6 +68836,17 @@
     {
       "flags": {
         "attachment": false,
+        "reasoning": true,
+        "tool_call": true
+      },
+      "id": "perplexity/hydra-1-flash",
+      "name": "Hydra 1 Flash",
+      "providerId": "nano-gpt",
+      "updated": "2026-12-17"
+    },
+    {
+      "flags": {
+        "attachment": false,
         "reasoning": false,
         "tool_call": false
       },
@@ -69360,17 +69316,6 @@
       "name": "Qwen3.6 Flash",
       "providerId": "nano-gpt",
       "updated": "2026-04-27"
-    },
-    {
-      "flags": {
-        "attachment": false,
-        "reasoning": false,
-        "tool_call": false
-      },
-      "id": "qwen/qwen3.6-max-preview",
-      "name": "Qwen3.6 Max Preview",
-      "providerId": "nano-gpt",
-      "updated": "2026-04-20"
     },
     {
       "flags": {
@@ -74112,17 +74057,6 @@
       "name": "Nemotron 3.5 Bolt E4B",
       "providerId": "nvidia",
       "updated": "2026-10-23"
-    },
-    {
-      "flags": {
-        "attachment": true,
-        "reasoning": true,
-        "tool_call": false
-      },
-      "id": "nvidia/nemotron-3.5-content-safety",
-      "name": "Nemotron 3.5 Content Safety",
-      "providerId": "nvidia",
-      "updated": "2026-06-02"
     },
     {
       "flags": {
@@ -99111,10 +99045,21 @@
         "reasoning": true,
         "tool_call": true
       },
-      "id": "deepseek/deepseek-flash",
-      "name": "DeepSeek V4.1 Flash 1017",
+      "id": "deepseek-v4.1-flash-1214",
+      "name": "DeepSeek V4.1 Flash 1214",
       "providerId": "tencent-token-plan-intl",
-      "updated": "2026-10-17"
+      "updated": "2026-12-14"
+    },
+    {
+      "flags": {
+        "attachment": true,
+        "reasoning": true,
+        "tool_call": true
+      },
+      "id": "deepseek/deepseek-flash",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "providerId": "tencent-token-plan-intl",
+      "updated": "2026-12-14"
     },
     {
       "flags": {
@@ -99199,6 +99144,17 @@
         "reasoning": true,
         "tool_call": true
       },
+      "id": "kimi-k2.8-preview",
+      "name": "Kimi K2.8 Preview",
+      "providerId": "tencent-token-plan-intl",
+      "updated": "2026-09-11"
+    },
+    {
+      "flags": {
+        "attachment": true,
+        "reasoning": true,
+        "tool_call": true
+      },
       "id": "kimi-k3",
       "name": "Kimi K3",
       "providerId": "tencent-token-plan-intl",
@@ -99247,6 +99203,39 @@
       "name": "MiniMax-M3.1-Flash",
       "providerId": "tencent-token-plan-intl",
       "updated": "2026-10-19"
+    },
+    {
+      "flags": {
+        "attachment": true,
+        "reasoning": true,
+        "tool_call": true
+      },
+      "id": "minimax-m4",
+      "name": "MiniMax-M4",
+      "providerId": "tencent-token-plan-intl",
+      "updated": "2026-12-03"
+    },
+    {
+      "flags": {
+        "attachment": true,
+        "reasoning": true,
+        "tool_call": true
+      },
+      "id": "minimax-m4-highspeed",
+      "name": "MiniMax-M4-Highspeed",
+      "providerId": "tencent-token-plan-intl",
+      "updated": "2026-12-14"
+    },
+    {
+      "flags": {
+        "attachment": true,
+        "reasoning": true,
+        "tool_call": true
+      },
+      "id": "step-5",
+      "name": "Step 5",
+      "providerId": "tencent-token-plan-intl",
+      "updated": "2026-12-01"
     },
     {
       "flags": {
@@ -106115,7 +106104,7 @@
     {
       "flags": {
         "attachment": true,
-        "reasoning": false,
+        "reasoning": true,
         "tool_call": true
       },
       "id": "google/gemini-3.8-live",
@@ -106126,7 +106115,7 @@
     {
       "flags": {
         "attachment": true,
-        "reasoning": false,
+        "reasoning": true,
         "tool_call": true
       },
       "id": "google/gemini-3.8-live-extended-thinking",
@@ -108018,7 +108007,7 @@
     {
       "flags": {
         "attachment": true,
-        "reasoning": false,
+        "reasoning": true,
         "tool_call": true
       },
       "id": "openai/gpt-realtime-2",
@@ -113638,7 +113627,7 @@
       "doc": "https://www.alibabacloud.com/help/en/model-studio/models",
       "iconURL": "https://models.dev/logos/alibaba-cn.svg",
       "id": "alibaba-cn",
-      "modelCount": 75,
+      "modelCount": 76,
       "name": "Alibaba (China)"
     },
     {
@@ -113684,7 +113673,7 @@
       "iconURL": "https://models.dev/logos/amazon-bedrock.svg",
       "id": "amazon-bedrock",
       "lobeIcon": "AmazonBedrock.Color",
-      "modelCount": 221,
+      "modelCount": 222,
       "name": "Amazon Bedrock"
     },
     {
@@ -113979,7 +113968,7 @@
       "doc": "https://commandcode.ai/docs/provider",
       "iconURL": "https://models.dev/logos/commandcode.svg",
       "id": "commandcode",
-      "modelCount": 93,
+      "modelCount": 91,
       "name": "CommandCode"
     },
     {
@@ -114206,7 +114195,7 @@
       "iconURL": "https://models.dev/logos/fireworks-ai.svg",
       "id": "fireworks-ai",
       "lobeIcon": "Fireworks",
-      "modelCount": 68,
+      "modelCount": 69,
       "name": "Fireworks AI"
     },
     {
@@ -114838,7 +114827,7 @@
       "doc": "https://dev.meta.ai/docs",
       "iconURL": "https://models.dev/logos/meta.svg",
       "id": "meta",
-      "modelCount": 8,
+      "modelCount": 6,
       "name": "Meta"
     },
     {
@@ -115009,7 +114998,7 @@
       "doc": "https://docs.nano-gpt.com",
       "iconURL": "https://models.dev/logos/nano-gpt.svg",
       "id": "nano-gpt",
-      "modelCount": 606,
+      "modelCount": 602,
       "name": "NanoGPT"
     },
     {
@@ -115089,7 +115078,7 @@
       "doc": "https://docs.api.nvidia.com/nim/",
       "iconURL": "https://models.dev/logos/nvidia.svg",
       "id": "nvidia",
-      "modelCount": 32,
+      "modelCount": 31,
       "name": "Nvidia"
     },
     {
@@ -115714,7 +115703,7 @@
       "doc": "https://intl.cloud.tencent.com/document/product/1300/81315",
       "iconURL": "https://models.dev/logos/tencent-token-plan-intl.svg",
       "id": "tencent-token-plan-intl",
-      "modelCount": 13,
+      "modelCount": 18,
       "name": "Tencent Token Plan (International)"
     },
     {
