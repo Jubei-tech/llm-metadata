@@ -70742,6 +70742,28 @@
         "reasoning": true,
         "tool_call": true
       },
+      "id": "mindlab/macaron-v1.1-venti-max",
+      "name": "Macaron V1.1 Venti Max",
+      "providerId": "nano-gpt",
+      "updated": "2026-12-26"
+    },
+    {
+      "flags": {
+        "attachment": true,
+        "reasoning": true,
+        "tool_call": true
+      },
+      "id": "mindlab/macaron-v1.1-venti-ultra",
+      "name": "Macaron V1.1 Venti Ultra",
+      "providerId": "nano-gpt",
+      "updated": "2026-12-26"
+    },
+    {
+      "flags": {
+        "attachment": true,
+        "reasoning": true,
+        "tool_call": true
+      },
       "id": "minimax/minimax-latest",
       "name": "MiniMax Latest",
       "providerId": "nano-gpt",
@@ -73683,6 +73705,17 @@
       "name": "Mistral 5 Nano Abliterated",
       "providerId": "nano-gpt",
       "updated": "2026-12-24"
+    },
+    {
+      "flags": {
+        "attachment": true,
+        "reasoning": true,
+        "tool_call": true
+      },
+      "id": "uncensoredlabs/muse-glimmer-1.5-abliterated",
+      "name": "Muse Glimmer 1.5 Abliterated",
+      "providerId": "nano-gpt",
+      "updated": "2026-12-26"
     },
     {
       "flags": {
@@ -108813,6 +108846,28 @@
         "reasoning": true,
         "tool_call": true
       },
+      "id": "subquadratic/subq-savant-1.4",
+      "name": "SubQ Savant 1.4",
+      "providerId": "trustedrouter",
+      "updated": "2026-12-02"
+    },
+    {
+      "flags": {
+        "attachment": false,
+        "reasoning": true,
+        "tool_call": true
+      },
+      "id": "subquadratic/subq-savant-1.5",
+      "name": "SubQ Savant 1.5",
+      "providerId": "trustedrouter",
+      "updated": "2026-12-21"
+    },
+    {
+      "flags": {
+        "attachment": false,
+        "reasoning": true,
+        "tool_call": true
+      },
       "id": "tencent/hy3",
       "name": "Hy3",
       "providerId": "trustedrouter",
@@ -122269,7 +122324,7 @@
       "doc": "https://docs.nano-gpt.com",
       "iconURL": "https://models.dev/logos/nano-gpt.svg",
       "id": "nano-gpt",
-      "modelCount": 596,
+      "modelCount": 599,
       "name": "NanoGPT"
     },
     {
@@ -123102,7 +123157,7 @@
       "doc": "https://trustedrouter.com/docs",
       "iconURL": "https://models.dev/logos/trustedrouter.svg",
       "id": "trustedrouter",
-      "modelCount": 243,
+      "modelCount": 245,
       "name": "TrustedRouter"
     },
     {

@@ -680,8 +680,8 @@
       "attachment": false,
       "canonical_model_id": "alibaba/qwen3-14b",
       "cost": {
-        "input": 0.17,
-        "output": 0.34
+        "input": 0.12,
+        "output": 0.24
       },
       "description": "Dense 14B Qwen3 model with switchable thinking for chat, reasoning, and tool use",
       "family": "qwen",
@@ -1280,7 +1280,8 @@
       "attachment": true,
       "canonical_model_id": "alibaba/qwen3.6-27b",
       "cost": {
-        "input": 0.32,
+        "cache_read": 0.1,
+        "input": 0.45,
         "output": 3.2
       },
       "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
@@ -2062,9 +2063,9 @@
       "attachment": false,
       "canonical_model_id": "deepseek/deepseek-v4-pro-0813",
       "cost": {
-        "cache_read": 0.045,
-        "input": 0.8,
-        "output": 2.4
+        "cache_read": 0.1,
+        "input": 1.3,
+        "output": 2.6
       },
       "description": "Flagship DeepSeek model for coding, reasoning, and agentic work",
       "family": "deepseek-pro",
@@ -2778,9 +2779,9 @@
       "attachment": true,
       "canonical_model_id": "meta/muse-glimmer-1.5",
       "cost": {
-        "cache_read": 0.035,
-        "input": 0.25,
-        "output": 1.1
+        "cache_read": 0.039,
+        "input": 0.29,
+        "output": 1.2
       },
       "description": "Muse Glimmer 1.5 is a 30-billion-parameter dense open-weight multimodal model from Meta Superintelligence Labs, distilled from Muse Wonder for local agentic and coding workflows with a 1M-token context window.",
       "family": "muse-glimmer",
@@ -4056,8 +4057,8 @@
       "attachment": false,
       "canonical_model_id": "zhipuai/glm-5.2",
       "cost": {
-        "cache_read": 0.1,
-        "input": 0.55,
+        "cache_read": 0.105,
+        "input": 0.5625,
         "output": 1.8
       },
       "description": "Open flagship GLM for long-horizon coding agents and million-token context work",
@@ -4098,9 +4099,9 @@
       "attachment": false,
       "canonical_model_id": "zhipuai/glm-5.3",
       "cost": {
-        "cache_read": 0.03,
-        "input": 0.4,
-        "output": 0.8
+        "cache_read": 0.0765,
+        "input": 0.0774,
+        "output": 1.554
       },
       "description": "Flagship GLM model for hybrid reasoning, coding, and agentic engineering",
       "family": "glm",

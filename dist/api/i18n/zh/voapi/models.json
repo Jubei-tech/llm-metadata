@@ -137924,10 +137924,10 @@
       },
       "name": "DeepSeek V4 Pro 0813",
       "price": {
-        "cacheRead": 0.045,
+        "cacheRead": 0.1,
         "cacheWrite": null,
-        "input": 0.8,
-        "output": 2.4
+        "input": 1.3,
+        "output": 2.6
       },
       "releaseDate": "2026-08-13",
       "tags": []
@@ -138765,10 +138765,10 @@
       },
       "name": "Muse Glimmer 1.5",
       "price": {
-        "cacheRead": 0.035,
+        "cacheRead": 0.039,
         "cacheWrite": null,
-        "input": 0.25,
-        "output": 1.1
+        "input": 0.29,
+        "output": 1.2
       },
       "releaseDate": "2026-12-18",
       "tags": []
@@ -139789,8 +139789,8 @@
       "price": {
         "cacheRead": null,
         "cacheWrite": null,
-        "input": 0.17,
-        "output": 0.34
+        "input": 0.12,
+        "output": 0.24
       },
       "releaseDate": "2025-04-28",
       "tags": []
@@ -140443,9 +140443,9 @@
       },
       "name": "Qwen3.6 27B",
       "price": {
-        "cacheRead": null,
+        "cacheRead": 0.1,
         "cacheWrite": null,
-        "input": 0.32,
+        "input": 0.45,
         "output": 3.2
       },
       "releaseDate": "2026-04-22",
@@ -141284,9 +141284,9 @@
       },
       "name": "GLM-5.2",
       "price": {
-        "cacheRead": 0.1,
+        "cacheRead": 0.105,
         "cacheWrite": null,
-        "input": 0.55,
+        "input": 0.5625,
         "output": 1.8
       },
       "releaseDate": "2026-06-16",
@@ -141320,10 +141320,10 @@
       },
       "name": "GLM-5.3",
       "price": {
-        "cacheRead": 0.03,
+        "cacheRead": 0.0765,
         "cacheWrite": null,
-        "input": 0.4,
-        "output": 0.8
+        "input": 0.0774,
+        "output": 1.554
       },
       "releaseDate": "2026-08-14",
       "tags": []
@@ -145303,7 +145303,7 @@
         "cacheRead": 0.14,
         "cacheWrite": null,
         "input": 0.6,
-        "output": 2
+        "output": 2.75
       },
       "releaseDate": "2026-08-14",
       "tags": []
@@ -159874,7 +159874,7 @@
       "knowledge": "2025-05",
       "lastUpdated": "2026-04-24",
       "maxCtxTokens": 1048576,
-      "maxOutputTokens": 384000,
+      "maxOutputTokens": 393216,
       "modalities": {
         "input": [
           "text"
@@ -229845,10 +229845,10 @@
       },
       "name": "DeepSeek V4.1 Flash 1214",
       "price": {
-        "cacheRead": 0.005,
+        "cacheRead": 0.01,
         "cacheWrite": null,
-        "input": 0.25,
-        "output": 1
+        "input": 0.3,
+        "output": 1.2
       },
       "releaseDate": "2026-12-14",
       "tags": []
@@ -240224,6 +240224,80 @@
       "tags": []
     },
     {
+      "description": "Macaron V1.1 Venti Max is MindLab's flagship multimodal reasoning model for coding, analysis, and tool-based workflows. It accepts text and image input and returns text, with always-on reasoning, tool calling, and structured JSON output. Choose low, medium, high, xhigh, or max reasoning effort (max by default). It supports a 1,048,576-token context window and up to 131,072 output tokens.",
+      "firm": "nano-gpt",
+      "flags": {
+        "attachment": true,
+        "audio": false,
+        "image": true,
+        "open_weights": false,
+        "reasoning": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "icon": "",
+      "id": "mindlab/macaron-v1.1-venti-max",
+      "knowledge": null,
+      "lastUpdated": "2026-12-26",
+      "maxCtxTokens": 1048576,
+      "maxOutputTokens": 131072,
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Macaron V1.1 Venti Max",
+      "price": {
+        "cacheRead": 0.2,
+        "cacheWrite": null,
+        "input": 4,
+        "output": 20
+      },
+      "releaseDate": "2026-12-26",
+      "tags": []
+    },
+    {
+      "description": "Macaron V1.1 Venti Ultra is MindLab's flagship multimodal reasoning model for complex coding, analysis, and tool-based workflows. It accepts text and image input and returns text, with always-on reasoning, tool calling, and structured JSON output. Choose low, medium, high, xhigh, or max reasoning effort (max by default). It supports a 1,048,576-token context window and up to 131,072 output tokens.",
+      "firm": "nano-gpt",
+      "flags": {
+        "attachment": true,
+        "audio": false,
+        "image": true,
+        "open_weights": false,
+        "reasoning": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "icon": "",
+      "id": "mindlab/macaron-v1.1-venti-ultra",
+      "knowledge": null,
+      "lastUpdated": "2026-12-26",
+      "maxCtxTokens": 1048576,
+      "maxOutputTokens": 131072,
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Macaron V1.1 Venti Ultra",
+      "price": {
+        "cacheRead": 0.2,
+        "cacheWrite": null,
+        "input": 4,
+        "output": 20
+      },
+      "releaseDate": "2026-12-26",
+      "tags": []
+    },
+    {
       "description": "MiniMax multimodal coding model for long-context reasoning and agent tasks",
       "firm": "nano-gpt",
       "flags": {
@@ -249749,10 +249823,10 @@
       },
       "name": "Qwen3.8 27B Uncensored FP8 TEE",
       "price": {
-        "cacheRead": 0.03,
+        "cacheRead": 0.05,
         "cacheWrite": null,
-        "input": 0.06,
-        "output": 1.5
+        "input": 0.1,
+        "output": 2
       },
       "releaseDate": "2026-12-01",
       "tags": []
@@ -250127,6 +250201,43 @@
         "output": 0.24
       },
       "releaseDate": "2026-12-24",
+      "tags": []
+    },
+    {
+      "description": "A variant of Meta Muse Glimmer 1.5 tuned to reduce refusals. It reads text and images, calls tools, and supports low, medium, high, or max reasoning effort.",
+      "firm": "nano-gpt",
+      "flags": {
+        "attachment": true,
+        "audio": false,
+        "image": true,
+        "open_weights": false,
+        "reasoning": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "icon": "",
+      "id": "uncensoredlabs/muse-glimmer-1.5-abliterated",
+      "knowledge": null,
+      "lastUpdated": "2026-12-26",
+      "maxCtxTokens": 262144,
+      "maxOutputTokens": 65536,
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Muse Glimmer 1.5 Abliterated",
+      "price": {
+        "cacheRead": 0.004,
+        "cacheWrite": null,
+        "input": 0.04,
+        "output": 0.16
+      },
+      "releaseDate": "2026-12-26",
       "tags": []
     },
     {
@@ -282374,10 +282485,10 @@
       },
       "name": "DeepSeek V4.1 Flash",
       "price": {
-        "cacheRead": 0.002,
+        "cacheRead": 0.018,
         "cacheWrite": null,
-        "input": 0.13,
-        "output": 0.59
+        "input": 0.05,
+        "output": 0.24
       },
       "releaseDate": "2026-09-10",
       "tags": []
@@ -282411,10 +282522,10 @@
       },
       "name": "DeepSeek V4.1 Flash 1017",
       "price": {
-        "cacheRead": 0.0025,
+        "cacheRead": 0.0111,
         "cacheWrite": null,
-        "input": 0.045,
-        "output": 0.25
+        "input": 0.04,
+        "output": 0.3
       },
       "releaseDate": "2026-10-17",
       "tags": []
@@ -368071,7 +368182,7 @@
       "knowledge": null,
       "lastUpdated": "2026-02-15",
       "maxCtxTokens": 262144,
-      "maxOutputTokens": 81920,
+      "maxOutputTokens": 65536,
       "modalities": {
         "input": [
           "text",
@@ -369114,6 +369225,78 @@
         "output": 2.8485
       },
       "releaseDate": "2026-09-16",
+      "tags": []
+    },
+    {
+      "description": "Subquadratic's long-context reasoning model that reads up to 4M tokens in one request, with tool calling, structured outputs, and image and PDF input",
+      "firm": "trustedrouter",
+      "flags": {
+        "attachment": false,
+        "audio": false,
+        "image": false,
+        "open_weights": false,
+        "reasoning": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "icon": "",
+      "id": "subquadratic/subq-savant-1.4",
+      "knowledge": null,
+      "lastUpdated": "2026-12-02",
+      "maxCtxTokens": 4000000,
+      "maxOutputTokens": 4000000,
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "SubQ Savant 1.4",
+      "price": {
+        "cacheRead": 0.01,
+        "cacheWrite": null,
+        "input": 0.05275,
+        "output": 0.26375
+      },
+      "releaseDate": "2026-12-02",
+      "tags": []
+    },
+    {
+      "description": "Reasoning model for deliberate analysis, multi-step problem solving, and tool use",
+      "firm": "trustedrouter",
+      "flags": {
+        "attachment": false,
+        "audio": false,
+        "image": false,
+        "open_weights": false,
+        "reasoning": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "icon": "",
+      "id": "subquadratic/subq-savant-1.5",
+      "knowledge": null,
+      "lastUpdated": "2026-12-21",
+      "maxCtxTokens": 4000000,
+      "maxOutputTokens": 4000000,
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "SubQ Savant 1.5",
+      "price": {
+        "cacheRead": 0.01,
+        "cacheWrite": null,
+        "input": 0.05275,
+        "output": 0.26375
+      },
+      "releaseDate": "2026-12-21",
       "tags": []
     },
     {

@@ -165725,8 +165725,8 @@
         "attachment": false,
         "canonical_model_id": "alibaba/qwen3-14b",
         "cost": {
-          "input": 0.17,
-          "output": 0.34
+          "input": 0.12,
+          "output": 0.24
         },
         "description": "Dense 14B Qwen3 model with switchable thinking for chat, reasoning, and tool use",
         "family": "qwen",
@@ -166325,7 +166325,8 @@
         "attachment": true,
         "canonical_model_id": "alibaba/qwen3.6-27b",
         "cost": {
-          "input": 0.32,
+          "cache_read": 0.1,
+          "input": 0.45,
           "output": 3.2
         },
         "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
@@ -167107,9 +167108,9 @@
         "attachment": false,
         "canonical_model_id": "deepseek/deepseek-v4-pro-0813",
         "cost": {
-          "cache_read": 0.045,
-          "input": 0.8,
-          "output": 2.4
+          "cache_read": 0.1,
+          "input": 1.3,
+          "output": 2.6
         },
         "description": "Flagship DeepSeek model for coding, reasoning, and agentic work",
         "family": "deepseek-pro",
@@ -167823,9 +167824,9 @@
         "attachment": true,
         "canonical_model_id": "meta/muse-glimmer-1.5",
         "cost": {
-          "cache_read": 0.035,
-          "input": 0.25,
-          "output": 1.1
+          "cache_read": 0.039,
+          "input": 0.29,
+          "output": 1.2
         },
         "description": "Muse Glimmer 1.5 is a 30-billion-parameter dense open-weight multimodal model from Meta Superintelligence Labs, distilled from Muse Wonder for local agentic and coding workflows with a 1M-token context window.",
         "family": "muse-glimmer",
@@ -169101,8 +169102,8 @@
         "attachment": false,
         "canonical_model_id": "zhipuai/glm-5.2",
         "cost": {
-          "cache_read": 0.1,
-          "input": 0.55,
+          "cache_read": 0.105,
+          "input": 0.5625,
           "output": 1.8
         },
         "description": "Open flagship GLM for long-horizon coding agents and million-token context work",
@@ -169143,9 +169144,9 @@
         "attachment": false,
         "canonical_model_id": "zhipuai/glm-5.3",
         "cost": {
-          "cache_read": 0.03,
-          "input": 0.4,
-          "output": 0.8
+          "cache_read": 0.0765,
+          "input": 0.0774,
+          "output": 1.554
         },
         "description": "Flagship GLM model for hybrid reasoning, coding, and agentic engineering",
         "family": "glm",
@@ -174013,7 +174014,7 @@
           "cache_read": 0.14,
           "cache_write": 0,
           "input": 0.6,
-          "output": 2
+          "output": 2.75
         },
         "description": "Flagship GLM model for long-horizon coding, agents, and complex project delivery",
         "family": "glm",
@@ -189510,7 +189511,7 @@
         "last_updated": "2026-04-24",
         "limit": {
           "context": 1048576,
-          "output": 384000
+          "output": 393216
         },
         "modalities": {
           "input": [
@@ -272785,9 +272786,9 @@
         "attachment": true,
         "canonical_model_id": "deepseek/deepseek-v4.1-flash-1214",
         "cost": {
-          "cache_read": 0.005,
-          "input": 0.25,
-          "output": 1
+          "cache_read": 0.01,
+          "input": 0.3,
+          "output": 1.2
         },
         "description": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building",
         "family": "deepseek-flash",
@@ -275796,9 +275797,9 @@
       "TEE/qwen3.8-27b-uncensored-fp8": {
         "attachment": true,
         "cost": {
-          "cache_read": 0.03,
-          "input": 0.06,
-          "output": 1.5
+          "cache_read": 0.05,
+          "input": 0.1,
+          "output": 2
         },
         "description": "Qwen3.8 27B Uncensored, a lower-refusal finetune of Qwen's Qwen3.8 27B served in FP8, for chat, coding, image understanding, tool use and optional reasoning with a 262,144-token context. Runs inside a TEE (Trusted Execution Environment): each request is encrypted to an enclave instance whose attestation and measurements are verified first, and the model is unavailable while no measurement review covers its instances.",
         "id": "TEE/qwen3.8-27b-uncensored-fp8",
@@ -285285,6 +285286,92 @@
         "structured_output": false,
         "temperature": true,
         "tool_call": false
+      },
+      "mindlab/macaron-v1.1-venti-max": {
+        "attachment": true,
+        "cost": {
+          "cache_read": 0.2,
+          "input": 4,
+          "output": 20
+        },
+        "description": "Macaron V1.1 Venti Max is MindLab's flagship multimodal reasoning model for coding, analysis, and tool-based workflows. It accepts text and image input and returns text, with always-on reasoning, tool calling, and structured JSON output. Choose low, medium, high, xhigh, or max reasoning effort (max by default). It supports a 1,048,576-token context window and up to 131,072 output tokens.",
+        "id": "mindlab/macaron-v1.1-venti-max",
+        "last_updated": "2026-12-26",
+        "limit": {
+          "context": 1048576,
+          "input": 1048576,
+          "output": 131072
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Macaron V1.1 Venti Max",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-26",
+        "structured_output": true,
+        "tool_call": true
+      },
+      "mindlab/macaron-v1.1-venti-ultra": {
+        "attachment": true,
+        "cost": {
+          "cache_read": 0.2,
+          "input": 4,
+          "output": 20
+        },
+        "description": "Macaron V1.1 Venti Ultra is MindLab's flagship multimodal reasoning model for complex coding, analysis, and tool-based workflows. It accepts text and image input and returns text, with always-on reasoning, tool calling, and structured JSON output. Choose low, medium, high, xhigh, or max reasoning effort (max by default). It supports a 1,048,576-token context window and up to 131,072 output tokens.",
+        "id": "mindlab/macaron-v1.1-venti-ultra",
+        "last_updated": "2026-12-26",
+        "limit": {
+          "context": 1048576,
+          "input": 1048576,
+          "output": 131072
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Macaron V1.1 Venti Ultra",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-26",
+        "structured_output": true,
+        "tool_call": true
       },
       "minimax/minimax-latest": {
         "attachment": true,
@@ -294791,6 +294878,49 @@
           }
         ],
         "release_date": "2026-12-24",
+        "structured_output": false,
+        "tool_call": true
+      },
+      "uncensoredlabs/muse-glimmer-1.5-abliterated": {
+        "attachment": true,
+        "cost": {
+          "cache_read": 0.004,
+          "input": 0.04,
+          "output": 0.16
+        },
+        "description": "A variant of Meta Muse Glimmer 1.5 tuned to reduce refusals. It reads text and images, calls tools, and supports low, medium, high, or max reasoning effort.",
+        "family": "muse-glimmer",
+        "id": "uncensoredlabs/muse-glimmer-1.5-abliterated",
+        "last_updated": "2026-12-26",
+        "limit": {
+          "context": 262144,
+          "input": 262144,
+          "output": 65536
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Muse Glimmer 1.5 Abliterated",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "medium",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-26",
         "structured_output": false,
         "tool_call": true
       },
@@ -335028,9 +335158,9 @@
         "attachment": true,
         "canonical_model_id": "deepseek/deepseek-v4.1-flash",
         "cost": {
-          "cache_read": 0.002,
-          "input": 0.13,
-          "output": 0.59
+          "cache_read": 0.018,
+          "input": 0.05,
+          "output": 0.24
         },
         "description": "Fast DeepSeek model for efficient chat, coding help, and agent loops",
         "family": "deepseek-flash",
@@ -335073,9 +335203,9 @@
         "attachment": true,
         "canonical_model_id": "deepseek/deepseek-v4.1-flash-1017",
         "cost": {
-          "cache_read": 0.0025,
-          "input": 0.045,
-          "output": 0.25
+          "cache_read": 0.0111,
+          "input": 0.04,
+          "output": 0.3
         },
         "description": "Fast DeepSeek model for efficient chat, coding help, and agent loops",
         "family": "deepseek-flash",
@@ -438943,7 +439073,7 @@
         "last_updated": "2026-02-15",
         "limit": {
           "context": 262144,
-          "output": 81920
+          "output": 65536
         },
         "modalities": {
           "input": [
@@ -440074,6 +440204,94 @@
         ],
         "release_date": "2026-09-16",
         "status": "beta",
+        "structured_output": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "subquadratic/subq-savant-1.4": {
+        "attachment": false,
+        "canonical_model_id": "subquadratic/subq-savant-1.4",
+        "cost": {
+          "cache_read": 0.01,
+          "input": 0.05275,
+          "output": 0.26375
+        },
+        "description": "Subquadratic's long-context reasoning model that reads up to 4M tokens in one request, with tool calling, structured outputs, and image and PDF input",
+        "family": "subq-savant",
+        "id": "subquadratic/subq-savant-1.4",
+        "last_updated": "2026-12-02",
+        "limit": {
+          "context": 4000000,
+          "output": 4000000
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "SubQ Savant 1.4",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-02",
+        "status": "beta",
+        "structured_output": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "subquadratic/subq-savant-1.5": {
+        "attachment": false,
+        "canonical_model_id": "subquadratic/subq-savant-1.5",
+        "cost": {
+          "cache_read": 0.01,
+          "input": 0.05275,
+          "output": 0.26375
+        },
+        "description": "Reasoning model for deliberate analysis, multi-step problem solving, and tool use",
+        "family": "subq-savant",
+        "id": "subquadratic/subq-savant-1.5",
+        "last_updated": "2026-12-21",
+        "limit": {
+          "context": 4000000,
+          "output": 4000000
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "SubQ Savant 1.5",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "minimal",
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-21",
         "structured_output": true,
         "temperature": false,
         "tool_call": true
