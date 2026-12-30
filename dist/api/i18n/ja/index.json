@@ -19259,6 +19259,17 @@
     },
     {
       "flags": {
+        "attachment": false,
+        "reasoning": false,
+        "tool_call": false
+      },
+      "id": "zai-org/GLM-5.4-TEE",
+      "name": "GLM 5.4 TEE",
+      "providerId": "chutes",
+      "updated": "2026-11-23"
+    },
+    {
+      "flags": {
         "attachment": true,
         "reasoning": true,
         "tool_call": true
@@ -68286,7 +68297,7 @@
     {
       "flags": {
         "attachment": false,
-        "reasoning": false,
+        "reasoning": true,
         "tool_call": true
       },
       "id": "aion-labs/aion-2.0",
@@ -68920,6 +68931,17 @@
       "name": "ERNIE Light DT 1.0 (Intl)",
       "providerId": "nano-gpt",
       "updated": "2026-11-11"
+    },
+    {
+      "flags": {
+        "attachment": false,
+        "reasoning": false,
+        "tool_call": true
+      },
+      "id": "bsc-lt/alia-40b-instruct",
+      "name": "ALIA 40B Instruct",
+      "providerId": "nano-gpt",
+      "updated": "2026-12-29"
     },
     {
       "flags": {
@@ -70574,28 +70596,6 @@
     {
       "flags": {
         "attachment": false,
-        "reasoning": true,
-        "tool_call": true
-      },
-      "id": "inception/mercury-2.5-preview",
-      "name": "Mercury 2.5 Preview",
-      "providerId": "nano-gpt",
-      "updated": "2026-09-01"
-    },
-    {
-      "flags": {
-        "attachment": false,
-        "reasoning": true,
-        "tool_call": true
-      },
-      "id": "inception/mercury-3",
-      "name": "Mercury 3",
-      "providerId": "nano-gpt",
-      "updated": "2026-10-20"
-    },
-    {
-      "flags": {
-        "attachment": false,
         "reasoning": false,
         "tool_call": true
       },
@@ -70760,6 +70760,28 @@
     },
     {
       "flags": {
+        "attachment": true,
+        "reasoning": true,
+        "tool_call": true
+      },
+      "id": "logitshq/deepseek-v4.1-flash-abliterated",
+      "name": "DeepSeek V4.1 Flash Abliterated (Logits)",
+      "providerId": "nano-gpt",
+      "updated": "2026-12-29"
+    },
+    {
+      "flags": {
+        "attachment": true,
+        "reasoning": true,
+        "tool_call": true
+      },
+      "id": "logitshq/kimi-k3.1-pro-abliterated",
+      "name": "Kimi K3.1 Pro Abliterated (Logits)",
+      "providerId": "nano-gpt",
+      "updated": "2026-12-29"
+    },
+    {
+      "flags": {
         "attachment": false,
         "reasoning": false,
         "tool_call": true
@@ -70889,28 +70911,6 @@
       "name": "LongCat 2.5",
       "providerId": "nano-gpt",
       "updated": "2026-11-02"
-    },
-    {
-      "flags": {
-        "attachment": false,
-        "reasoning": true,
-        "tool_call": true
-      },
-      "id": "mercury-2",
-      "name": "Mercury 2",
-      "providerId": "nano-gpt",
-      "updated": "2026-02-24"
-    },
-    {
-      "flags": {
-        "attachment": false,
-        "reasoning": false,
-        "tool_call": false
-      },
-      "id": "mercury-coder-small",
-      "name": "Mercury Coder Small",
-      "providerId": "nano-gpt",
-      "updated": "2024-01-01"
     },
     {
       "flags": {
@@ -72370,6 +72370,17 @@
         "reasoning": true,
         "tool_call": true
       },
+      "id": "openuncensored/nemochonk-nano-95b-a7b-uncensored",
+      "name": "NemoChonk Nano 95B A7B Uncensored",
+      "providerId": "nano-gpt",
+      "updated": "2026-12-29"
+    },
+    {
+      "flags": {
+        "attachment": false,
+        "reasoning": true,
+        "tool_call": true
+      },
       "id": "orca/orcacyber-ergo-1.0",
       "name": "OrcaCyber Ergo 1.0",
       "providerId": "nano-gpt",
@@ -73576,6 +73587,17 @@
     },
     {
       "flags": {
+        "attachment": true,
+        "reasoning": false,
+        "tool_call": true
+      },
+      "id": "salesforce-sovereign-intelligence/sov-omni-1-mini",
+      "name": "SOV-Omni 1 Mini",
+      "providerId": "nano-gpt",
+      "updated": "2026-12-29"
+    },
+    {
+      "flags": {
         "attachment": false,
         "reasoning": false,
         "tool_call": false
@@ -74269,9 +74291,9 @@
     },
     {
       "flags": {
-        "attachment": true,
+        "attachment": false,
         "reasoning": true,
-        "tool_call": true
+        "tool_call": false
       },
       "id": "x-ai/grok-4.3",
       "name": "Grok 4.3",
@@ -74280,7 +74302,7 @@
     },
     {
       "flags": {
-        "attachment": true,
+        "attachment": false,
         "reasoning": true,
         "tool_call": true
       },
@@ -75179,17 +75201,6 @@
       "name": "Gemini Helium",
       "providerId": "nearai",
       "updated": "2026-12-18"
-    },
-    {
-      "flags": {
-        "attachment": false,
-        "reasoning": true,
-        "tool_call": true
-      },
-      "id": "moonshotai/kimi-k3",
-      "name": "Kimi K3",
-      "providerId": "nearai",
-      "updated": "2026-07-16"
     },
     {
       "flags": {
@@ -107955,17 +107966,6 @@
         "reasoning": true,
         "tool_call": true
       },
-      "id": "inception/mercury-3",
-      "name": "Mercury 3",
-      "providerId": "trustedrouter",
-      "updated": "2026-10-20"
-    },
-    {
-      "flags": {
-        "attachment": false,
-        "reasoning": true,
-        "tool_call": true
-      },
       "id": "inclusionai/ling-3.1-flash",
       "name": "Ling 3.1 Flash",
       "providerId": "trustedrouter",
@@ -121781,7 +121781,7 @@
       "iconURL": "https://models.dev/logos/chutes.svg",
       "id": "chutes",
       "lobeIcon": "Chutes",
-      "modelCount": 41,
+      "modelCount": 42,
       "name": "Chutes"
     },
     {
@@ -122874,7 +122874,7 @@
       "doc": "https://docs.nano-gpt.com",
       "iconURL": "https://models.dev/logos/nano-gpt.svg",
       "id": "nano-gpt",
-      "modelCount": 604,
+      "modelCount": 605,
       "name": "NanoGPT"
     },
     {
@@ -122882,7 +122882,7 @@
       "doc": "https://docs.near.ai/",
       "iconURL": "https://models.dev/logos/nearai.svg",
       "id": "nearai",
-      "modelCount": 61,
+      "modelCount": 60,
       "name": "NEAR AI Cloud"
     },
     {
@@ -123707,7 +123707,7 @@
       "doc": "https://trustedrouter.com/docs",
       "iconURL": "https://models.dev/logos/trustedrouter.svg",
       "id": "trustedrouter",
-      "modelCount": 246,
+      "modelCount": 245,
       "name": "TrustedRouter"
     },
     {
