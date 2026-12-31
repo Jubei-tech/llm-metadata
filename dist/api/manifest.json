@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-31T04:00:21.374Z",
+  "generatedAt": "2026-12-31T13:34:30.113Z",
   "overridesHash": "7832e2e55dcc75605225ac05ecfbbbbbb7719588e0ad842732eb38bffa57e73b",
   "policyHash": "20317b46d0bf96bb0fbc54205c9fe49263616973b2ba98b912a6ed68b218c274",
-  "sourceHash": "2c7cb91e3955862673bdc5e1c698a9f23dacfe6966453cbdf951d50ae37323bf",
+  "sourceHash": "c6a52768dbe2df73585c3d4e236a0bfffcaea77e3dd1794c8ab31c8f6a62be84",
   "stats": {
     "dryRun": false,
-    "filesChanged": 45866,
-    "models": 11038,
+    "filesChanged": 45970,
+    "models": 11064,
     "providers": 337
   },
   "version": 1

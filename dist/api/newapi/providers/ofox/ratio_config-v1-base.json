@@ -277,7 +277,7 @@
       "minimax/minimax-m2.5": 0.15,
       "minimax/minimax-m2.7": 0.15,
       "minimax/minimax-m3": 0.15,
-      "minimax/minimax-m4": 0.4,
+      "minimax/minimax-m4": 0.42,
       "moonshotai/kimi-k2.6": 0.475,
       "moonshotai/kimi-k2.7-code": 0.475,
       "moonshotai/kimi-k2.7-code-highspeed": 0.95,
