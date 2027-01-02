@@ -30159,7 +30159,7 @@
     },
     {
       "flags": {
-        "attachment": false,
+        "attachment": true,
         "reasoning": true,
         "tool_call": true
       },
@@ -69144,6 +69144,17 @@
     {
       "flags": {
         "attachment": false,
+        "reasoning": false,
+        "tool_call": true
+      },
+      "id": "daily-co/phonellm-mini-alpha-2",
+      "name": "PhoneLLM Mini Alpha 2",
+      "providerId": "nano-gpt",
+      "updated": "2027-01-01"
+    },
+    {
+      "flags": {
+        "attachment": false,
         "reasoning": true,
         "tool_call": true
       },
@@ -70669,6 +70680,17 @@
       "name": "Ousia 1",
       "providerId": "nano-gpt",
       "updated": "2026-11-15"
+    },
+    {
+      "flags": {
+        "attachment": false,
+        "reasoning": false,
+        "tool_call": true
+      },
+      "id": "ibm-granite/granite-4.0-h-micro",
+      "name": "Granite 4.0 H Micro",
+      "providerId": "nano-gpt",
+      "updated": "2027-01-01"
     },
     {
       "flags": {
@@ -72454,17 +72476,6 @@
     },
     {
       "flags": {
-        "attachment": true,
-        "reasoning": true,
-        "tool_call": true
-      },
-      "id": "openuncensored/kimi-k3.1-pro-uncensored",
-      "name": "Kimi K3.1 Pro Uncensored (OpenUncensored)",
-      "providerId": "nano-gpt",
-      "updated": "2026-12-30"
-    },
-    {
-      "flags": {
         "attachment": false,
         "reasoning": true,
         "tool_call": true
@@ -73668,6 +73679,17 @@
         "reasoning": false,
         "tool_call": false
       },
+      "id": "river/river-1-base",
+      "name": "River-1-Base",
+      "providerId": "nano-gpt",
+      "updated": "2027-01-01"
+    },
+    {
+      "flags": {
+        "attachment": false,
+        "reasoning": false,
+        "tool_call": false
+      },
       "id": "routerhub/gemma-4-26b-uncensored",
       "name": "Gemma 4 26B Uncensored (RouterHub)",
       "providerId": "nano-gpt",
@@ -73826,6 +73848,17 @@
       "name": "Synth 2.5 Pro Preview",
       "providerId": "nano-gpt",
       "updated": "2026-09-05"
+    },
+    {
+      "flags": {
+        "attachment": true,
+        "reasoning": false,
+        "tool_call": true
+      },
+      "id": "synth-2.6-flash-r",
+      "name": "Synth 2.6 Flash R",
+      "providerId": "nano-gpt",
+      "updated": "2027-01-01"
     },
     {
       "flags": {
@@ -116905,6 +116938,17 @@
     },
     {
       "flags": {
+        "attachment": false,
+        "reasoning": false,
+        "tool_call": false
+      },
+      "id": "river/river-1-base",
+      "name": "River-1-Base",
+      "providerId": "vercel",
+      "updated": "2026-12-31"
+    },
+    {
+      "flags": {
         "attachment": true,
         "reasoning": true,
         "tool_call": true
@@ -123710,7 +123754,7 @@
       "doc": "https://docs.nano-gpt.com",
       "iconURL": "https://models.dev/logos/nano-gpt.svg",
       "id": "nano-gpt",
-      "modelCount": 608,
+      "modelCount": 611,
       "name": "NanoGPT"
     },
     {
@@ -124646,7 +124690,7 @@
       "iconURL": "https://models.dev/logos/vercel.svg",
       "id": "vercel",
       "lobeIcon": "Vercel.Color",
-      "modelCount": 426,
+      "modelCount": 427,
       "name": "Vercel AI Gateway"
     },
     {
